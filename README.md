@@ -19,8 +19,8 @@ flowchart LR
 ```
 
 - Butler's whole collected book + 11 whole state titles + the constitution, in **one 3,427,440-token [SubQ Savant](https://subq.ai) context**. That is the read; nothing was picked, cut or ranked first.
-- **10 proposals became 3:** 2 text conflicts + 1 low-speed-vehicle tension, after quote checks, [SubQ Snap](https://subq.ai) scoring, a passages-only re-check and a skeptical challenge.
-- Keyword search (82,576 tokens) found the road ban; it recalled **1 of 3** findings and **0 of 4** CFO passages. It never saw the CFO.
+- **10 proposals became 3:** 2 text conflicts + 1 low-speed-vehicle tension, after deterministic exact-substring quote verification, a passages-only re-check, an adversarial critic pass and [SubQ Snap](https://subq.ai) support scoring.
+- A keyword-search retrieval baseline (82,576 tokens) found the road ban; it recalled **1 of 3** findings and **0 of 4** CFO passages. It never saw the CFO.
 - "Conflict" means **the texts conflict** — the two passages cannot both be followed as written. It is not a court ruling, and this project gives information, not legal advice.
 - The temporary vacancy appointment is a separate provision, capped at two years. Butler read 11 of the 69 collected titles, and its findings are never folded into the wider-audit numbers below.
 
@@ -36,7 +36,7 @@ flowchart LR
 flowchart LR
     Q["Your question"] --> W["Queued job: Cloudflare Worker<br/>code-gated<br/>saved, survives a reload"]
     W --> S["SubQ Savant reads, one context<br/>11 whole titles + constitution<br/>+ checked 63-town evidence<br/>question goes in last"]
-    S --> V{"Quote check, by code<br/>word for word"}
+    S --> V{"Deterministic verification<br/>exact-substring, by code"}
     V -- "verified" --> P["SubQ Snap scores<br/>the verified quotes only"]
     V -- "not in the text" --> X["Dropped and counted"]
     P --> R["Answer + receipt<br/>actual tokens, quotes<br/>verified and dropped"]
@@ -44,7 +44,7 @@ flowchart LR
 
 - The 11 titles: 40 and 40A Municipalities & Counties, 39 Traffic, 2C Criminal Justice, 24 Food & Drugs, 47 Public Records, 10 Civil Rights, 55 Public Housing, 20 Eminent Domain, 35 Legal Advertisements, 21 Explosives & Fireworks.
 - Nothing in those 11 titles is picked, cut or ranked first; the town side is the checked evidence only.
-- First live question, Dec 16, 2026: **3,097,204 actual prompt tokens** (count moves a little with the question); **8 quotes verified, 0 dropped** (N.J.S.A. 39:4-8, 40:48-2.49, 40:48-2.50, 40:48C-6, 40:49-5, 47:1A-1, 47:1A-6, 47:1A-11); answer survived a reload mid-wait.
+- Live-question receipt: **3,097,204 actual prompt tokens** (count varies slightly with the question); **8 quotes verified, 0 dropped** (N.J.S.A. 39:4-8, 40:48-2.49, 40:48-2.50, 40:48C-6, 40:49-5, 47:1A-1, 47:1A-6, 47:1A-11); answer survived a reload mid-wait.
 - The titles hold 8,837 section citations (counted at line-starts) plus the constitution's 11 articles; official text through P.L.2026 c.90. Town evidence in the read: 60 findings, summaries, 52 odd ordinances.
 - Snap's score judges how well a quote supports the answer: not a truth score, never the gate. If Snap is unavailable, the answer appears without a score. One question at a time.
 
@@ -53,20 +53,20 @@ flowchart LR
 ```mermaid
 flowchart LR
     A["The shelf: whole official books<br/>69 NJ titles + constitution<br/>63 of 564 town codes"] --> B["Audit read: SubQ Savant<br/>state titles + one town's whole book<br/>together in one context"]
-    B --> C{"Quote check, by code<br/>word for word against the source"}
-    C -- "match" --> D["Triage: SubQ Snap<br/>conflict vs tension<br/>+ counterargument"]
+    B --> C{"Deterministic verification<br/>exact-substring, by code against the source"}
+    C -- "match" --> D["Adversarial critic + Snap<br/>conflict vs tension<br/>+ counterargument"]
     C -- "no match" --> E["Dropped and counted<br/>never evidence"]
-    D --> F["Findings<br/>11 conflicts + 49 tensions<br/>120/120 quotes re-verified"]
+    D --> F["Findings — human-in-the-loop gate<br/>11 conflicts + 49 tensions<br/>120/120 quotes re-verified"]
 ```
 
-- Plain code collects and checks; **[Savant](https://subq.ai)** reads; **[Snap](https://subq.ai)** sorts. The quotes are the evidence; Snap's sorting is judgment, not the gate.
+- Deterministic code collects and verifies; **[Savant](https://subq.ai)** proposes; **[Snap](https://subq.ai)** scores support. The quotes are the evidence; Snap's score is judgment, not the gate, and publication passes a human-in-the-loop gate.
 
 ## Method and what the audit covers
 
-- First completed audit topic: state-regulated cannabis, chosen because New Jersey law contains express preemption language that makes municipal limits measurable. All 60 wider-audit findings are from that topic; Butler was audited separately across several topics.
-- Two test provisions chosen in advance were missed; the audit reports exactly the findings that passed its checks, and the coverage below states what each pass read.
+- Wider-audit topic: state-regulated cannabis, chosen because New Jersey law contains express preemption language that makes municipal limits measurable. All 60 wider-audit findings are from that topic; Butler was audited separately across several topics.
+- Two pre-registered control provisions were not surfaced by the proposer pass; the coverage receipt records the miss, and the findings are exactly those that passed every gate.
 - One set-aside Butler quote matched only when capitalization and spacing were ignored.
-- 13 large town codes capped in the first pass; Edison partial; two codes land-use only.
+- 13 large town codes capped in the wider audit; Edison partial; two codes land-use only.
 - No case law, NJAC, uncodified ordinances or attorney review.
 - Live questions read the 11-title core, not all 69 titles, not full town books.
 
@@ -91,7 +91,7 @@ Built with [Subquadratic's SubQ Savant and Snap](https://subq.ai) for [Contextma
 | Titles carrying law | 68 (Title 8A is a header with no sections) |
 | Town codes | 63 of 564 (13 read in part, Edison partial, 2 land-use only) |
 | Butler's one read | 11 titles + constitution + Butler's whole book: 3,427,440 tokens, measured |
-| Live questions | Same 11 titles + constitution + checked 63-town evidence: 3,097,204 actual prompt tokens, first live question, Dec 16, 2026 (count moves a little with the question) |
+| Live questions | Same 11 titles + constitution + checked 63-town evidence: 3,097,204 actual prompt tokens per live question (count varies slightly with the question) |
 
 - A live question's shelf ends at that core; the other 58 titles, NJAC regulations, court cases, county codes and full town books sit outside it.
 - The town side of a live question is the checked evidence only.

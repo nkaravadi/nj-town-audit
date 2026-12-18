@@ -1,0 +1,69 @@
+{
+ "town": "Allendale Borough",
+ "stance": {
+  "summary": "Allendale's code has no cannabis-establishment ordinance, no express retail ban, and no cannabis transfer tax; its cannabis-adjacent provisions are a smoking ban in parks and facilities and a pre-2021 head-shop paraphernalia ban.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Pre-2021 head-shop ban reaches cannabis paraphernalia",
+   "town_citation": "\u00a7 135-6",
+   "town_quote": "No person shall advertise, display, sell or offer to sell any type of syringe, needle, eye dropper, spoon, pipe, testing kit, rolling paper or other \"drug paraphernalia,\" as such term is defined in N.J.S.A. 2C:36-1, used or intended to be used in or for smoking, testing, weighing, measuring, injecting, cooking, ingesting, inhaling or otherwise introducing into the human body marijuana",
+   "state_citation": "N.J.S.A. 24:6I-45(b)",
+   "state_quote": "any ordinance enacted by a municipality prior to the effective date of this section addressing the issue of prohibiting one or more types of cannabis-related activities within the jurisdiction of the municipality is null and void",
+   "explanation": "The 2016 head-shop ordinance bars display and sale of items defined as drug paraphernalia for marijuana, which can reach cannabis pipes and rolling papers that licensed cannabis businesses may lawfully sell under N.J.S.A. 2C:35-10b. Because it predates the 2021 Cannabis Act and was not re-enacted under N.J.S.A. 24:6I-45, its application to cannabis paraphernalia is at least in tension with the state's nullification of pre-2021 cannabis prohibitions. It is not itself a ban on a class of cannabis establishment.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9736137986183167
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.8516648560762405,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.018943365663290024,
+      "1": 0.20578083395957947,
+      "2": 0.6799435019493103,
+      "3": 0.09533233940601349
+     },
+     "confidence": 0.661000095307827
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal ordinance prohibits marijuana-related paraphernalia activity, which falls within the cannabis-related prohibitions that the state provision declares null and void if enacted earlier."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Drone flight ban below 400 feet",
+  "citation": "\u00a7 118-2",
+  "quote": "Except as otherwise provided in \u00a7 118-3, drones are prohibited from flying in any airspace below 400 feet within the Borough. Except as otherwise provided in \u00a7 118-3, unmanned aircraft are prohibited from flying in any airspace below 400 feet with the Borough in:",
+  "why": "It bars virtually all low-altitude drone flight over residential, commercial, road, and public areas of the Borough, even while purporting to acknowledge FAA-authorized operations.",
+  "quote_verified": false
+ },
+ "slug": "allendale-borough",
+ "town_chars": 3926567,
+ "town_chars_deduped": 928423,
+ "usage": {
+  "prompt_tokens": 316011,
+  "completion_tokens": 14626,
+  "total_tokens": 330637,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14042
+  }
+ }
+}

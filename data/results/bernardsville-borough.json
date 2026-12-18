@@ -1,0 +1,30 @@
+{
+ "town": "Bernardsville Borough",
+ "stance": {
+  "summary": "Bernardsville prohibits all cannabis establishments, distributors, and delivery services from operating in the Borough, except for delivery of cannabis items and related supplies by a delivery service, and sets no cannabis transfer tax.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Driveway door-handle offense",
+  "citation": "\u00a7 3-27.2",
+  "quote": "It shall be illegal and a violation of this section for a person to knowingly enter or remain on any private driveway, private parking lot or other location on private property in the presence of a stationary motor vehicle, knowing that they are not licensed or privileged to enter or remain, and commit any of the following acts:",
+  "why": "It criminalizes merely being on a private driveway near a parked car and trying a door handle, with a $1,000 minimum fine.",
+  "quote_verified": true
+ },
+ "slug": "bernardsville-borough",
+ "town_chars": 1174477,
+ "town_chars_deduped": 887946,
+ "usage": {
+  "prompt_tokens": 325354,
+  "completion_tokens": 10966,
+  "total_tokens": 336320,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10773
+  }
+ }
+}

@@ -1,0 +1,50 @@
+name = "am-i-breaking-the-law"
+main = "worker/worker.js"
+compatibility_date = "2026-12-01"
+# Preserve dashboard-configured variables on deploy. Secrets are preserved by
+# Wrangler regardless; non-secret config below stays the source of truth.
+keep_vars = true
+[assets]
+directory = "./site"
+binding = "ASSETS"
+run_worker_first = ["/api/live-ask", "/api/live-ask-status", "/api/live-stats"]
+[vars]
+APP_KIND = "law"
+STATE_ASSET = "/state-law.txt"
+CORPUS_ASSET = "/corpus.json"
+DAILY_CAP = "1000"
+# Combined SHA-256 of both assets a live answer is read from, in prompt
+# order with a NUL between: site/state-law.txt (13,795,996 bytes, eleven
+# whole NJ statute titles plus the constitution; a public static asset,
+# under the 25 MiB per-file limit) and site/corpus.json (175,545 bytes,
+# 63 towns). worker/build-state-corpus.py prints it and a worker test
+# recomputes it. It is part of the saved-answer key: update it whenever
+# either file changes, or a saved answer could outlive the law it quoted.
+# keep_vars = true above means a changed or new variable here may not
+# take over a dashboard one on deploy -- verify STATE_ASSET and this
+# value in the dashboard after deploying (the code defaults the asset
+# path and bumps its prompt version, so a stale variable degrades to a
+# bookkeeping error, not a wrong answer). See worker/DEPLOY.md.
+CORPUS_VERSION = "334ddfa62ab7fd264a37b7dc0bd40467d5190d43c10097a78bba891fb785bdce"
+# Secrets (wrangler secret put): SUBQ_API_KEY, JUDGE_CODE (judges), TOOL_CODE (owner/admin+stats)
+# Code values live only as Cloudflare secrets, never in this repo.
+[[kv_namespaces]]
+binding = "RATE_KV"
+id = "4106b878046d495390b2216f8804b96d"
+
+# Live Ask queue: one Durable Object holds submitted jobs and runs one
+# state-law pass at a time from its alarm, so a browser disconnect cannot
+# lose a question and passes in this Worker never overlap. The migration
+# below creates it on the first deploy of this config; no resource to
+# pre-create, but that deploy is a Durable Object migration (see
+# worker/DEPLOY.md before deploying or rolling back).
+[[durable_objects.bindings]]
+name = "LIVE_ASK_JOBS"
+class_name = "LiveAskJobs"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["LiveAskJobs"]
+
+[observability]
+enabled = true

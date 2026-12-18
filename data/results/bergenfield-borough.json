@@ -1,0 +1,69 @@
+{
+ "town": "Bergenfield Borough",
+ "stance": {
+  "summary": "No cannabis prohibition appears in the code; Chapter 127 imposes a 2% local transfer tax and an equivalent user tax on cannabis businesses.",
+  "bans_retail": false,
+  "tax_rate": "2% local cannabis transfer tax and equivalent local cannabis user tax (Ch. 127)"
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Employee drug policy may reach lawful cannabis use",
+   "town_citation": "\u00a7 21-5",
+   "town_quote": "It is the policy of the Borough of Bergenfield that employees who engage in the sale, use, possession, or transfer of illegal drugs or controlled substances, or who offer to buy or sell such substances; the use of alcohol during working hours; or the abuse of prescribed drugs will be subject to disciplinary action up to and including termination.",
+   "state_citation": "N.J.S.A. 24:6I-52a",
+   "state_quote": "No employer shall refuse to hire or employ any person or shall discharge from employment or take any adverse action against any employee with respect to compensation, terms, conditions, or other privileges of employment because that person does or does not smoke, vape, aerosolize or otherwise use cannabis items",
+   "explanation": "The policy treats 'controlled substances' as grounds for discipline, and cannabis is still a federally controlled substance even though adult use is lawful in New Jersey. Applied to off-duty cannabis use or a positive metabolite test, it could authorize discipline that N.J.S.A. 24:6I-52a prohibits; it remains enforceable as to work-hours use, Borough premises, or actual impairment.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9827054738998413
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.7920050993561745,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.01736019179224968,
+      "1": 0.26340222358703613,
+      "2": 0.629109799861908,
+      "3": 0.09012775868177414
+     },
+     "confidence": 0.6117496341466904
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal policy authorizes discipline for use or possession of controlled substances, which can include cannabis, while the state provision forbids adverse employment action based on cannabis use, so it conflicts to that extent."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Barbershop blue-law closing schedule",
+  "citation": "\u00a7 107-2",
+  "quote": "Barbershops shall be closed all day on Sunday, Wednesday, New Year's Day, Memorial Day, Independence Day, Labor Day, Presidential Election Day, Thanksgiving Day and Christmas Day.",
+  "why": "It is an archaic, enforceable mandate that barbershops close every Wednesday and on a fixed holiday list, far removed from modern licensing concerns.",
+  "quote_verified": true
+ },
+ "slug": "bergenfield-borough",
+ "town_chars": 3415017,
+ "town_chars_deduped": 1257309,
+ "usage": {
+  "prompt_tokens": 383716,
+  "completion_tokens": 17199,
+  "total_tokens": 400915,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 16768
+  }
+ }
+}

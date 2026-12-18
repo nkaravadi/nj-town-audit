@@ -1,0 +1,89 @@
+{
+ "variant": "core",
+ "state_titles": [
+  {
+   "name": "40",
+   "path": "$LAW_CORPUS/state/title-40.txt",
+   "bytes": 4529007,
+   "chars": 4529007,
+   "sha256": "391817ad63e90bc93b6c8bd9d7f3c83e567d59994dfad326f0a19ed6451c369f",
+   "block_chars_with_header": 4529073
+  },
+  {
+   "name": "40A",
+   "path": "$LAW_CORPUS/state/title-40A.txt",
+   "bytes": 2578462,
+   "chars": 2578462,
+   "sha256": "afea7085d5f48af68507adffc0897806ebca25387b71a9128d4c3328b2e57c70",
+   "block_chars_with_header": 2578529
+  },
+  {
+   "name": "2C",
+   "path": "$LAW_CORPUS/state/title-2C.txt",
+   "bytes": 2244215,
+   "chars": 2244215,
+   "sha256": "6d047bea8d50ed78c7b700e022331bd1cb0b228b3503e0bd2307a4601d9daed8",
+   "block_chars_with_header": 2244281
+  },
+  {
+   "name": "39",
+   "path": "$LAW_CORPUS/state/title-39.txt",
+   "bytes": 2506800,
+   "chars": 2506800,
+   "sha256": "5662eae11e7ef4e9fc337147bdcf6d7cbfbecc3575f30f5607afafa66d955b07",
+   "block_chars_with_header": 2506866
+  },
+  {
+   "name": "24",
+   "path": "$LAW_CORPUS/state/title-24.txt",
+   "bytes": 1040694,
+   "chars": 1040694,
+   "sha256": "10e5155efbe50f18dfddd28a73340e79795b9dfcd40ba715923070fedb113b10",
+   "block_chars_with_header": 1040760
+  },
+  {
+   "name": "47",
+   "path": "$LAW_CORPUS/state/title-47.txt",
+   "bytes": 150376,
+   "chars": 150376,
+   "sha256": "1faec5569998510d2d13a8261c56781be25acbe9cfe9dfb71eb72f3c9c4ba89c",
+   "block_chars_with_header": 150442
+  },
+  {
+   "name": "10",
+   "path": "$LAW_CORPUS/state/title-10.txt",
+   "bytes": 215688,
+   "chars": 215688,
+   "sha256": "16d9572451809e46879d960ece29a253993c396303604c0ae4e2610bb1114e90",
+   "block_chars_with_header": 215754
+  },
+  {
+   "name": "constitution",
+   "path": "$LAW_CORPUS/state/constitution.txt",
+   "bytes": 176442,
+   "chars": 176442,
+   "sha256": "f95b04d069f4159a7caeec93a4803279ae81db94c0a31a2f97864b9614e930e8",
+   "block_chars_with_header": 176506
+  }
+ ],
+ "state_chars": 13441684,
+ "town": {
+  "path": "$LAW_CORPUS/towns/butler-borough/code.txt",
+  "raw_bytes": 1904276,
+  "raw_chars": 1897642,
+  "deduped_chars": 1809658,
+  "truncated": false,
+  "raw_sha256": "07099f6b3ebd6fb803ff963d2f2c304d2b91050103c70c35029771ebaf3e8999",
+  "deduped_sha256": "1041624f333b4ed5be68d1e70638d66ffd0244f33d6cee65479c596ef46b282d"
+ },
+ "instructions_chars": 3713,
+ "corpus_chars_state_plus_town": 15251342,
+ "prompt_chars_total": 15255679,
+ "prompt_sha256": "b35dd1242d06d27f6a2de94fe7168eef64472f6cf75432635a40c5807a5da212",
+ "token_estimates_prompt_total": {
+  "likely_4.67": 3266741,
+  "worst_4.20": 3632305,
+  "chars_div_4": 3813920
+ },
+ "note": "Estimates only. The only publishable token number is usage returned by an approved run. Prompt never written to disk."
+}

@@ -1,0 +1,30 @@
+{
+ "town": "Belmar Borough",
+ "stance": {
+  "summary": "Belmar prohibits all classes of cannabis establishments, distributors, and delivery services in every zoning district while expressly preserving delivery of cannabis items to consumers, and states no cannabis transfer tax rate.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Obscene sand figures",
+  "citation": "\u00a7 18-2.7",
+  "quote": "Modeling or designing sand or upon any of the material upon the beachfront is permitted provided that the same is removed and the area leveled prior to leaving the area where such activities have occurred. No person shall model, draw or depict any obscene or rude figures upon the beachfront.",
+  "why": "It expressly permits sand modeling yet makes obscene or rude sand figures an enforceable municipal offense.",
+  "quote_verified": false
+ },
+ "slug": "belmar-borough",
+ "town_chars": 11643804,
+ "town_chars_deduped": 1400000,
+ "usage": {
+  "prompt_tokens": 422596,
+  "completion_tokens": 11829,
+  "total_tokens": 434425,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11658
+  }
+ }
+}

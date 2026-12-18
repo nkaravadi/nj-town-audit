@@ -1,0 +1,146 @@
+{
+ "town": "Bradley Beach Borough",
+ "stance": {
+  "summary": "Bradley Beach bans all cannabis establishments, distributors, and delivery services except delivery, also bans medical cannabis facilities in every zone, and imposes no cannabis transfer tax.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "conflict",
+   "title": "Beachfront ban reaches lawful possession",
+   "town_citation": "Ch 123, \u00a7 123-8BB",
+   "town_quote": "Cannabis prohibited. No person shall bring or consume any cannabis items on the beachfront, in the waters, or on the boardwalk or promenade of the Borough.",
+   "state_citation": "N.J.S.A. 24:6I-52(b)(4)",
+   "state_quote": "and further provided that municipalities may not prohibit delivery, possession, or consumption of cannabis items by a person 21 years of age or older as permitted by section 46 of P.L.2021, c.16 (C.2C:35-10a)",
+   "explanation": "The ordinance bars not just public smoking but simply bringing cannabis onto the beach, boardwalk, or promenade, which can penalize possession that state law allows for adults 21 and over. State law expressly says municipalities may not prohibit possession or delivery of cannabis items, so this provision exceeds local authority.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9917054176330566
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.0155786722898483,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.008229902014136314,
+      "1": 0.13993267714977264,
+      "2": 0.6798660159111023,
+      "3": 0.17197132110595703
+     },
+     "confidence": 0.6716361977159977
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision prohibits bringing (possession) and consuming cannabis in specified public areas, which exceeds municipal authority because the state provision bars municipalities from prohibiting possession or consumption of cannabis by persons 21 or older as permitted by law."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Blanket public-consumption ban exceeds smoked-only restriction",
+   "town_citation": "\u00a7 112-2",
+   "town_quote": "It shall be unlawful for any person to consume a cannabis item available for lawful consumption pursuant to the New Jersey Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act in any public place as defined in said Act",
+   "state_citation": "N.J.S.A. 2C:35-10a(c)",
+   "state_quote": "Taking delivery of or consuming a lawfully possessed cannabis item, provided that nothing in this section shall permit a person to smoke, vape, or aerosolize any cannabis item in a public place.",
+   "explanation": "State law makes consuming a lawfully possessed cannabis item lawful and singles out only smoking, vaping, or aerosolizing in public for prohibition. Bradley Beach instead bans all cannabis consumption in public places, reaching edible or other non-smoked forms that state law permits; the same blanket approach appears in \u00a7 339-1A for parks and \u00a7 393-2 for special events.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9782636761665344
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.8227850645780563,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.019693579524755478,
+      "1": 0.22560817003250122,
+      "2": 0.6669178009033203,
+      "3": 0.0877804309129715
+     },
+     "confidence": 0.6472242400050163
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision bans all public consumption of cannabis, while the state provision only bars smoking, vaping, or aerosolizing in public places, so the municipality exceeds the state's restriction."
+   },
+   "editorial_note": "Downgraded conflict->tension on human review 2026-12-13: N.J.S.A. 2C:35-10a(c) also lets a person or entity that owns or controls property prohibit non-smoked consumption there, so a public-place ban is arguable as applied to municipal property; treated consistently with the Boonton Township public-consumption tension."
+  },
+  {
+   "kind": "tension",
+   "title": "Medical cannabis facilities banned outright",
+   "town_citation": "\u00a7 112-1",
+   "town_quote": "Pursuant to Borough Code \u00a7 450-10A(39), the operation of cannabis cultivators, cannabis distributers, cannabis manufacturers, cannabis wholesalers, cannabis retailers, medical cannabis alternative treatment centers, medical cannabis cultivators, medical cannabis dispensaries, and medical cannabis manufacturers are prohibited uses in all zones within the Borough of Bradley Beach.",
+   "state_citation": "N.J.S.A. 24:6I-45(d)(2)",
+   "state_quote": "a municipality shall not prohibit the retail sale of cannabis items by any medical cannabis dispensary issued a permit pursuant to the Jake Honig Compassionate Use Medical Cannabis Act, P.L.2009, c.307 (C.24:6I-1 et al)",
+   "explanation": "The code bars medical cannabis alternative treatment centers, dispensaries, cultivators, and manufacturers from every zone. State law preserves medical cannabis access and, for a medical dispensary that has lawfully operated for at least three years without violations, forbids a municipality from prohibiting its retail sales; the blanket medical ban is therefore at least a tension and could become a conflict if such a dispensary exists.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.8880237340927124
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.0938684195280075,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.023447567597031593,
+      "1": 0.1529117077589035,
+      "2": 0.5299655795097351,
+      "3": 0.29367518424987793
+     },
+     "confidence": 0.5065179727971554
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision bans medical cannabis dispensaries as prohibited uses in all zones, while the state provision expressly bars municipalities from prohibiting retail sales by permitted medical cannabis dispensaries, so the municipal ban conflicts with and exceeds state authority."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Rolling-chair passing rules",
+  "citation": "Ch 369, \u00a7 369-8",
+  "quote": "It shall be unlawful for chairs to be operated in the same direction abreast of or alongside each other, except when passing each other, and not more than one rolling chair shall pass another rolling chair at the same time and place. No rolling chair shall pass another rolling chair except by passing towards the center.",
+  "why": "It regulates human-powered boardwalk rickshaws with lane-discipline passing rules more typical of motor-vehicle traffic.",
+  "quote_verified": true
+ },
+ "slug": "bradley-beach-borough",
+ "town_chars": 6691625,
+ "town_chars_deduped": 1030363,
+ "usage": {
+  "prompt_tokens": 338710,
+  "completion_tokens": 22524,
+  "total_tokens": 361234,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 21652
+  }
+ }
+}

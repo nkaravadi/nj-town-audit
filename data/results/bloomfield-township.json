@@ -1,0 +1,30 @@
+{
+ "town": "Bloomfield Township",
+ "stance": {
+  "summary": "No cannabis business prohibition appears in the code; Bloomfield taxes cannabis establishments at the state-maximum rates of 2% on cultivator, manufacturer and retailer receipts and 1% on wholesaler receipts.",
+  "bans_retail": false,
+  "tax_rate": "2% on cultivator, manufacturer, and retailer receipts; 1% on wholesaler receipts"
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Police officer decides taxi fare disputes",
+  "citation": "Ch. 526, \u00a7 526-14",
+  "quote": "it shall be the duty of such driver, at the request of the passenger, to convey the passenger to the police station and thereto submit the question to the officer in charge thereof, and the determination of such question by the officer shall be final as between the passenger and the driver.",
+  "why": "It requires a cabdriver to chauffeur a fare-disputing passenger to the police station and makes the officer's ruling final, an unusual delegation of civil dispute resolution to police.",
+  "quote_verified": true
+ },
+ "slug": "bloomfield-township",
+ "town_chars": 1387424,
+ "town_chars_deduped": 1074343,
+ "usage": {
+  "prompt_tokens": 360227,
+  "completion_tokens": 11650,
+  "total_tokens": 371877,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11193
+  }
+ }
+}

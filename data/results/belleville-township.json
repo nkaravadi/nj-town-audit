@@ -1,0 +1,69 @@
+{
+ "town": "Belleville Township",
+ "stance": {
+  "summary": "Belleville regulates cannabis establishment operating hours and maintains a Cannabis chapter, but the supplied text does not state whether retail is banned or allowed, and no cannabis transfer tax rate is stated.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "conflict",
+   "title": "Paraphernalia ban reaches lawful cannabis display and sale",
+   "town_citation": "\u00a7 3-27.1",
+   "town_quote": "No person shall advertise, display, sell or offer to sell any type of syringe, needle, eye dropper, spoon, pipe, testing kit, rolling paper, or other paraphernalia or appliances designed for or ordinarily used in smoking, testing, weighing, measuring, injecting, cooking or sniffing marijuana, cocaine, opium, hashish or other controlled dangerous substances as defined by N.J.S.A. 24:21-1, et seq.",
+   "state_citation": "N.J.S.A. 2C:35-10b",
+   "state_quote": "or provided by a cannabis handler certification issued pursuant P.L.2021, c.16 (C.24:6I-31 et al.) and are consistent with the relevant definitions set forth in section 3 of P.L.2021, c.16 (C.24:6I-33): a. manufacturing, possessing, or purchasing cannabis paraphernalia or the sale of cannabis paraphernalia to a person who is 21 years of age or older;",
+   "explanation": "Belleville makes it unlawful to display or sell pipes, rolling papers, and similar marijuana paraphernalia, while state law expressly authorizes cannabis paraphernalia sales to adults 21 and older by licensed entities. A licensed Belleville cannabis retailer could not display or sell rolling papers or pipes without facing local penalties, so the ordinance is preempted as applied to lawful cannabis commerce.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9939075112342834
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.307373285293579,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.003450342221185565,
+      "1": 0.0636938214302063,
+      "2": 0.5548878908157349,
+      "3": 0.377967894077301
+     },
+     "confidence": 0.5514376000501215
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal ban on selling or displaying marijuana paraphernalia conflicts with the state provision authorizing certified cannabis handlers to sell cannabis paraphernalia to persons 21 or older."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Eight-foot horse-meat sign",
+  "citation": "\u00a7 16-6.8",
+  "quote": "There shall be displayed in every shop selling horse flesh a sign at least eight feet long, and two feet wide upon which shall be printed in letters not less than six inches in height and four inches in width the words \"Horse flesh sold here,\" and a sign shall be conspicuously displayed",
+  "why": "It requires every shop selling horse meat to display an eight-foot by two-foot sign with six-inch letters, an extraordinary remnant of early 20th-century food regulation.",
+  "quote_verified": true
+ },
+ "slug": "belleville-township",
+ "town_chars": 2731423,
+ "town_chars_deduped": 1400000,
+ "usage": {
+  "prompt_tokens": 431389,
+  "completion_tokens": 20750,
+  "total_tokens": 452139,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 19911
+  }
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "town": "Edison Township",
+ "stance": {
+  "summary": "Edison's supplied code contains no operative cannabis-business provisions; its Disposition List shows a 2021 cannabis amendment to Chapters 11 and 37, but that text is not included, so the Township's stance cannot be determined.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Blanket pre-employment drug test lacks medical-cannabis explanation process",
+   "town_citation": "\u00a7 4-3.6",
+   "town_quote": "Drug and Alcohol Test. Any applicant for employment with the Township prior to being hired shall be subject to a pre-employment testing in accordance with the provisions of the Township Drug and Alcohol Policy. No person shall be hired by the Township of Edison without passing the pre-employment drug and alcohol test.",
+   "state_citation": "N.J.S.A. 24:6I-6.1(b)(1)",
+   "state_quote": "If an employer has a drug testing policy and an employee or job applicant tests positive for cannabis, the employer shall offer the employee or job applicant an opportunity to present a legitimate medical explanation for the positive test result, and shall provide written notice of the right to explain to the employee or job applicant.",
+   "explanation": "Edison requires every applicant to pass a pre-employment drug and alcohol test, with no stated exception for lawful medical-cannabis use. State law does not forbid pre-employment screening, but for a registered medical patient who tests positive it requires notice and an opportunity to explain before an adverse hiring decision. The Township's actual Drug and Alcohol Policy is not reproduced in the supplied code, so the absence of that safeguard is ambiguous rather than a proven violation.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.20012827217578888
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.5932023786008358,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.07007188349962234,
+      "1": 0.31824880838394165,
+      "2": 0.5600845217704773,
+      "3": 0.05159484222531319
+     },
+     "confidence": 0.4900125823915005
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision makes passing a pre-employment drug test an absolute condition of hire, without providing the state-mandated opportunity to present a legitimate medical explanation for a cannabis-positive result or written notice of that right, so it conflicts with the state requirement as applied to cannabis."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Ban on political fundraising by private phone inside a municipal building",
+  "citation": "\u00a7 4-9.3",
+  "quote": "This subsection shall include solicitation or acceptance of political contributions made over a private cell phone or by use of a private computer, if the person soliciting or accepting the political contribution, is in any room or building occupied in the discharge of official municipal business.",
+  "why": "It reaches political fundraising done on an official's own phone or computer merely because the official is standing in a municipal building.",
+  "quote_verified": true
+ },
+ "slug": "edison-township",
+ "town_chars": 150538,
+ "town_chars_deduped": 123780,
+ "usage": {
+  "prompt_tokens": 148324,
+  "completion_tokens": 11080,
+  "total_tokens": 159404,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10611
+  }
+ }
+}

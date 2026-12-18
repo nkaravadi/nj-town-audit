@@ -1,0 +1,69 @@
+{
+ "town": "Bordentown City",
+ "stance": {
+  "summary": "The City permits and locally licenses a limited cannabis market (up to two cultivators, two manufacturers, two retailers, and one delivery service), prohibits wholesalers and distributors, and imposes transfer taxes at the stated rates.",
+  "bans_retail": false,
+  "tax_rate": "2% medical cannabis transfer tax; 2% cultivator, 2% manufacturer, 1% wholesaler, and 2% retailer transfer tax"
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Local license requirement may reach delivery services delivering into town",
+   "town_citation": "\u00a7 139-6",
+   "town_quote": "It is the intent of this article that no cannabis business may lawfully operate in the City of Bordentown without the issuance of a state license and full regulatory oversight of the cannabis business by the Cannabis Regulatory Commission or other state licensing authority, as well as the issuance of a cannabis business license by the City.",
+   "state_citation": "N.J.S.A. 24:6I-44(k)",
+   "state_quote": "in no case may a municipality restrict the transportation or deliveries of cannabis items to consumers within that municipality by adoption of a municipal ordinance or any other measure, and any restriction to the contrary shall be deemed void and unenforceable.",
+   "explanation": "The City requires a local cannabis business license before any cannabis business may lawfully operate there. If that requirement is applied to an out-of-town delivery service making consumer deliveries into Bordentown, it would function as a municipal restriction on delivery; the ordinance elsewhere says delivery is not prohibited, so the application is ambiguous rather than clearly preempted.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.33399656414985657
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.927724927663803,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.03192215412855148,
+      "1": 0.11606904119253159,
+      "2": 0.7443704605102539,
+      "3": 0.10763832181692123
+     },
+     "confidence": 0.7124483287334442
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "By conditioning lawful operation of any cannabis business, including delivery services, on a City-issued license, the municipal provision would restrict deliveries to consumers within the municipality, which the state provision expressly forbids and deems void."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Citywide drone flight ban below 400 feet",
+  "citation": "\u00a7 150-2",
+  "quote": "Except as otherwise provided in \u00a7 150-3 of this chapter, drones are prohibited from flying in any airspace below 400 feet within the City of Bordentown.",
+  "why": "It bans an entire category of low-altitude drone flight citywide, an unusually broad airspace restriction for a small municipality that also edges into federal aviation regulation.",
+  "quote_verified": true
+ },
+ "slug": "bordentown-city",
+ "town_chars": 6663793,
+ "town_chars_deduped": 1162906,
+ "usage": {
+  "prompt_tokens": 364485,
+  "completion_tokens": 16577,
+  "total_tokens": 381062,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 15653
+  }
+ }
+}

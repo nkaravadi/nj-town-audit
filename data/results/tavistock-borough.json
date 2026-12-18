@@ -1,0 +1,107 @@
+{
+ "town": "Tavistock Borough",
+ "stance": {
+  "summary": "Tavistock prohibits all classes of cannabis establishments, cannabis distributors, and cannabis delivery services from operating in the borough while expressly allowing delivery of cannabis items and related supplies into town, and it imposes no cannabis transfer tax.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Opt-out ordinance adopted outside the statutory 180-day window",
+   "town_citation": "Ordinance No. 3-2024, \u00a7 1 (adopted June 25, 2024)",
+   "town_quote": "Pursuant to section 31b of the New Jersey Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act (P.L. 2021, c. 16), all cannabis establishments, cannabis distributors or cannabis delivery services are hereby prohibited from operating anywhere in Borough of Tavistock, except for the delivery of cannabis items and related supplies by a delivery service.",
+   "state_citation": "N.J.S.A. 24:6I-45(b)",
+   "state_quote": "The failure of a municipality to enact an ordinance prohibiting the operation of one or more classes of cannabis establishment, or cannabis distributors or cannabis delivery services, within 180 days after the effective date of P.L.2021, c.16 (C.24:6I-31 et al.)",
+   "explanation": "Tavistock adopted its comprehensive prohibition in June 2024, more than three years after the 180-day window that followed P.L.2021, c.16's effective date, and before the next 180-day window that opens five years after the initial failure. The statute's structure suggests a municipality may prohibit only during those windows, so the 2024 ordinance's validity as a 24:6I-45(b) prohibition is open to argument, though it would be on firmer ground if treated as an exercise of the borough's separate authority over the number and location of businesses under 24:6I-45(a).",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.8774136304855347
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.159065693616867,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.01680673286318779,
+      "1": 0.11873593926429749,
+      "2": 0.5530421733856201,
+      "3": 0.3114151358604431
+     },
+     "confidence": 0.5362354591488838
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The ordinance was adopted June 25, 2024, long after the 180-day window following the effective date of P.L. 2021, c. 16, so the borough's broad prohibition rests on authority that the state provision time-limits and therefore exceeds what is granted."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Recital implies towns may set delivery-service hours",
+   "town_citation": "Ordinance No. 3-2024, whereas clause describing section 31a",
+   "town_quote": "cannabis distributors or cannabis delivery services allowed to operate within their boundaries, as well as the location manner and times operation of such establishments, distributors or delivery services",
+   "state_citation": "N.J.S.A. 24:6I-45(a)(1)",
+   "state_quote": "the location, manner, and times of operation of establishments and distributors, but the time of operation of delivery services shall be subject only to regulation by the commission",
+   "explanation": "The recital treats delivery services as subject to municipal rules on times of operation, but the statute reserves delivery-service hours to the Cannabis Regulatory Commission. Because this appears only in a whereas clause and the operative section prohibits rather than time-regulates delivery, it has no direct effect, though it could invite an unlawful future restriction.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9688284397125244
+    },
+    "severity": {
+     "type": "score",
+     "score": 0.9254263998009264,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.13781403005123138,
+      "1": 0.8066494464874268,
+      "2": 0.047832682728767395,
+      "3": 0.007703862618654966
+     },
+     "confidence": 0.7989455619826913
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The ordinance claims municipal authority over the times of operation of delivery services, which N.J.S.A. 24:6I-45(a)(1) reserves exclusively to the commission, so it exceeds the authority the state provision grants."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Entire governing body sits as the planning board under the 'doctrine of necessity'",
+  "citation": "Ordinance No. 3-2021, \u00a7 301 (Combined Planning Board)",
+  "quote": "There is hereby established, pursuant to the requirements of the Municipal Land Use Law and the legal doctrine of necessity a Combined Planning Board, consisting of the three (3) members of the Mayor and Board of Commissioners of the Borough of Tavistock.",
+  "why": "A borough with only four residential households makes its entire three-member governing body the planning board, justified by the 'doctrine of necessity,' with a two-member quorum and two affirmative votes enough to grant a variance.",
+  "quote_verified": true
+ },
+ "slug": "tavistock-borough",
+ "town_chars": 335648,
+ "town_chars_deduped": 167974,
+ "usage": {
+  "prompt_tokens": 160385,
+  "completion_tokens": 18342,
+  "total_tokens": 178727,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 17569
+  }
+ }
+}

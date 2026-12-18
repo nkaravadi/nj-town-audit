@@ -1,0 +1,69 @@
+{
+ "town": "Atlantic Highlands Borough",
+ "stance": {
+  "summary": "Atlantic Highlands bans no cannabis class: since Ord. No. 09-2025 (6-16-2025) it locally licenses cultivation, manufacturing, wholesale, distribution and retail sale, bars on-site consumption, and imposes a local transfer tax of 2% for cultivators, manufacturers and retailers and 1% for wholesalers.",
+  "bans_retail": false,
+  "tax_rate": "2% for cannabis cultivator, manufacturer, and/or retailer; 1% for wholesalers (\u00a7 211-15)"
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Midnight-to-5 a.m. business curfew can reach delivery services",
+   "town_citation": "Ch. 110, \u00a7 110-1",
+   "town_quote": "No business or commercial establishment to which the public is invited within the Central Business District or the Historic Business District, as set forth in Chapter 150, Development Regulations, as amended or as may hereafter be amended or supplemented, shall be open to the public or conduct any such business, operations or activities in any manner before 5:00 a.m.",
+   "state_citation": "N.J.S.A. 24:6I-45a(1)",
+   "state_quote": "governing the number of cannabis establishments, distributors, or delivery services, as well as the location, manner, and times of operation of establishments and distributors, but the time of operation of delivery services shall be subject only to regulation by the commission",
+   "explanation": "The Borough's general hours cap keeps public-facing businesses in the Central and Historic Business Districts closed between midnight and 5:00 a.m., which would reach a cannabis delivery service sited or dispatching there. The state reserves delivery-service operating hours exclusively to the Cannabis Regulatory Commission, so the ordinance is preempted as applied to deliveries even though it may lawfully limit retailer and distributor hours.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9970970153808594
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.9805172234773636,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.010715482756495476,
+      "1": 0.16526299715042114,
+      "2": 0.6568102836608887,
+      "3": 0.16721121966838837
+     },
+     "confidence": 0.6460948176681995
+    }
+   },
+   "verifier": {
+    "verdict": "unclear",
+    "reason": "The municipal rule is a general 5:00 a.m. opening restriction, so whether it conflicts depends on whether it is applied to cannabis delivery services, whose hours the state reserves exclusively to the commission."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "All-night fire watch as a camping-permit condition",
+  "citation": "Ch. 120, Art. I, \u00a7 120-6",
+  "quote": "The eligible group's adult leader must agree to have an \"all night\" fire/safety watch. A person or rotating shift of persons, awake and alert throughout the night to protect the health, safety and well-being of the entire group of campers.",
+  "why": "A standard overnight youth camping permit is conditioned on a literally sleepless rotating fire watch, a level of operational detail rarely written into municipal code.",
+  "quote_verified": true
+ },
+ "slug": "atlantic-highlands-borough",
+ "town_chars": 4744999,
+ "town_chars_deduped": 964330,
+ "usage": {
+  "prompt_tokens": 318889,
+  "completion_tokens": 38119,
+  "total_tokens": 357008,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 37047
+  }
+ }
+}

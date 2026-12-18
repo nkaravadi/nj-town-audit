@@ -1,0 +1,145 @@
+{
+ "town": "Belvidere Town",
+ "stance": {
+  "summary": "Belvidere permits all cannabis license classes but caps each class at one permit plus one microbusiness permit, limits Class 5 retail to the B, C and B/LM Districts, and imposes a local transfer tax of 2% on cultivators, manufacturers and retailers and 1% on wholesalers.",
+  "bans_retail": false,
+  "tax_rate": "2% cannabis cultivator; 2% cannabis manufacturer; 1% cannabis wholesaler; 2% cannabis retailer"
+ },
+ "findings": [
+  {
+   "kind": "conflict",
+   "title": "Public cannabis possession and non-smoking consumption banned",
+   "town_citation": "Ch. 212, Art. III, \u00a7 212-9",
+   "town_quote": "No person shall consume, use, smoke, vape, aerosolize, imbibe or possess in any open container any cannabis or cannabis product in or upon any public or quasi-public place.",
+   "state_citation": "N.J.S.A. 24:6I-52(b)(4); N.J.S.A. 2C:35-10a",
+   "state_quote": "further provided that municipalities may not prohibit delivery, possession, or consumption of cannabis items by a person 21 years of age or older as permitted by section 46 of P.L.2021, c.16 (C.2C:35-10a)",
+   "explanation": "State law makes adult cannabis possession lawful and expressly bars municipalities from prohibiting possession or consumption as permitted. The town may prohibit public smoking or vaping, but this provision also reaches mere possession in an open container and non-smoking consumption in public or quasi-public places.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9923645257949829
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.0652211606502533,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.006660975515842438,
+      "1": 0.11498476564884186,
+      "2": 0.6848263144493103,
+      "3": 0.1935279220342636
+     },
+     "confidence": 0.6781653612852097
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal ban prohibits possession and consumption of cannabis in public or quasi-public places without limiting it to persons under 21, exceeding the state provision's express bar on municipal prohibitions of possession or consumption by adults 21 and older."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Vehicle open-container possession ban may reach lawful transport",
+   "town_citation": "Ch. 212, Art. III, \u00a7 212-10",
+   "town_quote": "No person shall consume, use, smoke, vape, aerosolize, imbibe or possess in any open container any cannabis or cannabis products in or upon and private vehicle while the vehicle is in motion or parked upon and such public or quasi-public place.",
+   "state_citation": "N.J.S.A. 2C:35-10a; N.J.S.A. 24:6I-8",
+   "state_quote": "Possessing, displaying, purchasing, or transporting: cannabis paraphernalia; one ounce (28.35 grams) or less of useable cannabis; the equivalent of one ounce (28.35 grams) or less of usable cannabis as a cannabis product in solid, liquid, or concentrate form, based upon an equivalency calculation for different product forms",
+   "explanation": "State law protects adult possession and transport of cannabis within statutory limits, and its vehicle provisions focus on smoking and impairment rather than mere possession. The town's open-container ban may be a safety measure, but it is not expressly limited to impaired driving or public smoking.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.8964830636978149
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.8039909601211548,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.027236327528953552,
+      "1": 0.23587661981582642,
+      "2": 0.6425465941429138,
+      "3": 0.09434038400650024
+     },
+     "confidence": 0.6153103411197662
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision bans possession of cannabis in an open container in a vehicle in public places, which conflicts with the state provision permitting possession of one ounce or less of cannabis."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Microbusiness definition exceeds state grow-area cap",
+   "town_citation": "Ch. 212, Art. II, \u00a7 212-7 (definition of 'Microbusiness')",
+   "town_quote": "Operate a cannabis establishment occupying an area no more than 2,500 square feet, and in the case of a cannabis cultivator, grow cannabis on an area more than 2,500 square feet measured on a horizontal plane and grow that plane no higher than 24 feet;",
+   "state_citation": "N.J.S.A. 24:6I-33 (definition of 'Microbusiness')",
+   "state_quote": "operate a cannabis establishment occupying an area of no more than 2,500 square feet, and in the case of a cannabis cultivator, grow cannabis on an area no more than 2,500 square feet measured on a horizontal plane and grow above that plane not higher than 24 feet;",
+   "explanation": "The town definition says a cultivator microbusiness may grow on an area 'more than 2,500 square feet,' while state law caps the grow area at no more than 2,500 square feet. This appears to be a drafting error, but it could create confusion about local microbusiness eligibility.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9933761954307556
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.5578466840088367,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.025005752220749855,
+      "1": 0.4262346029281616,
+      "2": 0.5146669149398804,
+      "3": 0.034092750400304794
+     },
+     "confidence": 0.4896611422300339
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal definition permits a cannabis cultivator to grow on an area 'more than 2,500 square feet,' which is less restrictive than and directly contradicts the state's 'no more than 2,500 square feet' cap, thereby exceeding the authority granted by N.J.S.A. 24:6I-33."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Skateboard and roller-skate confiscation",
+  "citation": "Ch. 410, \u00a7 410-5",
+  "quote": "Any person found to have violated this chapter shall, upon conviction, be liable for the following fines and penalties: first offense, a fine of $25; second offense, a fine of $50 and confiscation of the coasting vehicle; third and subsequent offenses, a fine of $100 and confiscation of the coasting vehicle.",
+  "why": "It treats skateboards, scooters and roller skates as 'coasting vehicles' and authorizes the Town to confiscate them for repeat offenses in the business district.",
+  "quote_verified": true
+ },
+ "slug": "belvidere-town",
+ "town_chars": 4957633,
+ "town_chars_deduped": 957222,
+ "usage": {
+  "prompt_tokens": 318128,
+  "completion_tokens": 26726,
+  "total_tokens": 344854,
+  "prompt_tokens_details": {
+   "cached_tokens": 318080
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 25497
+  }
+ }
+}

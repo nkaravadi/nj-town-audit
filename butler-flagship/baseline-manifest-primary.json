@@ -1,0 +1,72 @@
+{
+ "variant": "primary",
+ "cap_chars": 384000,
+ "prompt_chars": 381819,
+ "tokens_est_chars_div_4": 95454,
+ "tokens_est_4.20": 90909,
+ "tokens_est_4.67": 81760,
+ "town_chunks_total": 1030,
+ "state_chunks_total": 9027,
+ "excerpt_chunks_used": 225,
+ "prompt_sha256": "6010ec593b831cbd8218906a8044c2b4ed4a3aa94fee546dff8d705f3aa0926a",
+ "per_topic": {
+  "permits": {
+   "town_chars": 22953,
+   "state_chars": 22989,
+   "town_chunks": 13,
+   "state_chunks": 15
+  },
+  "fees_taxes": {
+   "town_chars": 22801,
+   "state_chars": 23003,
+   "town_chunks": 13,
+   "state_chunks": 15
+  },
+  "parking_traffic": {
+   "town_chars": 22850,
+   "state_chars": 23013,
+   "town_chunks": 13,
+   "state_chunks": 16
+  },
+  "zoning": {
+   "town_chars": 22918,
+   "state_chars": 22998,
+   "town_chunks": 13,
+   "state_chunks": 14
+  },
+  "records_rights": {
+   "town_chars": 22926,
+   "state_chars": 23023,
+   "town_chunks": 13,
+   "state_chunks": 16
+  },
+  "property": {
+   "town_chars": 22696,
+   "state_chars": 22998,
+   "town_chunks": 13,
+   "state_chunks": 16
+  },
+  "penalties": {
+   "town_chars": 22742,
+   "state_chars": 23017,
+   "town_chunks": 13,
+   "state_chunks": 15
+  },
+  "preempted_licensing": {
+   "town_chars": 22880,
+   "state_chars": 22817,
+   "town_chunks": 13,
+   "state_chunks": 14
+  }
+ },
+ "queries": {
+  "permits": "permit license approval application conditions municipality shall not preempt void",
+  "fees_taxes": "fee tax charge maximum shall not exceed cap gross receipts municipality",
+  "parking_traffic": "parking traffic speed limit street vehicle ordinance authority shall not",
+  "zoning": "zoning land use development approval notice protected use municipality shall",
+  "records_rights": "public records access fee copies open public meetings civil rights shall",
+  "property": "property maintenance housing inspection lien enforcement remedy municipality penalty",
+  "penalties": "fine imprisonment penalty maximum municipal ordinance violation shall not exceed",
+  "preempted_licensing": "delivery licensing restrict municipality void unenforceable exclusive authority preempt"
+ }
+}

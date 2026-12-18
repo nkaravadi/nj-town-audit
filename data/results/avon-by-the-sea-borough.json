@@ -1,0 +1,30 @@
+{
+ "town": "Avon By The Sea Borough",
+ "stance": {
+  "summary": "The code contains no operative cannabis-business prohibition or transfer tax; its cannabis rules only restrict public smoking/vaping and related use, so retail is not banned and no tax rate is stated.",
+  "bans_retail": false,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Blanket bow-and-arrow ban",
+  "citation": "\u00a7\u00a7 73-1, 73-2",
+  "quote": "It shall be unlawful for any person to use or have in his possession or under his control any poison arrow, arrow with explosive tip or any bow which is drawn, held or released by mechanical means. It shall be unlawful for any person to use any type of bow and arrow within the Borough of Avon-by-the-Sea.",
+  "why": "It bars all archery within the Borough, not merely hunting or unsafe discharge.",
+  "quote_verified": false
+ },
+ "slug": "avon-by-the-sea-borough",
+ "town_chars": 3726641,
+ "town_chars_deduped": 890913,
+ "usage": {
+  "prompt_tokens": 310393,
+  "completion_tokens": 21119,
+  "total_tokens": 331512,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 20668
+  }
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "town": "Andover Borough",
+ "stance": {
+  "summary": "Andover limits rather than bans cannabis businesses: its zoning allows up to two retailers in C-1, wholesalers/distributors in C-1, C-3 and IP, and one manufacturer in IP, prohibits cultivators and Class 6 delivery operations while expressly excepting delivery, and imposes a local transfer tax of 1% wholesale, 2% retail and 2% manufacturing.",
+  "bans_retail": false,
+  "tax_rate": "1% wholesaler; 2% retailer; 2% manufacturer (no distributor rate stated)"
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Manufacturer limited to pre-manufactured cannabis inputs",
+   "town_citation": "\u00a7 134-66.4 (Manufacturers permitted)",
+   "town_quote": "Only pre-manufactured cannabis product may be used by the manufacturer in combination with non-cannabis products and/or ingredients. The pre-manufactured cannabis product used by the manufacturer must be received by the manufacturer from another cannabis manufacturer or from another manufacturing facility of the manufacturer.",
+   "state_citation": "N.J.S.A. 24:6I-33",
+   "state_quote": "\"Cannabis manufacturer\" means any licensed person or entity that processes cannabis items in this State by purchasing or otherwise obtaining usable cannabis, manufacturing, preparing, and packaging cannabis items and selling, and optionally transporting, these items to other cannabis manufacturers, cannabis wholesalers, or cannabis retailers, but not to consumers.",
+   "explanation": "The state manufacturer license expressly contemplates buying usable cannabis and processing it into cannabis items. Andover instead allows only pre-manufactured cannabis product sourced from another manufacturer, which narrows the state-authorized business model; it is at least in tension with the state licensing scheme.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9480088353157043
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.1389953568577766,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.00620150426402688,
+      "1": 0.08412709087133408,
+      "2": 0.6741460561752319,
+      "3": 0.23552538454532623
+     },
+     "confidence": 0.6679445160552859
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal rule restricts manufacturers to pre-manufactured cannabis inputs from another manufacturer or facility, while the state definition authorizes manufacturers to obtain usable cannabis and process it into cannabis items."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Park rule could reach lawful adult cannabis possession or use",
+   "town_citation": "\u00a7 99-3",
+   "town_quote": "Have illegal and controlled substances in one's possession; nor shall any person in the park be under the influence of any illegal and controlled substance.",
+   "state_citation": "N.J.S.A. 24:6I-52(b)(4)",
+   "state_quote": "further provided that municipalities may not prohibit delivery, possession, or consumption of cannabis items by a person 21 years of age or older as permitted by section 46 of P.L.2021, c.16 (C.2C:35-10a)",
+   "explanation": "The park ordinance bars illegal controlled substances and being under their influence, but adult cannabis possession and consumption are lawful under state law. Because the ordinance does not name cannabis and uses \"illegal,\" it is ambiguous, but applying it to lawful cannabis would exceed municipal authority.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.6497827172279358
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.535033330321312,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.06823226064443588,
+      "1": 0.40247204899787903,
+      "2": 0.455325722694397,
+      "3": 0.07396994531154633
+     },
+     "confidence": 0.3870934844017029
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision broadly bars possession of and being under the influence of controlled substances, which would include cannabis items that the state provision expressly forbids municipalities from prohibiting for persons 21 and older."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Cone-shaped salt pile must be rebuilt after use",
+  "citation": "\u00a7 107-3",
+  "quote": "Loose materials shall be formed in a cone-shaped storage pile. If loading or unloading activities alter the cone-shape during daily activities, tracked materials shall be swept back into the storage pile, and the storage pile shall be reshaped into a cone after use;",
+  "why": "It requires de-icing material to be kept as a literal cone and reshaped after every loading or unloading, an unusually fussy and specific enforceable standard.",
+  "quote_verified": true
+ },
+ "slug": "andover-borough",
+ "town_chars": 4269999,
+ "town_chars_deduped": 966297,
+ "usage": {
+  "prompt_tokens": 319913,
+  "completion_tokens": 24823,
+  "total_tokens": 344736,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 24065
+  }
+ }
+}

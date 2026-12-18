@@ -1,0 +1,107 @@
+{
+ "town": "Bethlehem Township",
+ "stance": {
+  "summary": "Bethlehem Township's code contains no cannabis business ordinance, so it neither bans nor affirmatively permits cannabis establishments and states no local cannabis transfer tax.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Generic peddling hours could reach cannabis delivery",
+   "town_citation": "\u00a7 115-10",
+   "town_quote": "No person duly licensed shall hawk, or peddle before 8:00 a.m. or after 6:00 p.m., prevailing time, nor at any time on the day commonly called \"Sunday.\" This provision shall not apply to exempt organizations.",
+   "state_citation": "N.J.S.A. 24:6I-45a(1)",
+   "state_quote": "governing the number of cannabis establishments, distributors, or delivery services, as well as the location, manner, and times of operation of establishments and distributors, but the time of operation of delivery services shall be subject only to regulation by the commission;",
+   "explanation": "The peddling chapter sets licensed-seller hours and a Sunday ban, and its broad definitions of merchandise and peddler could be read to cover a cannabis delivery service. If applied that way, the local hours would regulate delivery times that the state reserves to the commission; because the ordinance never mentions cannabis, this is an ambiguity rather than a definite conflict.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.7034012675285339
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.7334815487265587,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.04554053395986557,
+      "1": 0.28438541293144226,
+      "2": 0.5611259341239929,
+      "3": 0.10894808918237686
+     },
+     "confidence": 0.5155854299664497
+    }
+   },
+   "verifier": {
+    "verdict": "unclear",
+    "reason": "The municipal ordinance restricts hawking/peddling hours generally, while the state provision reserves only cannabis delivery-service operating times to the commission, so conflict depends on whether the ordinance applies to cannabis delivery services, which the passages do not establish."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Youth-program screening keeps a narrow cannabis exception",
+   "town_citation": "\u00a7 66-6A(4)",
+   "town_quote": "Involving any controlled dangerous substance or controlled substance analog as set forth in Chapter 35 of Title 2C of the New Jersey Statutes, except for N.J.S.A. 2C:35-10a(4) (minimal amounts of marijuana or hashish); or",
+   "state_citation": "N.J.S.A. 2C:35-10a",
+   "state_quote": "Notwithstanding any other provision of law, the following acts are not unlawful and shall not be an offense or a basis for seizure or forfeiture of assets under N.J.S.2C:64-1 et seq. or other applicable law for persons 21 years of age or older,",
+   "explanation": "The township's background-check rule for youth-program workers disqualifies anyone with a Chapter 35 drug conviction except minimal marijuana amounts. State law now makes adult possession of up to one ounce lawful, so the local exception is narrower than the conduct the state has decriminalized; the rule is a collateral screening consequence, not a cannabis prosecution, so it is a tension rather than a direct conflict.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.22357003390789032
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.1872238982468843,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.14499683678150177,
+      "1": 0.5498666763305664,
+      "2": 0.27805230021476746,
+      "3": 0.02708420716226101
+     },
+     "confidence": 0.5227824486792088
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision still reaches controlled substances that N.J.S.A. 2C:35-10a expressly declares lawful for persons 21 and older, so it conflicts with and exceeds the state provision."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Clerk of Percolation Test Record Results",
+  "citation": "\u00a7 32-3",
+  "quote": "There is hereby created in the Township of Bethlehem the position of Clerk of Percolation Test Record Results, who shall maintain a log of percolation test results which shall be indexed by Tax Map lot and block and street name and shall include all information as stipulated by \u00a7 181-1.",
+  "why": "It creates a dedicated municipal office whose only apparent function is keeping a block-and-lot index of percolation test results.",
+  "quote_verified": true
+ },
+ "slug": "bethlehem-township",
+ "town_chars": 5751511,
+ "town_chars_deduped": 946597,
+ "usage": {
+  "prompt_tokens": 313530,
+  "completion_tokens": 19929,
+  "total_tokens": 333459,
+  "prompt_tokens_details": {
+   "cached_tokens": 313472
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 19265
+  }
+ }
+}

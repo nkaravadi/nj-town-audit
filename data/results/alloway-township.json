@@ -1,0 +1,69 @@
+{
+ "town": "Alloway Township",
+ "stance": {
+  "summary": "The code has no cannabis-specific ordinance, so the Township states no express cannabis-business policy and imposes no local cannabis transfer tax.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Lake rule may reach lawful cannabis possession or impairment",
+   "town_citation": "\u00a7 42-7(18)",
+   "town_quote": "No person shall possess any controlled dangerous substance or its analogue, as defined under the laws of the State of New Jersey or be under the influence of intoxicating liquor or drugs while there.",
+   "state_citation": "N.J.S.A. 24:6I-52(b)(4)",
+   "state_quote": "further provided that municipalities may not prohibit delivery, possession, or consumption of cannabis items by a person 21 years of age or older as permitted by section 46 of P.L.2021, c.16 (C.2C:35-10a)",
+   "explanation": "The lake rule is a general controlled-dangerous-substance and intoxication provision, not a cannabis ordinance, so it is ambiguous whether it reaches lawful cannabis. If applied to cannabis, it would penalize possession or consumption that State law permits for adults 21 and older, and it could also burden authorized medical use; public smoking or vaping remains separately prohibited.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.919610321521759
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.8575138449668884,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.020887156948447227,
+      "1": 0.19868570566177368,
+      "2": 0.6824531555175781,
+      "3": 0.09797394275665283
+     },
+     "confidence": 0.661566037684679
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal ban on possessing controlled substances or being under the influence of drugs can reach cannabis possession or consumption by adults 21 and older, which N.J.S.A. 24:6I-52(b)(4) expressly bars municipalities from prohibiting."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Township demands ignition and door keys to a private trailer",
+  "citation": "Ch. 106, \u00a7 106-6",
+  "quote": "Prior to placing any trailer having its own motor power on a lot as a temporary housing trailer, the applicant (i.e., the owner of the trailer) must give Alloway Township a set of ignition and door keys for the trailer.",
+  "why": "The license condition makes the Township holder of keys to a privately owned temporary dwelling, an unusually intrusive enforcement mechanism.",
+  "quote_verified": true
+ },
+ "slug": "alloway-township",
+ "town_chars": 3880626,
+ "town_chars_deduped": 542528,
+ "usage": {
+  "prompt_tokens": 232796,
+  "completion_tokens": 9436,
+  "total_tokens": 242232,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9045
+  }
+ }
+}

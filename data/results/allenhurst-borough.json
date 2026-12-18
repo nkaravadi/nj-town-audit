@@ -1,0 +1,107 @@
+{
+ "town": "Allenhurst Borough",
+ "stance": {
+  "summary": "Allenhurst prohibits all six classes of cannabis establishments, distributors, and delivery services (with a medical carve-out), so retail is banned and no municipal cannabis transfer tax is stated.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "conflict",
+   "title": "2018 cannabis sale ban left in code without re-enactment",
+   "town_citation": "\u00a7 4-5.3",
+   "town_quote": "Any activity involving the sale of marijuana or marijuana paraphernalia for recreational purposes, including but not limited to the establishment of any marijuana retail facility, is prohibited in the Borough of Allenhurst. Nothing herein shall affect a licensed medical marijuana facility operating pursuant to the New Jersey \"Compassionate Use Medical Cannabis Act,\" N.J.S.A. 24:6I-1 et seq.",
+   "state_citation": "N.J.S.A. 24:6I-45b",
+   "state_quote": "any ordinance enacted by a municipality prior to the effective date of this section addressing the issue of prohibiting one or more types of cannabis-related activities within the jurisdiction of the municipality is null and void",
+   "explanation": "Section 4-5 was adopted in 2018, before the 2021 Act, and was not itself re-enacted under the specific municipal prohibition authority. The State makes such pre-2021 prohibitions null and void, and the later \u00a726-4.1 prohibition does not cure this stale section.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9933172464370728
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.7521979808807373,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.03976374492049217,
+      "1": 0.30152130126953125,
+      "2": 0.5254679918289185,
+      "3": 0.13324689865112305
+     },
+     "confidence": 0.48570431023836136
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal ban on recreational marijuana sales prohibits cannabis-related activity that the state statute declares null and void for ordinances enacted before its effective date, so it conflicts with state law."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Blanket delivery-service ban may reach deliveries into town",
+   "town_citation": "\u00a7 26-4.1",
+   "town_quote": "Henceforth, any and all cannabis establishments, cannabis distributors, cannabis sales, cannabis paraphernalia sales, cannabis cultivators or cannabis delivery services are hereby prohibited from operating anywhere in Borough of Allenhurst.",
+   "state_citation": "N.J.S.A. 24:6I-44k",
+   "state_quote": "in no case may a municipality restrict the transportation or deliveries of cannabis items to consumers within that municipality by adoption of a municipal ordinance or any other measure, and any restriction to the contrary shall be deemed void and unenforceable.",
+   "explanation": "The State expressly bars local restrictions on deliveries into a municipality, even though it allows a town to prohibit the operation of a delivery-service class. Because Allenhurst bans 'any and all' delivery services from 'operating anywhere,' it is ambiguous whether it would be applied to out-of-town deliveries, which would be void.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.6287185549736023
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.8977280408143997,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.037936121225357056,
+      "1": 0.177139550447464,
+      "2": 0.6341845393180847,
+      "3": 0.15073980391025543
+     },
+     "confidence": 0.5962484031915665
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "By banning cannabis delivery services outright, the municipal ordinance restricts deliveries of cannabis items to consumers within the municipality, which the state statute expressly forbids and deems void and unenforceable."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Animal House Bond",
+  "citation": "\u00a7 9-5.2d",
+  "quote": "The municipality may enforce a bond thus requiring an action in the Superior Court, and shall be entitled to an injunction prohibiting the landlord from making or renewing any lease of the affected premises for residential purposes until that bond or equivalent security, in satisfactory form and amount, has been deposited with the municipality.",
+  "why": "It lets the Borough demand a bond from a landlord and block further residential leasing because of tenants' conduct.",
+  "quote_verified": true
+ },
+ "slug": "allenhurst-borough",
+ "town_chars": 10328211,
+ "town_chars_deduped": 1082169,
+ "usage": {
+  "prompt_tokens": 349849,
+  "completion_tokens": 20307,
+  "total_tokens": 370156,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 19672
+  }
+ }
+}

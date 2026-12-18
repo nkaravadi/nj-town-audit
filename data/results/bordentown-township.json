@@ -1,0 +1,107 @@
+{
+ "town": "Bordentown Township",
+ "stance": {
+  "summary": "Bordentown Township prohibits all adult-use cannabis license classes except a preexisting alternative treatment center, which may seek a concurrent Class 5 retail license; it expressly permits delivery into town by outside delivery services and imposes local transfer and user taxes at the statutory rate caps.",
+  "bans_retail": true,
+  "tax_rate": "2% cultivator; 2% manufacturer; 1% wholesaler; 2% retailer (with equivalent user tax)"
+ },
+ "findings": [
+  {
+   "kind": "conflict",
+   "title": "Site-plan approval required for expanded medical dispensary retail",
+   "town_citation": "\u00a7 222-4",
+   "town_quote": "Any proposed cannabis establishment shall be required to submit for site plan review and approval by the Township Planning Board. Site plan review shall include architectural plans that include scaled drawings of the interior and exterior of the premises showing the location of all operations, any seating and waiting areas, waste removal and garbage storage areas.",
+   "state_citation": "N.J.S.A. 24:6I-45(d)(1)",
+   "state_quote": "in a municipality that permits the sale of medical cannabis, irrespective of whether the municipality permits the retail sale of adult-use cannabis items, the Commission shall not require municipal review, consent, or approval as a condition of issuing a Class 5 Cannabis Retailer license for such location.",
+   "explanation": "The town ordinance says an alternative treatment center may hold a concurrent Class 5 retail license only subject to this chapter, including site-plan review and approval. State law instead bars a municipality from requiring its review, consent, or approval as a condition of issuing that co-located Class 5 license.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9846212863922119
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.3878394067287445,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.003968347795307636,
+      "1": 0.06584921479225159,
+      "2": 0.4685570001602173,
+      "3": 0.4616253972053528
+     },
+     "confidence": 0.46458869241178036
+    }
+   },
+   "verifier": {
+    "verdict": "rejected",
+    "reason": "The state provision bars the Commission from requiring municipal review as a licensing condition, whereas the municipal provision exercises local land-use site-plan authority, so no direct conflict or excess of state-granted authority is shown."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Local closing hours may reach delivery services",
+   "town_citation": "\u00a7 222-4",
+   "town_quote": "A cannabis establishment shall not open before 9:00 a.m. or remain open to customers after 9:00 p.m., Monday through Saturday, and shall not remain open to customers after 8:00 p.m. on Sundays.",
+   "state_citation": "N.J.S.A. 24:6I-45(a)(1)",
+   "state_quote": "governing the number of cannabis establishments, distributors, or delivery services, as well as the location, manner, and times of operation of establishments and distributors, but the time of operation of delivery services shall be subject only to regulation by the commission;",
+   "explanation": "The town defines 'cannabis establishment' to include all six license classes, including delivery services, so its closing-hours rule could be read to regulate delivery-service hours. State law allows local control of establishment and distributor hours but reserves delivery-service hours to the commission.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9846563935279846
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.922587275505066,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.017056988552212715,
+      "1": 0.200434148311615,
+      "2": 0.6253734230995178,
+      "3": 0.15713542699813843
+     },
+     "confidence": 0.6083164475858212
+    }
+   },
+   "verifier": {
+    "verdict": "rejected",
+    "reason": "The state provision expressly allows municipalities to govern the times of operation of cannabis establishments and distributors, and the municipal ordinance merely sets opening and closing hours, which falls within that granted authority."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "One-pound, ten-hour rationing for community-cat feeders",
+  "citation": "\u00a7 183-28",
+  "quote": "Feeding areas are limited to no more than one pound of food for no more than 10 hours per day. Overnight feeding is not permitted. Water may be provided at all times. Feeding areas must be maintained in a clean and sanitary condition.",
+  "why": "It turns ordinary cat caregiving into a precisely rationed, time-limited and inspectable activity, as if feeders were operating a regulated food service.",
+  "quote_verified": true
+ },
+ "slug": "bordentown-township",
+ "town_chars": 4061445,
+ "town_chars_deduped": 1095113,
+ "usage": {
+  "prompt_tokens": 348346,
+  "completion_tokens": 19085,
+  "total_tokens": 367431,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 18197
+  }
+ }
+}

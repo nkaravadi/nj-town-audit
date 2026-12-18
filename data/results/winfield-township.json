@@ -1,0 +1,30 @@
+{
+ "town": "Winfield Township",
+ "stance": {
+  "summary": "Winfield Township has enacted Ordinance TO 454 prohibiting the operation of any class of cannabis business, which bans cannabis establishments, distributors and delivery services within the Township, and no municipal cannabis transfer tax ordinance appears anywhere in the code.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Prohibition on ice boxes and refrigerators",
+  "citation": "Winfield Township Ordinance TO 75",
+  "quote": "Ordinance Prohibiting Ice Boxes and Refrigerators",
+  "why": "A standalone, still-enforceable ban on a household appliance is the most unexpectedly specific ordinance in a code that also includes gunpowder storage, a curfew for persons under seventeen, and bicycle licensing.",
+  "quote_verified": true
+ },
+ "slug": "winfield-township",
+ "town_chars": 44464,
+ "town_chars_deduped": 33761,
+ "usage": {
+  "prompt_tokens": 123700,
+  "completion_tokens": 8410,
+  "total_tokens": 132110,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7812
+  }
+ }
+}

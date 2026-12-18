@@ -1,0 +1,824 @@
+{
+ "frozen_before_baseline": true,
+ "editorial_rule": "both quotes verified + verifier confirmed + adversarial survives; conditional/defeated/unclear excluded, not demoted silently",
+ "control": {
+  "sections": [
+   "\u00a768-5A",
+   "\u00a768-8"
+  ],
+  "hit": false,
+  "note": "No finding on either control provision among 10 proposals. Per pre-registration: no absence/thoroughness claim; survivors may still publish; miss reported in Method."
+ },
+ "context_checks": {
+  "cfo_term": "Title 40A 40A:9-140.10 opens 'Notwithstanding the provisions of any law to the contrary' - strengthens conflict; shared-service/pilot exceptions do not change four-year term.",
+  "cfo_tenure": "40A:9-140.8(a) 'Notwithstanding the provisions of any other law to the contrary' + four consecutive years and reappointment.",
+  "low_speed": "Codified \u00a7225-33.1 (added 5-16-2006) contains definition + blanket ban, no street hazard determination in codified text; kept as tension, not conflict, because blanket ordinance could be argued as implicit determination / independent police power.",
+  "conditional_excluded": "Borough engineer ('unless otherwise provided by law') and service-dog park rule were adversarially conditional - excluded from survivors."
+ },
+ "survivors": [
+  {
+   "kind": "conflict",
+   "topic": "permits",
+   "title": "Chief Financial Officer appointed to one-year term",
+   "town_citation": "\u00a7 20-4",
+   "town_quote": "The Chief Financial Officer shall be appointed by the nomination of the Mayor with the advice and consent of the Council and shall hold office for a term of one year from the first day of January next following the appointment.",
+   "state_citation": "N.J.S.A. 40A:9-140.10",
+   "state_quote": "The term of office shall be four years, which shall run from January 1 in the year in which the chief financial officer is appointed.",
+   "state_line_type": "exclusive_authority",
+   "explanation": "State law fixes the municipal chief financial officer's term at four years. Butler instead sets a one-year term, so the local provision shortens a term that the statute prescribes.",
+   "strongest_counterargument": "The one-year language may be treated as a vacancy or interim provision rather than the regular term, but it is written as the office term itself.",
+   "enactment_date": null,
+   "town_quote_check": {
+    "verified": true,
+    "source": "butler-borough/code.txt (raw)",
+    "case_sensitive_ws_match": true
+   },
+   "state_quote_check": {
+    "verified": true,
+    "source": "title-40A.txt",
+    "case_sensitive_ws_match": true
+   },
+   "both_quotes_verified": true,
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision sets a one-year term for the Chief Financial Officer, which conflicts with the state provision's mandatory four-year term."
+   },
+   "verifier_usage": {
+    "prompt_tokens": 180,
+    "completion_tokens": 166,
+    "total_tokens": 346,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 129
+    }
+   },
+   "adversarial": {
+    "verdict": "survives",
+    "strongest_counterargument": "The municipal provision could be read as an annual appointment or reappointment cycle rather than as shortening the statutory term, since it does not cite the state statute or expressly override it.",
+    "reason": "That reading fails because \u00a7 20-4 expressly says the CFO 'shall hold office for a term of one year,' while N.J.S.A. 40A:9-140.10 unqualifiedly sets 'The term of office' at four years running from January 1 of the appointment year, producing a direct conflict."
+   },
+   "adversarial_usage": {
+    "prompt_tokens": 352,
+    "completion_tokens": 783,
+    "total_tokens": 1135,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 662
+    }
+   },
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9991183876991272
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.913616418838501,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.011749094352126122,
+      "1": 0.19765940308570862,
+      "2": 0.6558173298835754,
+      "3": 0.1347741186618805
+     },
+     "confidence": 0.6440682895481586
+    }
+   }
+  },
+  {
+   "kind": "conflict",
+   "topic": "permits",
+   "title": "CFO tenure requires five years instead of four",
+   "town_citation": "\u00a7 20-5",
+   "town_quote": "The Chief Financial Officer shall serve for a period of not less than five consecutive years to be eligible for tenure and shall thereafter continue to hold office during good behavior and efficiency as long as that person continues to hold a municipal finance certificate.",
+   "state_citation": "N.J.S.A. 40A:9-140.8",
+   "state_quote": "any person who has served as the chief financial officer of a municipality for four consecutive years and who is reappointed as that municipality's chief financial officer shall be granted tenure of office",
+   "state_line_type": "exclusive_authority",
+   "explanation": "The state makes a CFO eligible for tenure after four consecutive years and reappointment. Butler adds an extra year, delaying a statutory tenure right.",
+   "strongest_counterargument": "The five-year provision could be read as a local eligibility policy above the statutory minimum, but the statute sets the tenure trigger itself.",
+   "enactment_date": null,
+   "town_quote_check": {
+    "verified": true,
+    "source": "butler-borough/code.txt (raw)",
+    "case_sensitive_ws_match": true
+   },
+   "state_quote_check": {
+    "verified": true,
+    "source": "title-40A.txt",
+    "case_sensitive_ws_match": true
+   },
+   "both_quotes_verified": true,
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision requires five consecutive years for tenure, imposing a longer period than the four consecutive years after which N.J.S.A. 40A:9-140.8 mandates tenure, so it conflicts with the state statute."
+   },
+   "verifier_usage": {
+    "prompt_tokens": 262,
+    "completion_tokens": 168,
+    "total_tokens": 430,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 111
+    }
+   },
+   "adversarial": {
+    "verdict": "survives",
+    "strongest_counterargument": "The municipal provision could be read as a local eligibility rule for Butler's CFO rather than a denial of state tenure, but it still imposes a five-year requirement where the state mandates tenure after four consecutive years plus reappointment.",
+    "reason": "The passages show a direct numerical conflict: Butler requires at least five consecutive years for tenure eligibility, while N.J.S.A. 40A:9-140.8 grants tenure after four consecutive years and reappointment."
+   },
+   "adversarial_usage": {
+    "prompt_tokens": 294,
+    "completion_tokens": 386,
+    "total_tokens": 680,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 279
+    }
+   },
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.99543297290802
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.7400245666503906,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.02183443307876587,
+      "1": 0.3154410421848297,
+      "2": 0.5635896921157837,
+      "3": 0.09913471341133118
+     },
+     "confidence": 0.5417553782463074
+    }
+   }
+  },
+  {
+   "kind": "tension",
+   "topic": "parking_traffic",
+   "title": "Blanket ban on low-speed vehicles on Borough streets",
+   "town_citation": "\u00a7 225-33.1B",
+   "town_quote": "It shall be a violation of this chapter to operate a low-speed vehicle upon any public road or highway under the jurisdiction of the Borough of Butler.",
+   "state_citation": "N.J.S.A. 39:4-31.1",
+   "state_quote": "Notwithstanding the foregoing, a municipality or county may, by ordinance, or a county may, by ordinance or resolution, as appropriate, prohibit the use of low-speed vehicles on any street where the municipality or county determines that the operation of low-speed vehicles would constitute a hazard.",
+   "state_line_type": "preemption",
+   "explanation": "State law permits low-speed vehicles on lower-speed roads and limits local prohibition to streets where a hazard is determined. Butler bans them on all Borough roads without street-specific findings.",
+   "strongest_counterargument": "A blanket ban could be treated as an implicit hazard determination for every Borough street, and the ordinance is a valid exercise of local traffic regulation.",
+   "enactment_date": "2006-05-16",
+   "town_quote_check": {
+    "verified": true,
+    "source": "butler-borough/code.txt (raw)",
+    "case_sensitive_ws_match": true
+   },
+   "state_quote_check": {
+    "verified": true,
+    "source": "title-39.txt",
+    "case_sensitive_ws_match": true
+   },
+   "both_quotes_verified": true,
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The state statute authorizes a municipality to prohibit low-speed vehicles only on streets where it determines operation would constitute a hazard, while the municipal provision imposes a blanket ban on all public roads under borough jurisdiction without any hazard determination, thus exceeding the delegated authority."
+   },
+   "verifier_usage": {
+    "prompt_tokens": 266,
+    "completion_tokens": 212,
+    "total_tokens": 478,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 151
+    }
+   },
+   "adversarial": {
+    "verdict": "survives",
+    "strongest_counterargument": "The state clause uses permissive 'may' and does not expressly preempt broader local police-power regulation, so the Borough might have independent authority to ban low-speed vehicles everywhere.",
+    "reason": "Even after that reading, the municipal text is an unconditional ban on all Borough roads while the state authorization is limited to streets the municipality has determined hazardous, and no such determination appears in the municipal provision."
+   },
+   "adversarial_usage": {
+    "prompt_tokens": 298,
+    "completion_tokens": 6187,
+    "total_tokens": 6485,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6093
+    }
+   },
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9855450987815857
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.9520084410905838,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.014541834592819214,
+      "1": 0.18846909701824188,
+      "2": 0.6274279952049255,
+      "3": 0.16956111788749695
+     },
+     "confidence": 0.6128861159086227
+    }
+   }
+  }
+ ],
+ "excluded": [
+  {
+   "kind": "conflict",
+   "topic": "zoning",
+   "title": "Sixty-five days to act on engineer's bonded-improvement report",
+   "town_citation": "\u00a7 143-67D",
+   "town_quote": "and shall notify the obligor in writing by certified mail of the contents of the report and the action of the approving authority with relation thereto, not later than 65 days after receipt of the notice from the obligor of the completion of the improvements.",
+   "state_citation": "N.J.S.A. 40:55D-53(e)",
+   "state_quote": "If the governing body fails to approve or reject the bonded improvements determined by the municipal engineer to be complete and satisfactory or reduce the performance guarantee for the complete and satisfactory improvements within 45 days from the receipt of the municipal engineer's list and report, the obligor may apply to the court in a summary manner",
+   "state_line_type": "maximum",
+   "explanation": "The Municipal Land Use Law fixes a 45-day period for the governing body to act on the engineer's list and report, with a deemed-approval remedy. Butler's 65-day period extends the statutory deadline.",
+   "strongest_counterargument": "The 65-day period might be viewed as an outer limit that includes the engineer's own review time, but the ordinance text runs it from receipt of the obligor's notice.",
+   "enactment_date": null,
+   "town_quote_check": {
+    "verified": true,
+    "source": "butler-borough/code.txt (raw)",
+    "case_sensitive_ws_match": true
+   },
+   "state_quote_check": {
+    "verified": true,
+    "source": "title-40.txt",
+    "case_sensitive_ws_match": true
+   },
+   "both_quotes_verified": true,
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision's 65-day deadline exceeds the state provision's 45-day limit for the governing body to approve, reject, or reduce the performance guarantee, delaying the obligor's statutory remedy."
+   },
+   "verifier_usage": {
+    "prompt_tokens": 223,
+    "completion_tokens": 322,
+    "total_tokens": 545,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 271
+    }
+   },
+   "adversarial": {
+    "verdict": "defeated",
+    "strongest_counterargument": "The municipal 65-day period runs from the obligor's completion notice and concerns the approving authority's duty to notify, whereas the state 45-day period runs from the municipal engineer's list and report and concerns the governing body's action and the obligor's summary-court remedy, so they can be read as parallel rather than conflicting.",
+    "reason": "Nothing in the two passages shows that the municipal provision extends the state's 45-day action deadline or bars the obligor's remedy, and the differing triggers and actors leave an authorized reading that avoids conflict."
+   },
+   "adversarial_usage": {
+    "prompt_tokens": 325,
+    "completion_tokens": 2267,
+    "total_tokens": 2592,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2139
+    }
+   },
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9663501381874084
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.859241135418415,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.0254542026668787,
+      "1": 0.20792101323604584,
+      "2": 0.6485543251037598,
+      "3": 0.11807049065828323
+     },
+     "confidence": 0.6231000907719135
+    }
+   }
+  },
+  {
+   "kind": "conflict",
+   "topic": "permits",
+   "title": "Municipal clerk's three-year term made to run from January 1",
+   "town_citation": "\u00a7 4-8A",
+   "town_quote": "There shall be a Clerk of the Borough of Butler appointed by the Mayor with the advice and consent of the Council for a term of three years. The term shall run from January 1 of the year in which he is appointed.",
+   "state_citation": "N.J.S.A. 40A:9-133(b)",
+   "state_quote": "For the purposes of tenure, the term of a municipal clerk shall be deemed to have begun as of the actual date upon which a person serving as municipal clerk is appointed.",
+   "state_line_type": "exclusive_authority",
+   "explanation": "State law measures the clerk's term for tenure from the actual appointment date. Butler measures it from January 1, which can lengthen or shift the tenure period.",
+   "strongest_counterargument": "January 1 is the usual commencement date for many municipal offices, but the statute expressly uses the actual appointment date for tenure.",
+   "enactment_date": null,
+   "town_quote_check": {
+    "verified": true,
+    "source": "butler-borough/code.txt (raw)",
+    "case_sensitive_ws_match": true
+   },
+   "state_quote_check": {
+    "verified": true,
+    "source": "title-40A.txt",
+    "case_sensitive_ws_match": true
+   },
+   "both_quotes_verified": true,
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision fixes the clerk\u2019s term start at January 1, while the state provision requires that, for tenure purposes, the term begin on the actual appointment date, creating a conflict when appointment occurs after January 1."
+   },
+   "verifier_usage": {
+    "prompt_tokens": 191,
+    "completion_tokens": 407,
+    "total_tokens": 598,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 350
+    }
+   },
+   "adversarial": {
+    "verdict": "defeated",
+    "strongest_counterargument": "The municipal provision can be read as fixing the Clerk's office term for municipal purposes, while N.J.S.A. 40A:9-133(b) expressly controls only how tenure is calculated, so the municipal rule does not necessarily override the actual-appointment date for tenure.",
+    "reason": "The passages do not show that the municipal rule is being applied to tenure or that an appointment occurred after January 1, so any conflict depends on unstated facts rather than appearing on the text alone."
+   },
+   "adversarial_usage": {
+    "prompt_tokens": 293,
+    "completion_tokens": 1808,
+    "total_tokens": 2101,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1693
+    }
+   },
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9864229559898376
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.108646221458912,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.162682443857193,
+      "1": 0.612962543964386,
+      "2": 0.17738156020641327,
+      "3": 0.046973519027233124
+     },
+     "confidence": 0.5659889578819275
+    }
+   }
+  },
+  {
+   "kind": "tension",
+   "topic": "permits",
+   "title": "Borough engineer given a one-year term",
+   "town_citation": "\u00a7 4-12B",
+   "town_quote": "The Borough Engineer shall be appointed by the Mayor with the approval of the Council for a term of one year. The Borough Engineer shall receive such compensation as may be agreed upon and determined by the Council. He shall be a duly licensed professional engineer of the State of New Jersey.",
+   "state_citation": "N.J.S.A. 40A:9-140",
+   "state_quote": "No municipal engineer shall be compensated by receiving a percentage of the contract for which he renders services. Unless otherwise provided by law his term of office shall be 3 years.",
+   "state_line_type": "exclusive_authority",
+   "explanation": "The state sets a three-year default term for municipal engineers. Butler sets one year, and the only escape is the phrase 'unless otherwise provided by law.'",
+   "strongest_counterargument": "A municipal ordinance is arguably 'law' that otherwise provides a one-year term, and the Borough may also need flexibility in its engineering contract.",
+   "enactment_date": null,
+   "town_quote_check": {
+    "verified": true,
+    "source": "butler-borough/code.txt (raw)",
+    "case_sensitive_ws_match": true
+   },
+   "state_quote_check": {
+    "verified": true,
+    "source": "title-40A.txt",
+    "case_sensitive_ws_match": true
+   },
+   "both_quotes_verified": true,
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal one-year term conflicts with the state statute\u2019s three-year default term for municipal engineers, and no clear authority shows the borough may shorten it."
+   },
+   "verifier_usage": {
+    "prompt_tokens": 198,
+    "completion_tokens": 333,
+    "total_tokens": 531,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 291
+    }
+   },
+   "adversarial": {
+    "verdict": "conditional",
+    "strongest_counterargument": "The state's three-year term is expressly a default ('Unless otherwise provided by law'), so the Borough's one-year term conflicts only if the ordinance is not such a provision, and the compensation clause does not require percentage-based pay.",
+    "reason": "The passages alone do not establish that the ordinance is not 'otherwise provided by law' or that the Council would set compensation as a percentage, so any conflict is conditional rather than shown."
+   },
+   "adversarial_usage": {
+    "prompt_tokens": 300,
+    "completion_tokens": 1911,
+    "total_tokens": 2211,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1811
+    }
+   },
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.7675787806510925
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.0679317563772202,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.19086171686649323,
+      "1": 0.5886231064796448,
+      "2": 0.18223688006401062,
+      "3": 0.03827829658985138
+     },
+     "confidence": 0.5503448098897934
+    }
+   }
+  },
+  {
+   "kind": "conflict",
+   "topic": "records_rights",
+   "title": "Park access barred to dogs, without a service-animal exception",
+   "town_citation": "\u00a7 168-1C(3)",
+   "town_quote": "Be responsible for the entry of a dog or other domestic animal into areas other than automobile parking concourses and walks immediately adjacent thereto, and in such other areas as may be clearly marked by signs bearing the words \"Domestic Animals Permitted In This Area.\"",
+   "state_citation": "N.J.S.A. 10:5-29",
+   "state_quote": "Any person with a disability accompanied by a service or guide dog trained by a recognized training agency or school is entitled, with his dog, to the full and equal enjoyment, advantages, facilities and privileges of all public facilities, subject only to the following conditions:",
+   "state_line_type": "floor",
+   "explanation": "The Law Against Discrimination entitles a person with a disability using a service or guide dog to full enjoyment of public facilities. Butler's park rules exclude dogs except in limited areas and do not carve out service animals.",
+   "strongest_counterargument": "The provision might be read not to apply to service animals, and state and federal access laws may override it in practice, but the text states a general dog exclusion.",
+   "enactment_date": null,
+   "town_quote_check": {
+    "verified": true,
+    "source": "butler-borough/code.txt (raw)",
+    "case_sensitive_ws_match": true
+   },
+   "state_quote_check": {
+    "verified": true,
+    "source": "title-10.txt",
+    "case_sensitive_ws_match": true
+   },
+   "both_quotes_verified": true,
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision restricts dogs from areas beyond parking concourses, adjacent walks, and marked zones, while the state provision guarantees a person with a disability accompanied by a service or guide dog full and equal access to all public facilities."
+   },
+   "verifier_usage": {
+    "prompt_tokens": 214,
+    "completion_tokens": 453,
+    "total_tokens": 667,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 397
+    }
+   },
+   "adversarial": {
+    "verdict": "conditional",
+    "strongest_counterargument": "The municipal text can be read as an animal-control responsibility rule for specified areas rather than an access ban, and the state right is conditioned on disability, a service or guide dog trained by a recognized agency or school, and a public facility, with the state\u2019s conditions omitted.",
+    "reason": "Because no passage establishes that the borough rule is actually applied to bar a trained service dog from a public facility, any conflict is conditional rather than facial."
+   },
+   "adversarial_usage": {
+    "prompt_tokens": 316,
+    "completion_tokens": 4381,
+    "total_tokens": 4697,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4278
+    }
+   },
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9934836030006409
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.431343875825405,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.00495971878990531,
+      "1": 0.07843592017889023,
+      "2": 0.3969050645828247,
+      "3": 0.5196992754936218
+     },
+     "confidence": 0.4313439386896789
+    }
+   }
+  },
+  {
+   "kind": "tension",
+   "topic": "permits",
+   "title": "Recreation Commission authorized to permit fireworks displays",
+   "town_citation": "\u00a7 168-1C(2)",
+   "town_quote": "This prohibition includes any substance, compound, mixture or article that in conjunction with any other substance or compound would be dangerous from any of the foregoing standpoints. At the discretion of the recreation commission, permits may be given for conducting properly supervised fireworks in designated areas.",
+   "state_citation": "N.J.S.A. 21:3-3",
+   "state_quote": "The governing body of any municipality, other than a county, notwithstanding any of the provisions of this chapter to the contrary, may, upon application in writing, upon the posting of a suitable bond, grant a permit for the purchase, possession and public display of fireworks",
+   "state_line_type": "exclusive_authority",
+   "explanation": "The fireworks statute places display-permit authority in the municipal governing body, with bond and police/fire approval provisions. Butler's park rule lets the Recreation Commission grant permits.",
+   "strongest_counterargument": "The Recreation Commission may be viewed as exercising delegated park authority on behalf of the governing body, and the Council still controls the commission's budget and appointments.",
+   "enactment_date": null,
+   "town_quote_check": {
+    "verified": true,
+    "source": "butler-borough/code.txt (raw)",
+    "case_sensitive_ws_match": true
+   },
+   "state_quote_check": {
+    "verified": true,
+    "source": "title-21.txt",
+    "case_sensitive_ws_match": true
+   },
+   "both_quotes_verified": true,
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision lets the recreation commission, rather than the governing body, authorize fireworks and omits the state\u2019s written-application and bond requirements, so it conflicts with and exceeds the authority granted by N.J.S.A. 21:3-3."
+   },
+   "verifier_usage": {
+    "prompt_tokens": 286,
+    "completion_tokens": 651,
+    "total_tokens": 937,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 588
+    }
+   },
+   "adversarial": {
+    "verdict": "defeated",
+    "strongest_counterargument": "The municipal clause is narrower and can be read as an additional local safety condition: it lets the recreation commission permit only properly supervised fireworks in designated areas, while N.J.S.A. 21:3-3 authorizes the governing body to permit purchase, possession, and public display, without making that state permit exclusive or forbidding local conditions or delegation.",
+    "reason": "Because the passages do not show that the municipal permit replaces the state permit or authorizes purchase or possession, they alone do not establish a genuine conflict with or excess of authority over N.J.S.A. 21:3-3."
+   },
+   "adversarial_usage": {
+    "prompt_tokens": 318,
+    "completion_tokens": 2282,
+    "total_tokens": 2600,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2145
+    }
+   },
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9407769441604614
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.703963540494442,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.043114081025123596,
+      "1": 0.31064391136169434,
+      "2": 0.5454066395759583,
+      "3": 0.10083544999361038
+     },
+     "confidence": 0.5022924765944481
+    }
+   }
+  },
+  {
+   "kind": "tension",
+   "topic": "property",
+   "title": "Fifteen-business-day hold for secondhand jewelry",
+   "town_citation": "\u00a7 105-6(4)",
+   "town_quote": "for a period of fifteen (15) business days from the date the information required above is received by the Chief of Police in the prescribed electronic format. The property shall remain in the same condition as when purchased and shall not be changed, modified, melted or disposed of by the Dealer until the fifteen day period has expired.",
+   "state_citation": "N.J.S.A. 2C:21-36(d)",
+   "state_quote": "provided, however, that a municipal ordinance adopted prior to the effective date of P.L.2009, c.214 (January 16, 2010) may provide a longer minimum length of time to maintain possession of used or secondhand jewelry.",
+   "state_line_type": "preemption",
+   "explanation": "The state baseline is a 10-business-day hold, and only a pre-2010 local ordinance may require longer. Butler's 2016 chapter imposes 15 business days.",
+   "strongest_counterargument": "The state text says 'not less than 10 business days,' a floor, and does not expressly forbid a later longer hold; the ordinance also protects against quick resale of stolen property.",
+   "enactment_date": null,
+   "town_quote_check": {
+    "verified": true,
+    "source": "butler-borough/code.txt (raw)",
+    "case_sensitive_ws_match": true
+   },
+   "state_quote_check": {
+    "verified": true,
+    "source": "title-2C.txt",
+    "case_sensitive_ws_match": false
+   },
+   "both_quotes_verified": true,
+   "verifier": {
+    "verdict": "unclear",
+    "reason": "The passages do not establish when the municipal ordinance was adopted or what the state's baseline possession period is, so it cannot be determined whether \u00a7 105-6(4) is authorized as a longer minimum under N.J.S.A. 2C:21-36(d)."
+   },
+   "verifier_usage": {
+    "prompt_tokens": 229,
+    "completion_tokens": 258,
+    "total_tokens": 487,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 190
+    }
+   },
+   "adversarial": {
+    "verdict": "defeated",
+    "strongest_counterargument": "The state proviso expressly permits a pre-2010 municipal ordinance to require a longer jewelry-holding period, and the passages do not disclose Butler's adoption date or the state's default minimum, so the claim of conflict is not established.",
+    "reason": "On the two passages alone, the municipal 15-business-day hold could be an authorized longer local requirement rather than an excess of authority."
+   },
+   "adversarial_usage": {
+    "prompt_tokens": 331,
+    "completion_tokens": 2458,
+    "total_tokens": 2789,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2364
+    }
+   },
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9946617484092712
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.6926370337605476,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.029516002163290977,
+      "1": 0.30906397104263306,
+      "2": 0.6006871461868286,
+      "3": 0.060732923448085785
+     },
+     "confidence": 0.5711711011826992
+    }
+   }
+  },
+  {
+   "kind": "tension",
+   "topic": "fees_taxes",
+   "title": "Storage charges far above the municipal towing-storage cap",
+   "town_citation": "\u00a7 216-11",
+   "town_quote": "The following is the fee schedule for storage services. The fee shall be charged for each 10 x 20 foot space utilized: (a) Inside building: $90. per day. (b) Outside storage: $45. per day.",
+   "state_citation": "N.J.S.A. 40:48-2.50",
+   "state_quote": "A limit of $3.00 per day for the first 30 days of storage per vehicle; and (2) A limit of $2.00 per day for the 31st day of storage and any day thereafter; and (3) A limit of $400.00 per vehicle stored regardless of the duration of the storage",
+   "state_line_type": "cap",
+   "explanation": "State law caps storage fees paid to a towing operator by a municipality at $3/$2 per day and $400 total. Butler's schedule authorizes $45-$90 per day, which conflicts whenever the Borough bears the storage charge.",
+   "strongest_counterargument": "The cap is expressly limited to fees paid by a municipality, while Butler's schedule primarily governs what a tower may charge the vehicle owner.",
+   "enactment_date": null,
+   "town_quote_check": {
+    "verified": true,
+    "source": "butler-borough/code.txt (raw)",
+    "case_sensitive_ws_match": true
+   },
+   "state_quote_check": {
+    "verified": true,
+    "source": "title-40.txt",
+    "case_sensitive_ws_match": true
+   },
+   "both_quotes_verified": true,
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal fee schedule charges $90 or $45 per day per storage space, which exceeds the state caps of $3 per day for the first 30 days, $2 per day thereafter, and $400 per vehicle."
+   },
+   "verifier_usage": {
+    "prompt_tokens": 227,
+    "completion_tokens": 297,
+    "total_tokens": 524,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 241
+    }
+   },
+   "adversarial": {
+    "verdict": "defeated",
+    "strongest_counterargument": "If the municipal schedule were applied to a stored vehicle, its $45 or $90 daily charge would exceed the state's $3/$2 daily limits and $400 per-vehicle cap.",
+    "reason": "But the municipal provision is a per-space 'storage services' fee that never mentions vehicles, while the state limits are expressly per vehicle, so the passages alone do not establish that they govern the same storage."
+   },
+   "adversarial_usage": {
+    "prompt_tokens": 399,
+    "completion_tokens": 3033,
+    "total_tokens": 3432,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2935
+    }
+   },
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9869065284729004
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.4523953795433044,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.005315580405294895,
+      "1": 0.08586835861206055,
+      "2": 0.3599211871623993,
+      "3": 0.5488948822021484
+     },
+     "confidence": 0.45239535439759493
+    }
+   }
+  }
+ ],
+ "checked_no_conflict": [
+  {
+   "topic": "penalties",
+   "note": "The general penalty in \u00a7 230-2 was checked against N.J.S.A. 40:49-5 and its $2,000/90-day ceiling, apart from the specific preemption findings above."
+  },
+  {
+   "topic": "fees_taxes",
+   "note": "Vacant-property registration fees in \u00a7 181-3 track N.J.S.A. 40:48-2.12s3(e)'s $500 plus $2,000 limits."
+  },
+  {
+   "topic": "fees_taxes",
+   "note": "Clothing-bin permit and renewal fees in Chapter 77 are below N.J.S.A. 40:48-2.61's $25 cap."
+  },
+  {
+   "topic": "records_rights",
+   "note": "The Open Public Meetings Act provisions cited in Chapter 4 and \u00a7 143-28 are reflected in the Borough's meeting and executive-session rules."
+  },
+  {
+   "topic": "property",
+   "note": "The property-maintenance notice, abatement and lien provisions in Chapter 180 were checked against N.J.S.A. 40:48-2.3 et seq. and 40:48-2.13 et seq.; no separate express crossing was confirmed."
+  }
+ ]
+}

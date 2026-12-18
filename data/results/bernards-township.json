@@ -1,0 +1,69 @@
+{
+ "town": "Bernards Township",
+ "stance": {
+  "summary": "Bernards Township regulates public cannabis consumption, school-property use, and signage under Chapter 30 but does not ban licensed cannabis establishments in the supplied code, and it states no local cannabis transfer tax.",
+  "bans_retail": false,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "School-property cannabis ban may reach protected medical use",
+   "town_citation": "\u00a7 3-3.4",
+   "town_quote": "No person or group shall use cannabis or cannabis items on any school district property within the Township of Bernards. This will include the smoking, vaping, aerosolizing, or consumption by any other means of cannabis in any of its forms.",
+   "state_citation": "N.J.S.A. 24:6I-6(b)",
+   "state_quote": "shall not be subject to any civil or administrative penalty, or denied any right or privilege, including, but not limited to, civil penalty or disciplinary action by a professional licensing board, related to the medical use of cannabis as authorized under P.L.2009, c.307 (C.24:6I-1 et al.)",
+   "explanation": "The town ordinance bars all cannabis use on school property, including non-smoked forms that a registered qualifying patient might use medically. State law expressly bars smoking on school grounds, but otherwise protects authorized medical use from civil or administrative penalties; whether the school-property setting removes that protection is not clear.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.7673583626747131
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.435500469058752,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.08530565351247787,
+      "1": 0.4478151202201843,
+      "2": 0.4129524528980255,
+      "3": 0.05392681434750557
+     },
+     "confidence": 0.3938882648944855
+    }
+   },
+   "verifier": {
+    "verdict": "rejected",
+    "reason": "The state provision protects only authorized medical use and does not grant a right to use cannabis on school property, so the municipal school-property ban does not conflict with or exceed it."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Party-line relinquishment mandate",
+  "citation": "\u00a7 3-5.24",
+  "quote": "No person shall fail to relinquish a telephone party line, consisting of a subscriber line telephone circuit with two or more main telephone stations connected therewith, each having a distinctive ring or telephone number, after he has been requested to do so to permit another to place a call",
+  "why": "It is an anachronistic, enforceable party-line etiquette rule that survives in the code long after party lines disappeared.",
+  "quote_verified": true
+ },
+ "slug": "bernards-township",
+ "town_chars": 3368317,
+ "town_chars_deduped": 476121,
+ "usage": {
+  "prompt_tokens": 231786,
+  "completion_tokens": 9415,
+  "total_tokens": 241201,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9000
+  }
+ }
+}

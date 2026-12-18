@@ -1,0 +1,69 @@
+{
+ "town": "Beach Haven Borough",
+ "stance": {
+  "summary": "Beach Haven prohibits all classes of adult-use cannabis establishments, distributors, and delivery services as land uses while expressly allowing delivery of cannabis items into town, and it states no cannabis transfer tax.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Local delta-8 buffer may narrow state-authorized retail sales",
+   "town_citation": "\u00a7 194-3",
+   "town_quote": "It shall be unlawful for any dealer to offer, sell, distribute, or expose for sale any kratom product or delta-8 THC product within 1,000 feet of any school, playground, park, or day-care facility within the Borough.",
+   "state_citation": "N.J.S.A. 24:6I-42(h)",
+   "state_quote": "In addition to cannabis and cannabis items, the holder of a valid and unrevoked Class 5 Cannabis Retailer license shall be authorized to sell hemp-derived cannabinoid products intended for human consumption, provided that the products are so labeled in accordance with commission rules.",
+   "explanation": "Beach Haven bans delta-8 THC sales within 1,000 feet of schools, playgrounds, parks, and day-care facilities. New Jersey, however, expressly authorizes Class 5 cannabis retailers to sell hemp-derived cannabinoid products. Because the local rule does not exempt those licensed retailers, it may improperly narrow what state law permits.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.732902467250824
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.7912716791033745,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.033898625522851944,
+      "1": 0.22910746932029724,
+      "2": 0.6488175392150879,
+      "3": 0.08817637711763382
+     },
+     "confidence": 0.614918902516365
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal ban on selling delta-8 THC within 1,000 feet of protected sites directly restricts conduct that the state provision authorizes licensed Class 5 retailers to engage in, though it does not conflict as to kratom."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Wild-bird refuge also used as dredge-spoil disposal area",
+  "citation": "\u00a7 209-4",
+  "quote": "it shall be designated as a spoil area for the disposition and depositing of clean dredged spoil material dredged from the bottom of Little Egg Harbor Bay where the quality of such dredge spoil is not inimical to nor incompatible with the preservation of Parkers Island as a wild bird refuge.",
+  "why": "It is unusual for a protected wild-bird refuge to double as a permitted dredge-spoil disposal site.",
+  "quote_verified": true
+ },
+ "slug": "beach-haven-borough",
+ "town_chars": 11405625,
+ "town_chars_deduped": 1400000,
+ "usage": {
+  "prompt_tokens": 414162,
+  "completion_tokens": 8129,
+  "total_tokens": 422291,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7708
+  }
+ }
+}

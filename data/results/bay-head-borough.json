@@ -1,0 +1,107 @@
+{
+ "town": "Bay Head Borough",
+ "stance": {
+  "summary": "Bay Head has no cannabis establishment licensing, prohibition, or tax provision, and its only cannabis-specific rules concern public consumption and underage possession, so its retail stance is not expressly stated.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Public cannabis-consumption ban may exceed municipal authority",
+   "town_citation": "Ch. 174, Art. II, \u00a7 174-9",
+   "town_quote": "It is unlawful for any person over the age of 21 to consume, other than by smoking, vaping, or aerosolizing, any cannabis item in a public place, including any indoor public place, other than school property, or when not prohibited by the owner or person responsible for the operation of the public place.",
+   "state_citation": "N.J.S.A. 24:6I-52(b)(4)",
+   "state_quote": "further provided that municipalities may not prohibit delivery, possession, or consumption of cannabis items by a person 21 years of age or older as permitted by section 46 of P.L.2021, c.16 (C.2C:35-10a);",
+   "explanation": "Bay Head makes it unlawful for adults to consume non-smoked cannabis in public places, including indoor public places, with an unclear exception for places whose owner does not prohibit it. State law leaves that choice to the property owner and expressly bars municipalities from prohibiting consumption that adults may lawfully undertake, so the ordinance is ambiguous and arguably overbroad.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9848716855049133
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.008969470858574,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.008242227137088776,
+      "1": 0.14033697545528412,
+      "2": 0.6856297850608826,
+      "3": 0.16579097509384155
+     },
+     "confidence": 0.6773875951766968
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision makes it unlawful for adults 21 and older to consume non-smoked/non-vaped cannabis in public places, which is a prohibition on consumption that the state provision expressly bars municipalities from imposing."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Peddler ban may sweep in cannabis delivery services",
+   "town_citation": "Ch. 177, Art. I, \u00a7 177-3",
+   "town_quote": "No person, firm, or corporation shall engage in business as a peddler within the corporate limits of the Borough of Bay Head with the exception of operators of a mobile food unit.",
+   "state_citation": "N.J.S.A. 24:6I-44(k)",
+   "state_quote": "in no case may a municipality restrict the transportation or deliveries of cannabis items to consumers within that municipality by adoption of a municipal ordinance or any other measure, and any restriction to the contrary shall be deemed void and unenforceable.",
+   "explanation": "Bay Head bans peddling within the Borough except for mobile food units, and its peddler definition covers persons who sell and deliver goods to purchasers. If applied to licensed cannabis delivery, that would restrict deliveries the State says municipalities cannot restrict, though the ordinance does not name cannabis.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9748584032058716
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.095419466495514,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.010563505813479424,
+      "1": 0.1214485913515091,
+      "2": 0.6299927830696106,
+      "3": 0.23799510300159454
+     },
+     "confidence": 0.6194292940199375
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The peddler prohibition would restrict cannabis deliveries to consumers within Bay Head, which N.J.S.A. 24:6I-44(k) expressly forbids and deems void."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Police may kill unimpounded cats",
+  "citation": "\u00a7 69-25",
+  "quote": "shall have the power to kill any cat found within the borough which cannot be captured, apprehended or impounded by such officer if, in the judgment of said constable, special officer of police officer, such act of killing is necessary to protect the health, welfare, safety, peace and quiet of the borough or its residents",
+  "why": "It authorizes police to kill cats that cannot be captured when an officer judges it necessary for the Borough's health, welfare, safety, peace, or quiet, an unusually extreme animal-control power.",
+  "quote_verified": true
+ },
+ "slug": "bay-head-borough",
+ "town_chars": 3560718,
+ "town_chars_deduped": 769651,
+ "usage": {
+  "prompt_tokens": 282872,
+  "completion_tokens": 15234,
+  "total_tokens": 298106,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14566
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "town": "Lower Alloways Creek Township",
+ "stance": {
+  "summary": "No cannabis-specific ordinance appears in the code, so the township neither expressly bans nor authorizes cannabis businesses, and it states no cannabis transfer tax.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Nuclear plant fire response limits",
+  "citation": "\u00a7 16-10",
+  "quote": "The Fire and Rescue Company shall not respond to fire calls to the turbine buildings, reactor buildings, auxiliary buildings, low level radioactive waste building, the fuel-handling building and any other designated radiological controlled areas at the nuclear generating stations.",
+  "why": "It is an enforceable local ordinance directing a volunteer fire company not to respond to fires in specified radiological controlled areas of a nuclear generating station.",
+  "quote_verified": true
+ },
+ "slug": "lower-alloways-creek-township",
+ "town_chars": 708338,
+ "town_chars_deduped": 669869,
+ "usage": {
+  "prompt_tokens": 256651,
+  "completion_tokens": 3360,
+  "total_tokens": 260011,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3195
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "town": "Alpine Borough",
+ "stance": {
+  "summary": "Alpine prohibits all classes of cannabis establishments, distributors and cannabis delivery services by zoning ordinance while expressly preserving delivery of cannabis items and related supplies by delivery services, and states no local cannabis transfer tax.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Auctions may only be held inside a private home, with a paid Alpine police officer on site",
+  "citation": "\u00a7 71-7.2",
+  "quote": "Auctions must be conducted inside the residential house and may not be conducted as part of a going out of business sale nor may auctions be conducted at any other place in the Borough of Alpine except in a residential home.",
+  "why": "Alpine's auctioneer license ($1,000 per day, a $2,500 cash bond, mandatory hiring of an Alpine officer at overtime rates) is enforceable only for estate-style sales conducted inside a dwelling, which is a far more unusual restriction than any of its commonplace prohibitions.",
+  "quote_verified": true
+ },
+ "slug": "alpine-borough",
+ "town_chars": 5450260,
+ "town_chars_deduped": 1148925,
+ "usage": {
+  "prompt_tokens": 352851,
+  "completion_tokens": 6118,
+  "total_tokens": 358969,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5903
+  }
+ }
+}

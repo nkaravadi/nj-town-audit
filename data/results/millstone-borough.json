@@ -1,0 +1,30 @@
+{
+ "town": "Millstone Borough",
+ "stance": {
+  "summary": "No cannabis-specific ordinance appears anywhere in the borough's posted code, so Millstone neither bans, allows by ordinance, nor limits cannabis establishments or delivery in the provided text, and it imposes no cannabis transfer tax.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Wireless Antennas Hidden Inside a Church Steeple",
+  "citation": "Ordinance 02-183, \u00a7 4 (amending Development Ordinance \u00a7 D-115.B(3)(A))",
+  "quote": "A. Location, visibility, and height of antennae. The antennae and support structure may be located only: 1. within the steeple of the church situated on Block 8, Lot 4 in the R-2 zone district and shall not be externally visible;",
+  "why": "It confines wireless communication antennas to a single church steeple (where they must be invisible from outside) or an existing PSE&G transmission tower, an extraordinarily site-specific way to regulate telecommunications.",
+  "quote_verified": true
+ },
+ "slug": "millstone-borough",
+ "town_chars": 91150,
+ "town_chars_deduped": 58939,
+ "usage": {
+  "prompt_tokens": 127597,
+  "completion_tokens": 2734,
+  "total_tokens": 130331,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2510
+  }
+ }
+}

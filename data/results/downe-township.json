@@ -1,0 +1,30 @@
+{
+ "town": "Downe Township",
+ "stance": {
+  "summary": "Downe has enacted a 2021 ordinance prohibiting certain cannabis businesses and a 2025 ordinance setting cannabis-business standards, applications, and fees, but the supplied municipal text contains only their titles, so the town's exact cannabis stance and any tax rate cannot be determined.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Six two-day yard sales per year",
+  "citation": "Downe Township Zoning/Permit Fees (Yard Sale Permits)",
+  "quote": "SIGN PERMITS\n  TEMPORARY                                                     $10               $50\n  25 SQUARE FEET                                                $20              $100\n  50 SQUARE FEET                                                $30              $100\n  50+ SQUARE FEET                                               $40              $200\nYARD SALE PERMITS (2 CONSECUTIVE DAYS-LIMIT 6 PER YEAR)          $5",
+  "why": "It is an unusually granular enforceable local limit: residents may hold only six two-day yard sales a year, at $5 each, while sign permits are priced by square footage.",
+  "quote_verified": true
+ },
+ "slug": "downe-township",
+ "town_chars": 133728,
+ "town_chars_deduped": 91035,
+ "usage": {
+  "prompt_tokens": 147983,
+  "completion_tokens": 9028,
+  "total_tokens": 157011,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8784
+  }
+ }
+}

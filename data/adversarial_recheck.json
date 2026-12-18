@@ -1,0 +1,324 @@
+[
+ {
+  "key": "allenhurst-borough::2018 cannabis sale ban left in code without re-enactment",
+  "slug": "allenhurst-borough",
+  "town": "Allenhurst Borough",
+  "title": "2018 cannabis sale ban left in code without re-enactment",
+  "town_citation": "\u00a7 4-5.3",
+  "state_citation": "N.J.S.A. 24:6I-45b",
+  "borderline_labelled": false,
+  "verdict": "conditional",
+  "strongest_counterargument": "The state clause voids only ordinances enacted before its effective date, and the municipal passage does not state when \u00a7 4-5.3 was enacted, so it may be a valid post-effective-date prohibition that also preserves licensed medical cannabis.",
+  "reason": "Because the enactment date is missing and the ordinance is confined to recreational sales while expressly excluding licensed medical use, the two passages alone do not show that the municipal provision is nullified by or exceeds the state provision.",
+  "usage": {
+   "prompt_tokens": 400,
+   "completion_tokens": 1607,
+   "total_tokens": 2007,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1501
+   }
+  }
+ },
+ {
+  "key": "andover-township::Delivery into town conditioned on property-owner permission",
+  "slug": "andover-township",
+  "town": "Andover Township",
+  "title": "Delivery into town conditioned on property-owner permission",
+  "town_citation": "\u00a741-11",
+  "state_citation": "N.J.S.A. 24:6I-44(k)",
+  "borderline_labelled": false,
+  "verdict": "survives",
+  "strongest_counterargument": "The Township could argue that requiring the property owner's permission regulates entry onto private property rather than restricting delivery to consumers, since the ordinance does not ban Class 6 delivery outright.",
+  "reason": "Even so, the ordinance conditions delivery on express owner authorization, which is a municipal measure restricting deliveries to consumers, and N.J.S.A. 24:6I-44(k) expressly voids any such contrary restriction.",
+  "usage": {
+   "prompt_tokens": 362,
+   "completion_tokens": 767,
+   "total_tokens": 1129,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 669
+   }
+  }
+ },
+ {
+  "key": "avalon-borough::Ban on 'distribution' of medicinal cannabis reaches protected deliveries",
+  "slug": "avalon-borough",
+  "town": "Avalon Borough",
+  "title": "Ban on 'distribution' of medicinal cannabis reaches protected deliveries",
+  "town_citation": "\u00a7 27-6.1 (prohibited uses)",
+  "state_citation": "N.J.S.A. 24:6I-20j",
+  "borderline_labelled": false,
+  "verdict": "survives",
+  "strongest_counterargument": "The municipal provision can be read as a zoning ban on business enterprises rather than on transfers or deliveries, so a licensed medical-cannabis delivery into Avalon by an outside entity might not be covered.",
+  "reason": "But it expressly prohibits any business engaged in medicinal-marijuana distribution regardless of state licensure, which necessarily restricts the transfers or deliveries protected by N.J.S.A. 24:6I-20j at least as applied.",
+  "usage": {
+   "prompt_tokens": 334,
+   "completion_tokens": 2683,
+   "total_tokens": 3017,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2578
+   }
+  }
+ },
+ {
+  "key": "belleville-township::Paraphernalia ban reaches lawful cannabis display and sale",
+  "slug": "belleville-township",
+  "town": "Belleville Township",
+  "title": "Paraphernalia ban reaches lawful cannabis display and sale",
+  "town_citation": "\u00a7 3-27.1",
+  "state_citation": "N.J.S.A. 2C:35-10b",
+  "borderline_labelled": false,
+  "verdict": "survives",
+  "strongest_counterargument": "The state passage is a fragment that only concerns certified cannabis handlers selling cannabis paraphernalia to adults 21+, and it does not expressly preempt local ordinances or address advertising/display, so most of the municipal ban is unaffected.",
+  "reason": "Even so, the municipal provision's unqualified ban on selling marijuana paraphernalia directly forbids the 21+ cannabis-paraphernalia sale that the state passage treats as lawful, leaving a genuine conflict for that conduct.",
+  "usage": {
+   "prompt_tokens": 404,
+   "completion_tokens": 6438,
+   "total_tokens": 6842,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 6325
+   }
+  }
+ },
+ {
+  "key": "bellmawr-borough::Local license requirement reaches medical dispensary Class 5 conversion",
+  "slug": "bellmawr-borough",
+  "town": "Bellmawr Borough",
+  "title": "Local license requirement reaches medical dispensary Class 5 conversion",
+  "town_citation": "Ch. 266, Art. III (\u00a7 266-23)",
+  "state_citation": "N.J.S.A. 24:6I-45(d)(1)",
+  "borderline_labelled": true,
+  "verdict": "conditional",
+  "strongest_counterargument": "The state clause limits what the Commission may require for a Class 5 license and deems prior municipal approval sufficient for a medical-to-retail conversion, while the municipal ordinance can be read as a separate local business-license requirement that does not govern state issuance; any conflict arises only if Bellmawr uses its license to veto a Class 5 operation at a location covered by that deeming clause.",
+  "reason": "Because the passages do not establish that a prior municipal approval exists or that the local license is being exacted from a Class 5 retailer covered by the state provision, the conflict is not shown on the text alone but would be genuine in that application.",
+  "usage": {
+   "prompt_tokens": 417,
+   "completion_tokens": 6174,
+   "total_tokens": 6591,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 6026
+   }
+  }
+ },
+ {
+  "key": "belvidere-town::Public cannabis possession and non-smoking consumption banned",
+  "slug": "belvidere-town",
+  "town": "Belvidere Town",
+  "title": "Public cannabis possession and non-smoking consumption banned",
+  "town_citation": "Ch. 212, Art. III, \u00a7 212-9",
+  "state_citation": "N.J.S.A. 24:6I-52(b)(4); N.J.S.A. 2C:35-10a",
+  "borderline_labelled": false,
+  "verdict": "unclear",
+  "strongest_counterargument": "The state proviso bars only municipal prohibition of possession or consumption 'as permitted by section 46,' and neither passage establishes that public open-container possession or public consumption falls within that permitted scope.",
+  "reason": "The municipal ban is broad and lacks a 21+ exception, but without section 46's scope the conflict is possible rather than demonstrable from these passages alone.",
+  "usage": {
+   "prompt_tokens": 399,
+   "completion_tokens": 3896,
+   "total_tokens": 4295,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 3806
+   }
+  }
+ },
+ {
+  "key": "bloomingdale-borough::Borough bans lawful non-remunerated cannabis transfers",
+  "slug": "bloomingdale-borough",
+  "town": "Bloomingdale Borough",
+  "title": "Borough bans lawful non-remunerated cannabis transfers",
+  "town_citation": "Ch. 4, \u00a7 4-18.3",
+  "state_citation": "N.J.S.A. 2C:35-10a(b)",
+  "borderline_labelled": false,
+  "verdict": "survives",
+  "strongest_counterargument": "The state excerpt is only a fragment and may define an offense threshold rather than an affirmative authorization, while the Borough could be read to bar commercial or unlicensed transfers rather than personal sharing.",
+  "reason": "Even so, the ordinance's 'and/or' clause expressly bans every transfer without remuneration and sets no one-ounce limit, so it covers the one-ounce-or-less non-remunerated transfer that the state provision expressly carves out.",
+  "usage": {
+   "prompt_tokens": 407,
+   "completion_tokens": 10517,
+   "total_tokens": 10924,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 10412
+   }
+  }
+ },
+ {
+  "key": "bloomingdale-borough::Local license requirement reaches medical dispensary Class 5 retail",
+  "slug": "bloomingdale-borough",
+  "town": "Bloomingdale Borough",
+  "title": "Local license requirement reaches medical dispensary Class 5 retail",
+  "town_citation": "Ch. 4, \u00a7 4-18.1",
+  "state_citation": "N.J.S.A. 24:6I-45(d)(1)",
+  "borderline_labelled": true,
+  "verdict": "defeated",
+  "strongest_counterargument": "The strongest argument for conflict is that a mandatory local annual cannabis license is effectively municipal approval that a Class 5 retailer must obtain, undermining the state's no-municipal-approval rule.",
+  "reason": "The state excerpt only limits what the Commission may require when issuing a Class 5 license, while the municipal excerpt imposes a separate local operating license and also covers Class 3 wholesalers not addressed by the state excerpt, so the passages can be read without genuine conflict.",
+  "usage": {
+   "prompt_tokens": 384,
+   "completion_tokens": 7493,
+   "total_tokens": 7877,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 7382
+   }
+  }
+ },
+ {
+  "key": "bogota-borough::Drug-paraphernalia ban reaches lawful cannabis paraphernalia",
+  "slug": "bogota-borough",
+  "town": "Bogota Borough",
+  "title": "Drug-paraphernalia ban reaches lawful cannabis paraphernalia",
+  "town_citation": "\u00a7 3-17.2",
+  "state_citation": "N.J.S.A. 2C:35-10a",
+  "borderline_labelled": false,
+  "verdict": "defeated",
+  "strongest_counterargument": "The municipal ordinance targets use or possession with intent to use paraphernalia for a 'controlled dangerous substance' under N.J.S.A. 24:21-1 et seq., while the quoted state provision addresses only possessing, displaying, purchasing, or transporting cannabis paraphernalia and small cannabis amounts, so they can be read as covering different conduct.",
+  "reason": "The passages alone do not establish that cannabis is a controlled dangerous substance for purposes of the municipal provision or that the state provision authorizes use, so any conflict is not shown.",
+  "usage": {
+   "prompt_tokens": 372,
+   "completion_tokens": 2397,
+   "total_tokens": 2769,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2271
+   }
+  }
+ },
+ {
+  "key": "boonton-township::Existing medical dispensary barred from any Class 5 retail license",
+  "slug": "boonton-township",
+  "town": "Boonton Township",
+  "title": "Existing medical dispensary barred from any Class 5 retail license",
+  "town_citation": "Ch. 56, \u00a7 56-3 (same bar repeated in \u00a7 56-5)",
+  "state_citation": "N.J.S.A. 24:6I-45(d)(1)",
+  "borderline_labelled": false,
+  "verdict": "survives",
+  "strongest_counterargument": "The municipal bar addresses concurrent operation as a Class 5 retailer, while the state provision only deems a prior municipal approval to authorize a Class 5 license at the same location, so one could argue it does not compel simultaneous operation.",
+  "reason": "The municipal text flatly prohibits in no instance what the state text says shall be deemed authorized, creating a facial conflict as to a preexisting medical cannabis location within the Township.",
+  "usage": {
+   "prompt_tokens": 326,
+   "completion_tokens": 1165,
+   "total_tokens": 1491,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1064
+   }
+  }
+ },
+ {
+  "key": "bradley-beach-borough::Beachfront ban reaches lawful possession",
+  "slug": "bradley-beach-borough",
+  "town": "Bradley Beach Borough",
+  "title": "Beachfront ban reaches lawful possession",
+  "town_citation": "Ch 123, \u00a7 123-8BB",
+  "state_citation": "N.J.S.A. 24:6I-52(b)(4)",
+  "borderline_labelled": false,
+  "verdict": "conditional",
+  "strongest_counterargument": "The state clause protects only delivery, possession, or consumption 'as permitted by' C.2C:35-10a, and the passages do not show that adult cannabis consumption or bringing items onto the beachfront, waters, boardwalk, or promenade is permitted there, so the ordinance may regulate only unprotected public-space conduct.",
+  "reason": "Because the ordinance can be applied consistently with that state-law permission condition, the asserted conflict cannot be established from these two passages alone.",
+  "usage": {
+   "prompt_tokens": 309,
+   "completion_tokens": 3317,
+   "total_tokens": 3626,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 3207
+   }
+  }
+ },
+ {
+  "key": "butler-borough::Delivery services barred as uses within the Borough",
+  "slug": "butler-borough",
+  "town": "Butler Borough",
+  "title": "Delivery services barred as uses within the Borough",
+  "town_citation": "\u00a7 143-128C",
+  "state_citation": "N.J.S.A. 24:6I-45(b)",
+  "borderline_labelled": true,
+  "verdict": "defeated",
+  "strongest_counterargument": "The municipal ban targets 'operation' of delivery services, a power N.J.S.A. 24:6I-45(b) expressly grants municipalities, while the state's carve-out protects only the act of delivering cannabis items, which the ordinance does not expressly bar.",
+  "reason": "Absent language reaching delivery into the Borough by an outside service, the passages are reconcilable and the municipal provision does not exceed the state authorization.",
+  "usage": {
+   "prompt_tokens": 340,
+   "completion_tokens": 899,
+   "total_tokens": 1239,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 797
+   }
+  }
+ },
+ {
+  "key": "harvey-cedars-borough::Pre-2021 cannabis ban never re-enacted",
+  "slug": "harvey-cedars-borough",
+  "town": "Harvey Cedars Borough",
+  "title": "Pre-2021 cannabis ban never re-enacted",
+  "town_citation": "3-20.2B",
+  "state_citation": "N.J.S.A. 24:6I-45(b)",
+  "borderline_labelled": false,
+  "verdict": "conditional",
+  "strongest_counterargument": "The state clause voids only ordinances enacted before its effective date, and the passages do not show that Harvey Cedars\u2019 prohibition predates that date, so the municipal provision may fall outside it.",
+  "reason": "Any conflict therefore depends on an unstated enactment date rather than appearing on the face of the two passages.",
+  "usage": {
+   "prompt_tokens": 368,
+   "completion_tokens": 1988,
+   "total_tokens": 2356,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1912
+   }
+  }
+ },
+ {
+  "key": "harvey-cedars-borough::Bans lawful purchase and acquisition",
+  "slug": "harvey-cedars-borough",
+  "town": "Harvey Cedars Borough",
+  "title": "Bans lawful purchase and acquisition",
+  "town_citation": "3-20.2A",
+  "state_citation": "N.J.S.A. 2C:35-10(a)",
+  "borderline_labelled": false,
+  "verdict": "unclear",
+  "strongest_counterargument": "If the omitted state list includes purchase, acquisition, or distribution, the municipal ban would make unlawful conduct that the state says 'shall not be an offense' for adults 21 and over.",
+  "reason": "The state excerpt never identifies the acts it protects, and the ordinance applies only notwithstanding 'non-preemptive' state law, so the passages alone do not establish a genuine conflict or excess of authority.",
+  "usage": {
+   "prompt_tokens": 392,
+   "completion_tokens": 4433,
+   "total_tokens": 4825,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 4338
+   }
+  }
+ }
+]

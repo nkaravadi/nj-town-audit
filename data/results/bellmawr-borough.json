@@ -1,0 +1,108 @@
+{
+ "town": "Bellmawr Borough",
+ "stance": {
+  "summary": "Bellmawr does not ban cannabis retail outright; it permits cannabis establishments as conditional uses in an overlay zone only with a Borough cannabis license, and it taxes medical and adult-use sales.",
+  "bans_retail": false,
+  "tax_rate": "2% medical transfer tax (Ch. 407); 2% on Class 1, 2 and 5 sales and 1% on Class 3 sales (Ch. 408)."
+ },
+ "findings": [
+  {
+   "kind": "conflict",
+   "title": "Local license requirement reaches medical dispensary Class 5 conversion",
+   "town_citation": "Ch. 266, Art. III (\u00a7 266-23)",
+   "town_quote": "No person or business entity shall engage in or carry or any cannabis business of any class in the Borough of Bellmawr, or engage in said business, unless a license as herein provided for shall have been first obtained by the person or business entity engaging in said business.",
+   "state_citation": "N.J.S.A. 24:6I-45(d)(1)",
+   "state_quote": "the Commission shall not require municipal review, consent, or approval as a condition of issuing a Class 5 Cannabis Retailer license for such location. Any prior municipal approval authorizing the medical cannabis dispensary to lawfully operate on the premises shall be deemed to authorize the operation of a Class 5 Cannabis Retailer license at such location.",
+   "explanation": "Bellmawr requires every cannabis business, including a Class 5 retailer, to obtain a Borough license. For an existing medical dispensary in a municipality that permits medical sales, state law says the Commission may not require municipal review or approval for a Class 5 license and prior municipal approval is sufficient. Because Bellmawr imposes a medical cannabis transfer tax, that protection appears to apply, making the local licensing requirement a conflict as applied to such a dispensary.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9737715125083923
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.2642765641212463,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.005227783694863319,
+      "1": 0.07867094874382019,
+      "2": 0.5626983046531677,
+      "3": 0.3534030020236969
+     },
+     "confidence": 0.5574704818427563
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal ordinance imposes a separate municipal cannabis license as a precondition to operation, which conflicts with N.J.S.A. 24:6I-45(d)(1)'s bar on municipal review, consent, or approval as a condition for a Class 5 Cannabis Retailer license and its deemed authorization from prior medical-dispensary approval."
+   },
+   "caveat": "Borderline / conditional: this bites only if a protected medical dispensary seeks a Class 5 conversion in Bellmawr; no such conversion is documented in the collected code."
+  },
+  {
+   "kind": "tension",
+   "title": "Broad local licensing may be applied to delivery services",
+   "town_citation": "Ch. 266, Art. III (\u00a7 266-23)",
+   "town_quote": "No person or business entity shall engage in or carry or any cannabis business of any class in the Borough of Bellmawr, or engage in said business, unless a license as herein provided for shall have been first obtained",
+   "state_citation": "N.J.S.A. 24:6I-45(b)",
+   "state_quote": "A municipality may prohibit the operation of any one or more classes of cannabis establishment, or cannabis distributors or cannabis delivery services, but not the delivery of cannabis items and related supplies by a delivery service, within the jurisdiction of the municipality through the enactment of an ordinance, and this prohibiting ordinance shall apply throughout the municipality",
+   "explanation": "The local license mandate is worded to cover any cannabis business of any class, which can include a delivery service that merely delivers into Bellmawr. State law lets the Borough prohibit delivery-service classes but not delivery itself, and it gives the Commission exclusive control over delivery-service hours. If the license is used to condition or deny deliveries, it would exceed that authority; because the ordinance does not expressly exclude delivery, the issue is ambiguous.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.6400344967842102
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.8951912373304367,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.025689180940389633,
+      "1": 0.16982662677764893,
+      "2": 0.6880878210067749,
+      "3": 0.11639632284641266
+     },
+     "confidence": 0.6623986884951591
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision imposes a local licensing requirement on all cannabis businesses, while the state provision grants municipalities only the authority to prohibit specified cannabis classes by ordinance and expressly protects delivery services, so the municipal rule exceeds and conflicts with that authority."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Palmistry and fortune-telling prohibited",
+  "citation": "Ch. 323, \u00a7 323-3",
+  "quote": "It shall be unlawful for any person to use or pretend to use or have any skill in physiognomy, palmistry or like crafty science or pretend to tell destinies or fortunes.",
+  "why": "Bellmawr still makes palm reading and fortune telling a punishable offense under its peace and good order chapter.",
+  "quote_verified": true
+ },
+ "slug": "bellmawr-borough",
+ "town_chars": 4232000,
+ "town_chars_deduped": 859566,
+ "usage": {
+  "prompt_tokens": 302788,
+  "completion_tokens": 18032,
+  "total_tokens": 320820,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 17274
+  }
+ }
+}

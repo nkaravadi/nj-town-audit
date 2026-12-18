@@ -1,0 +1,69 @@
+{
+ "town": "Alpha Borough",
+ "stance": {
+  "summary": "Alpha Borough's code contains no cannabis-specific ordinance, so it neither bans nor specially limits cannabis establishments or delivery and imposes no cannabis transfer tax.",
+  "bans_retail": false,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Loitering ban while under the influence of 'drugs' could reach lawful cannabis use",
+   "town_citation": "\u00a7 256-2",
+   "town_quote": "No person shall loiter on the streets or in any public place or in or upon any private property not his or her own, within the limits of the Borough of Alpha, being under the influence of intoxicating liquors or drugs.",
+   "state_citation": "N.J.S.A. 24:6I-52b(4)",
+   "state_quote": "municipalities may not prohibit delivery, possession, or consumption of cannabis items by a person 21 years of age or older as permitted by section 46 of P.L.2021, c.16 (C.2C:35-10a)",
+   "explanation": "The ordinance's broad reference to 'drugs' could be applied to an adult who has lawfully used cannabis and is merely present in public, even though state law bars municipalities from prohibiting possession or consumption as permitted. It is a tension rather than a clear conflict because the offense requires loitering plus intoxication and never mentions cannabis, so the Borough could argue it targets disorderly conduct or unlawful drug use.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.8509737253189087
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.7151295989751816,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.02969464287161827,
+      "1": 0.29777392745018005,
+      "2": 0.600238561630249,
+      "3": 0.07229284942150116
+     },
+     "confidence": 0.5705439373850822
+    }
+   },
+   "verifier": {
+    "verdict": "rejected",
+    "reason": "Although the ordinance's reference to 'drugs' could reach cannabis, it regulates loitering while intoxicated rather than the delivery, possession, or consumption of cannabis, so it does not conflict with or exceed the state's preemption provision."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Seven-day deadline before impounded cats are killed",
+  "citation": "\u00a7 134-42",
+  "quote": "and after the expiration of a period of seven days subsequent to the day of the seizure and impounding of such unlicensed cat, forthwith shall be killed and destroyed by the Animal Control Officer in as humane a manner as is possible",
+  "why": "It requires impounded unlicensed cats to be killed after seven days and leaves the method of destruction to the Mayor and Council.",
+  "quote_verified": true
+ },
+ "slug": "alpha-borough",
+ "town_chars": 2852782,
+ "town_chars_deduped": 958753,
+ "usage": {
+  "prompt_tokens": 318896,
+  "completion_tokens": 11616,
+  "total_tokens": 330512,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11202
+  }
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "town": "Bound Brook Borough",
+ "stance": {
+  "summary": "Bound Brook purports to prohibit every class of cannabis establishment, distributor, and delivery service except deliveries by outside-based licensed delivery services, while its code also imposes a 2% transfer/user tax and a $150,000 local licensing scheme and lists some cannabis uses as permitted.",
+  "bans_retail": true,
+  "tax_rate": "2% transfer tax and 2% user tax on cannabis sales and transfers (\u00a7 21-7B)"
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Consumption area defined inside a cannabis cultivator",
+   "town_citation": "Ch. 21, \u00a7 21-2 (definition \"Consumption Area\")",
+   "town_quote": "An enclosed, designated space within a Class 1 cannabis establishment, whether or not it constitutes a cannabis microbusiness, that is set aside for the purpose of on-premises consumption of cannabis products, and that meets or exceeds the Borough's standards for internal and external ventilation.",
+   "state_citation": "N.J.S.A. 24:6I-21(f)",
+   "state_quote": "A cannabis consumption area shall be located on the premises of a medical cannabis dispensary, clinical registrant, or cannabis retailer, may be indoors or outdoors, and shall be designated by conspicuous signage. The signage shall also indicate whether the cannabis consumption area may be used for the on-premises consumption of medical cannabis, personal use cannabis items, or both.",
+   "explanation": "Bound Brook's zoning definition places a cannabis consumption area inside a Class 1 cannabis establishment (a cultivator), while state law locates consumption areas only on the premises of a medical cannabis dispensary, clinical registrant, or cannabis retailer, with state and local endorsements. This is a definition, not an operative permission, so it is published as a tension rather than a conflict: the defined use could not be endorsed as written.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9921471476554871
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.145053505897522,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.007436198182404041,
+      "1": 0.11519244313240051,
+      "2": 0.6022531390190125,
+      "3": 0.27511826157569885
+     },
+     "confidence": 0.5948168989270926
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal definition requires an enclosed space within a Class 1 cannabis establishment and imposes ventilation standards, while the state provision permits indoor or outdoor consumption areas on the premises of a dispensary, clinical registrant, or retailer with signage requirements."
+   },
+   "editorial_note": "Downgraded conflict->tension on human review 2026-12-13: definition only; no operative authorization in the quoted provision."
+  },
+  {
+   "kind": "tension",
+   "title": "Park rules bar \"drugs\" and being under the influence",
+   "town_citation": "Ch. 12, \u00a7 12-2.1",
+   "town_quote": "At no time will drugs, narcotics, alcoholic beverages or tobacco use be allowed in the parks, nor will those persons under the influence of the aforementioned be allowed in the parks. The Municipal Council may, by resolution, approve consumption in a park or municipal property for a period not to exceed five days for events or festivals.",
+   "state_citation": "N.J.S.A. 24:6I-52(b)(4)",
+   "state_quote": "municipalities may not prohibit delivery, possession, or consumption of cannabis items by a person 21 years of age or older as permitted by section 46 of P.L.2021, c.16 (C.2C:35-10a)",
+   "explanation": "The park ordinance bars \"drugs, narcotics\" and anyone \"under the influence,\" language broad enough to reach lawful cannabis possession or use by adults. State law expressly forbids municipalities from prohibiting possession or consumption of cannabis items by persons 21 and older, although smoking in parks remains independently unlawful. As applied to lawful cannabis, the ordinance is vulnerable to preemption.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.993629515171051
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.796280451118946,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.01740640588104725,
+      "1": 0.2689855098724365,
+      "2": 0.6135293841362,
+      "3": 0.10007872432470322
+     },
+     "confidence": 0.5961229540407658
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal ban on drugs and on persons under the influence in parks would prohibit cannabis consumption by adults 21 and older, which N.J.S.A. 24:6I-52(b)(4) expressly precludes municipalities from prohibiting."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Blanket prohibition coexists with permitted cannabis uses and licensing",
+   "town_citation": "Ch. 21, \u00a7 21-10.27 (Cannabis Establishments, Distributors and Delivery Services Prohibited)",
+   "town_quote": "all cannabis establishments, cannabis distributors or cannabis delivery services are hereby prohibited from operating anywhere in the Borough of Bound Brook, except for the delivery of cannabis items and related supplies by a licensed cannabis delivery service based and initiated from a cannabis delivery service licensed location outside of the Borough of Bound Brook.",
+   "state_citation": "N.J.S.A. 24:6I-45(b)",
+   "state_quote": "A municipality may prohibit the operation of any one or more classes of cannabis establishment, or cannabis distributors or cannabis delivery services, but not the delivery of cannabis items and related supplies by a delivery service, within the jurisdiction of the municipality through the enactment of an ordinance, and this prohibiting ordinance shall apply throughout the municipality",
+   "explanation": "The Borough's blanket prohibition is undercut by its own code: the R-C district lists Class 1 and Class 2 cannabis establishments as permitted uses, the B/R tables permit business offices with a Class 6 delivery license, and the Borough licenses and taxes cannabis businesses. State law requires a prohibiting ordinance to apply throughout the municipality. These conflicting provisions leave applicants and the Cannabis Regulatory Commission unable to determine what is actually prohibited.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.2759382128715515
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.3244690224528313,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.018891548737883568,
+      "1": 0.06251978129148483,
+      "2": 0.49381667375564575,
+      "3": 0.4247719645500183
+     },
+     "confidence": 0.4749251566827297
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision restricts delivery to outside-based licensed delivery services, while N.J.S.A. 24:6I-45(b) allows municipalities to prohibit delivery services but not the delivery of cannabis items by a delivery service."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Public banned from walking on flood-control levees",
+  "citation": "Ch. 3, \u00a7 3-24.2",
+  "quote": "No person shall enter, remain on, or travel across the Bound Brook levees in or on any form of motorized vehicle. This shall also prohibit any persons on foot or by any other means of human powered conveyance to enter, remain on, or travel across the Bound Brook levees.",
+  "why": "It excludes the public, including pedestrians and cyclists, from the levee paths and reserves their use for government employees, an unusually broad restriction on what otherwise appears to be public flood-control infrastructure.",
+  "quote_verified": true
+ },
+ "slug": "bound-brook-borough",
+ "town_chars": 10352117,
+ "town_chars_deduped": 1400000,
+ "usage": {
+  "prompt_tokens": 419335,
+  "completion_tokens": 29686,
+  "total_tokens": 449021,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 28358
+  }
+ }
+}

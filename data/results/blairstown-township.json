@@ -1,0 +1,69 @@
+{
+ "town": "Blairstown Township",
+ "stance": {
+  "summary": "Blairstown Township prohibits every class of cannabis establishment, distributor and delivery service through its zoning ordinance, while preserving delivery of cannabis items by delivery services, and it imposes no cannabis transfer tax.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Delivery-service ban's carve-out does not cover medical cannabis",
+   "town_citation": "Ch. 19, \u00a7 19-106",
+   "town_quote": "All classes of cannabis establishments or cannabis distributors or cannabis delivery services as said terms are defined in Section 3 of P.L. 2021, c. 16,[1] but not the delivery of cannabis items and related supplies by a delivery service",
+   "state_citation": "N.J.S.A. 24:6I-20j",
+   "state_quote": "In no case may a municipality restrict transfers or deliveries of medical cannabis within that municipality by adoption of municipal ordinance or any other measure, and any restriction to the contrary shall be deemed void and unenforceable.",
+   "explanation": "The carve-out preserves only delivery of \"cannabis items,\" which the 2021 Act defines to exclude medical cannabis, so the delivery-service ban could be read to bar medical cannabis deliveries as well. Because the State Act forbids any municipal restriction on transfers or deliveries of medical cannabis, the ordinance should be construed to leave them untouched.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9062612652778625
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.9763281792402267,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.020863568410277367,
+      "1": 0.15453243255615234,
+      "2": 0.6520164012908936,
+      "3": 0.17258764803409576
+     },
+     "confidence": 0.6311527825891972
+    }
+   },
+   "verifier": {
+    "verdict": "unclear",
+    "reason": "The municipal provision is an uncontextualized list that excludes delivery but still includes delivery services and distributors, so without its operative verb it cannot be determined whether it bans or taxes them in a way that restricts medical-cannabis transfers or deliveries."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Septic pumping restricted by clock hours on Main Street",
+  "citation": "Ch. 143, \u00a7 143-4",
+  "quote": "All sanitary waste system maintenance, including pumping out of system, must be performed by a qualified individual or company. All sanitary waste system maintenance performed at locations along Main Street, both residential and commercial, must be performed before 8:00 a.m. on any day of the week or after 4:00 p.m. on a Sunday.",
+  "why": "It dictates the time of day septic tanks on one street may be pumped, a level of detail rarely seen in municipal codes.",
+  "quote_verified": false
+ },
+ "slug": "blairstown-township",
+ "town_chars": 12992958,
+ "town_chars_deduped": 1357415,
+ "usage": {
+  "prompt_tokens": 394700,
+  "completion_tokens": 20810,
+  "total_tokens": 415510,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 20155
+  }
+ }
+}

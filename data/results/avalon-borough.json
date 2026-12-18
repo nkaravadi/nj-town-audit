@@ -1,0 +1,145 @@
+{
+ "town": "Avalon Borough",
+ "stance": {
+  "summary": "Avalon prohibits every class of cannabis establishment, distributor and delivery-service operation from operating in the Borough while expressly excepting deliveries of cannabis items, also bars 'medicinal' and testing businesses, and imposes no local cannabis transfer tax.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "conflict",
+   "title": "Ban on 'distribution' of medicinal cannabis reaches protected deliveries",
+   "town_citation": "\u00a7 27-6.1 (prohibited uses)",
+   "town_quote": "The Borough has further determined that any business or enterprise, regardless of licensure by the State of New Jersey, and engaged in the cultivation, manufacturing, wholesale, retail, testing or distribution of medicinal and recreational marijuana and/or the paraphernalia that facilitates the use of such marijuana is prohibited within the Borough and in each of the several Zoning Districts thereof.",
+   "state_citation": "N.J.S.A. 24:6I-20j",
+   "state_quote": "In no case may a municipality restrict transfers or deliveries of medical cannabis within that municipality by adoption of municipal ordinance or any other measure, and any restriction to the contrary shall be deemed void and unenforceable.",
+   "explanation": "The second zoning paragraph bans any enterprise involved in 'distribution' of medicinal cannabis 'regardless of licensure,' and it does not repeat the delivery exception found in the paragraph above. State law says medical cannabis may be delivered anywhere in New Jersey and that a municipal ordinance restricting those transfers or deliveries is void, so this paragraph cannot be enforced against them.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9957453608512878
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.3307524248957634,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.005445600487291813,
+      "1": 0.0906798467040062,
+      "2": 0.47155123949050903,
+      "3": 0.4323233664035797
+     },
+     "confidence": 0.46610558591783047
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision bans businesses engaged in distribution of medicinal cannabis regardless of state licensure, which directly restricts transfers or deliveries of medical cannabis that N.J.S.A. 24:6I-20j forbids municipalities to restrict and deems void."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Blanket ban on testing businesses exceeds the classes a town may prohibit",
+   "town_citation": "\u00a7 27-6.1 (prohibited uses)",
+   "town_quote": "This shall include, but not be limited to, any business or enterprise of any nature whatever that is engaged in the cultivation, manufacturing, testing, sale, or distribution of medicinal and recreational marijuana and/or the paraphernalia that facilitates the use of such marijuana is prohibited within the Borough and in each of the several Zoning Districts thereof.",
+   "state_citation": "N.J.S.A. 24:6I-45b",
+   "state_quote": "A municipality may prohibit the operation of any one or more classes of cannabis establishment, or cannabis distributors or cannabis delivery services, but not the delivery of cannabis items and related supplies by a delivery service, within the jurisdiction of the municipality through the enactment of an ordinance, and this prohibiting ordinance shall apply throughout the municipality",
+   "explanation": "The town prohibits businesses engaged in 'testing,' but the only classes a municipality may prohibit are cannabis establishments, distributors and delivery services; cannabis testing facilities are licensed and regulated by the Commission. Because the same open-ended sentence also reaches testing of medicinal cannabis and 'paraphernalia' that adults may lawfully buy under 2C:35-10a, it appears to exceed the delegated authority, particularly as applied to medical cannabis testing required under 24:6I-17.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9765151739120483
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.0390711277723312,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.012201686389744282,
+      "1": 0.13197611272335052,
+      "2": 0.6603716015815735,
+      "3": 0.19545060396194458
+     },
+     "confidence": 0.6481699105352163
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision bans all marijuana businesses and distribution, potentially including delivery, and paraphernalia, exceeding the state provision\u2019s limited authority to prohibit specified cannabis classes while expressly preserving delivery by delivery services."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Pre-employment drug screening can disqualify for lawful cannabis use",
+   "town_citation": "\u00a7 5-1.3 (procedure for appointment)",
+   "town_quote": "This may include a pre-employment physical to be conducted by a physician or physicians designated by the Borough and at the Borough's expense. It may also include a pre-employment test to determine the use of controlled dangerous substances.",
+   "state_citation": "N.J.S.A. 24:6I-52a",
+   "state_quote": "No employer shall refuse to hire or employ any person or shall discharge from employment or take any adverse action against any employee with respect to compensation, terms, conditions, or other privileges of employment because that person does or does not smoke, vape, aerosolize or otherwise use cannabis items",
+   "explanation": "Avalon's hiring rules authorize a pre-employment drug test, and \u00a7 5-1.4 lets the Borough reject an applicant who fails it; a cannabis screen detects exactly the metabolites state law says cannot be the sole basis for adverse action. Employers may still maintain drug-free workplaces and may test, so the tension is with automatic disqualification from a positive cannabis result rather than with testing itself.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.4592229723930359
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.5817299336194992,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.08251916617155075,
+      "1": 0.32001206278800964,
+      "2": 0.530688464641571,
+      "3": 0.06678031384944916
+     },
+     "confidence": 0.4481692910194397
+    }
+   },
+   "verifier": {
+    "verdict": "rejected",
+    "reason": "N.J.S.A. 24:6I-52 bars adverse hiring action based on cannabis use but does not prohibit pre-employment drug testing, and the municipal provision merely authorizes a pre-employment physical and controlled-substance test without mandating disqualification of lawful cannabis users (a conflict would arise only if a positive cannabis result were actually used to deny appointment, absent an applicable statutory exception)."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Newspaper boxes are seasonal",
+  "citation": "\u00a7 10-18.3",
+  "quote": "Newspaper vending machines, newsracks or honor boxes shall not be permitted to be placed on Borough property or in the Borough right-of-way prior to March 15 and shall be removed no later than October 31 of each year.",
+  "why": "A resort town that makes every newsrack leave the public right-of-way for the winter and pay an annual registration fee to return each spring is a small but genuinely odd exercise of the police power.",
+  "quote_verified": true
+ },
+ "slug": "avalon-borough",
+ "town_chars": 13996271,
+ "town_chars_deduped": 1400000,
+ "usage": {
+  "prompt_tokens": 419639,
+  "completion_tokens": 23133,
+  "total_tokens": 442772,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 22133
+  }
+ }
+}

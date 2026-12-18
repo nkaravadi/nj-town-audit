@@ -1,0 +1,69 @@
+{
+ "town": "Absecon City",
+ "stance": {
+  "summary": "Absecon City adopted a 2021 'Cannabis Licensing and Regulations' ordinance, but the supplied code text does not state which cannabis classes it permits or prohibits.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Park exclusion for being 'under the influence' may reach lawful cannabis use",
+   "town_citation": "Absecon City Code \u00a7 250-1",
+   "town_quote": "No person shall be permitted in or about a City park, playground or recreational area while under the influence of intoxicating beverages, drugs or narcotics.",
+   "state_citation": "N.J.S.A. 24:6I-52(b)(4)",
+   "state_quote": "further provided that municipalities may not prohibit delivery, possession, or consumption of cannabis items by a person 21 years of age or older as permitted by section 46 of P.L.2021, c.16 (C.2C:35-10a)",
+   "explanation": "The park rule can be read to exclude an adult or registered patient who lawfully consumed cannabis and is merely under its influence, even though state law precludes municipalities from prohibiting permitted possession or consumption. Because 'drugs or narcotics' is undefined, it is ambiguous whether the rule would be applied to lawful cannabis use.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.6840399503707886
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.3490306958556175,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.08088111877441406,
+      "1": 0.532626748085022,
+      "2": 0.34307238459587097,
+      "3": 0.0434197261929512
+     },
+     "confidence": 0.48920704424381256
+    }
+   },
+   "verifier": {
+    "verdict": "rejected",
+    "reason": "The municipal ordinance bars being under the influence in city parks rather than prohibiting cannabis delivery, possession, or consumption, so it does not facially conflict with or exceed the state provision."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Street cross-dressing and lewdness prohibition",
+  "citation": "Absecon City Code \u00a7 254-6",
+  "quote": "No person shall appear in any street or public place in a state of nudity or in a dress not belonging to his or her sex or in any indecent or lewd dress or make any indecent exposure of his or her person or be guilty of any lewd or indecent act or behavior",
+  "why": "It is an old, still-codified public-order rule that makes wearing a 'dress not belonging to' one's sex a municipal offense.",
+  "quote_verified": true
+ },
+ "slug": "absecon-city",
+ "town_chars": 431163,
+ "town_chars_deduped": 345303,
+ "usage": {
+  "prompt_tokens": 198054,
+  "completion_tokens": 11369,
+  "total_tokens": 209423,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10954
+  }
+ }
+}

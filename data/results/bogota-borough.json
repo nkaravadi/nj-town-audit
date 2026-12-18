@@ -1,0 +1,148 @@
+{
+ "town": "Bogota Borough",
+ "stance": {
+  "summary": "Bogota has no cannabis-specific business licensing, prohibition, or transfer-tax ordinance in the supplied code, so retail is not expressly banned; the town instead regulates public cannabis smoking and retains generic drug-paraphernalia and nuisance provisions.",
+  "bans_retail": false,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Drug-paraphernalia ban reaches lawful cannabis paraphernalia",
+   "town_citation": "\u00a7 3-17.2",
+   "town_quote": "It shall be unlawful for any person to use, or to possess with intent to use, drug paraphernalia to plant, propagate, cultivate, grow, harvest, manufacture, compound convert, produce, process, prepare, test, analyze, pack, repack, store, contain, conceal, inject, ingest, inhale, or otherwise introduce into the human body a controlled dangerous substance as defined in N.J.S.A. 24: 21-1 et seq.",
+   "state_citation": "N.J.S.A. 2C:35-10a",
+   "state_quote": "a. Possessing, displaying, purchasing, or transporting: cannabis paraphernalia; one ounce (28.35 grams) or less of useable cannabis; the equivalent of one ounce (28.35 grams) or less of usable cannabis as a cannabis product in solid, liquid, or concentrate form",
+   "explanation": "Bogota's drug-paraphernalia ordinance makes it unlawful to use or possess with intent to use paraphernalia for a controlled dangerous substance. State law addresses possessing, displaying, purchasing, or transporting cannabis paraphernalia for adults 21 and older. The passages alone do not establish that cannabis is a controlled dangerous substance for purposes of the municipal provision or that the state provision authorizes use, so this is a tension, not a confirmed conflict.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9790828824043274
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.937950313091278,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.019244614988565445,
+      "1": 0.1980646699666977,
+      "2": 0.6081866025924683,
+      "3": 0.1745041459798813
+     },
+     "confidence": 0.5889419540762901
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal ordinance makes it unlawful to possess drug paraphernalia with intent to use it to ingest a controlled dangerous substance, which reaches cannabis paraphernalia, while the state provision decriminalizes possession of cannabis paraphernalia and small amounts of useable cannabis, so the ordinance conflicts with state law to that extent."
+   },
+   "caveat": "Demoted conflict to tension 2026-12-13 after the adversarial re-check: the municipal and state passages can be read as covering different conduct, and any conflict is not shown on the passages alone.",
+   "editorial_note": "Downgraded conflict->tension on human review 2026-12-13 following adversarial re-check (defeated on the passages alone): passages do not establish cannabis is a controlled dangerous substance for the municipal provision or that the state provision authorizes use. Counterargument kept in data/adversarial_recheck.json and on the site."
+  },
+  {
+   "kind": "tension",
+   "title": "Common-nuisance provision can reach licensed cannabis premises",
+   "town_citation": "\u00a7 3-17.5",
+   "town_quote": "It shall constitute a common nuisance to maintain any building, conveyance or premises whatever knowing, or under circumstances where one reasonably should know, that such building, conveyance or premises are used by persons for the manufacture, distribution, dispensing, administration or use of any controlled dangerous substance or drug paraphernalia.",
+   "state_citation": "N.J.S.A. 2C:35-10b",
+   "state_quote": "leasing or otherwise allowing the use of property owned, occupied, or controlled by any person, corporation, or other entity for any of the activities conducted lawfully in accordance with subsections a. through e. of this section.",
+   "explanation": "The local nuisance section treats premises used for manufacturing, distributing, dispensing, administering, or using controlled dangerous substances or drug paraphernalia as a common nuisance. State law expressly protects leasing or allowing property to be used for licensed cannabis activities. Because Bogota's paraphernalia definition includes cannabis items, the local provision could be enforced against a lawful licensee or its landlord.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9926115870475769
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.4949676766991615,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.0037835221737623215,
+      "1": 0.05796072632074356,
+      "2": 0.3777604103088379,
+      "3": 0.5604953765869141
+     },
+     "confidence": 0.494967570528388
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision declares a nuisance for any controlled-dangerous-substance use, including lawful activities that the state provision expressly permits when leasing or allowing property use, so it exceeds the state authority."
+   },
+   "editorial_note": "Downgraded conflict->tension on human review 2026-12-13: provision 'can reach' licensed premises; no documented application to a licensee."
+  },
+  {
+   "kind": "tension",
+   "title": "Retail-hours ordinance may sweep in cannabis delivery services",
+   "town_citation": "\u00a7 3-21.3",
+   "town_quote": "No retail establishment, as herein defined, to which the general public is invited shall conduct business between the hours of 12:00 a.m. and 6:00 a.m. of each day, within two hundred (200) feet of any residential zone.",
+   "state_citation": "N.J.S.A. 24:6I-45a(1)",
+   "state_quote": "governing the number of cannabis establishments, distributors, or delivery services, as well as the location, manner, and times of operation of establishments and distributors, but the time of operation of delivery services shall be subject only to regulation by the commission",
+   "explanation": "Bogota's general retail-hours rule bars business between midnight and 6:00 a.m. near residential zones and adds security conditions elsewhere. The State allows municipalities to regulate the times of cannabis establishments and distributors, but expressly reserves delivery-service hours to the Cannabis Regulatory Commission. If the general rule is applied to a cannabis delivery service, it would exceed that authority.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9420549869537354
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.9839399009943008,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.01666838303208351,
+      "1": 0.1526443064212799,
+      "2": 0.6607664823532104,
+      "3": 0.1699208766222
+     },
+     "confidence": 0.6440980508923531
+    }
+   },
+   "verifier": {
+    "verdict": "rejected",
+    "reason": "The state provision expressly authorizes municipalities to govern the location, manner, and times of operation of cannabis establishments (reserving only delivery-service hours to the commission), and the ordinance's 12 a.m.\u20136 a.m. restriction within 200 feet of a residential zone is a time-and-location regulation of retail establishments that does not regulate delivery services."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Halloween-only juvenile curfew",
+  "citation": "\u00a7 3-27.3",
+  "quote": "No juvenile shall be in any public place in the borough between the hours of 10:00 p.m. on October 29 and 6:00 a.m. on October 30 and 10:00 p.m. on October 30 and 6:00 a.m. on October 31 unless accompanied by the juvenile's parent or guardian.",
+  "why": "It creates a juvenile curfew only for two overnight periods around Halloween rather than a year-round curfew.",
+  "quote_verified": true
+ },
+ "slug": "bogota-borough",
+ "town_chars": 2036306,
+ "town_chars_deduped": 1400000,
+ "usage": {
+  "prompt_tokens": 411553,
+  "completion_tokens": 11181,
+  "total_tokens": 422734,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10186
+  }
+ }
+}

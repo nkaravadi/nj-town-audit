@@ -1,0 +1,109 @@
+{
+ "town": "Town Of Boonton",
+ "stance": {
+  "summary": "Boonton regulates cannabis through dedicated zoning articles for cultivation through retail and delivery and a 2026 vape/psychoactive licensing chapter, with no stated municipal cannabis transfer tax.",
+  "bans_retail": false,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "conflict",
+   "title": "Hemp beverage sales limited to cannabis or CRC retailers",
+   "town_citation": "Ch. 168, \u00a7168-3",
+   "town_quote": "Any product, including intoxicating CBD products with detectable levels of THC or that contain Delta 8, 9 and 10, or take the form of hemp intoxicating beverages may only be sold, stored, displayed, given or distributed by a licensed cannabis business, as it is defined in this chapter, or by retailers licensed or approved by the Cannabis Regulatory Commission (CRC).",
+   "state_citation": "N.J.S.A. 24:6I-48.5(a)(1)",
+   "state_quote": "the holder of any valid and unrevoked plenary wholesale license or plenary retail distribution license, as such terms are defined in R.S.33:1-11 and R.S.33:1-12, or the holder of a valid and unrevoked plenary retail consumption license that meets the requirements of R.S.33:1-12 and section 1 of P.L.1948, c.98 (C.33:1-12.23), may sell intoxicating hemp beverages until November 13, 2026",
+   "explanation": "The town ordinance allows intoxicating hemp beverages to be sold only by licensed cannabis businesses or CRC-approved retailers. State law expressly permits plenary wholesale, retail distribution, and qualifying retail consumption licensees to sell intoxicating hemp beverages until November 13, 2026. The town provision therefore excludes retailers that the State has authorized.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9923855066299438
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.223179168999195,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.004127215128391981,
+      "1": 0.07192594558000565,
+      "2": 0.6205873489379883,
+      "3": 0.3033595085144043
+     },
+     "confidence": 0.6164601156488061
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision limits intoxicating hemp beverage sales to cannabis businesses or CRC-approved retailers, while the state statute expressly authorizes certain plenary liquor license holders to sell them, so the municipal rule conflicts with the state authority."
+   },
+   "excluded": true,
+   "editorial_note": "Excluded on human review 2026-12-13: N.J.S.A. 24:6I-48.5(a)(1) authorized plenary liquor licensees to sell intoxicating hemp beverages only until November 13, 2026. That date has passed, so the verifier-confirmed passage pair is not a current conflict and is not published or counted."
+  },
+  {
+   "kind": "tension",
+   "title": "Under-21 employment bar may reach cannabis retailers",
+   "town_citation": "Ch. 168, \u00a7168-5",
+   "town_quote": "No individual under the age of 21 shall be employed by a Retail Electronic Smoking Device and Psychoactive Substance Establishment that stores, displays, sells, offers for sale, distributes or gives electronic smoking devices and/or psychoactive substances, as they are defined in this chapter",
+   "state_citation": "N.J.S.A. 24:6I-35(a)(6)(b)",
+   "state_quote": "No cannabis establishment, distributor, or delivery service shall employ persons under 18 years of age nor shall any cannabis retailer allow persons under the legal age to purchase cannabis items, other than a person employed by the retailer, to enter or remain on the premises of a cannabis retailer unless accompanied by a parent or legal guardian",
+   "explanation": "The town vape/psychoactive ordinance bars employment under age 21, while state cannabis law allows licensed cannabis businesses to employ persons 18 and older. Because the ordinance exempts cannabis substances but does not clearly exempt a cannabis retailer that also sells vape devices, the overlap is ambiguous rather than a definite conflict.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.3533170521259308
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.6911817863583565,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.05849653482437134,
+      "1": 0.26320818066596985,
+      "2": 0.6069121360778809,
+      "3": 0.07138311117887497
+     },
+     "confidence": 0.5484156385064125
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision imposes a stricter age-21 employment restriction on establishments that may fall within the state-regulated cannabis framework, exceeding the state provision\u2019s minimum employment age of 18."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Roosters and cattle banned while other animals capped at five",
+  "citation": "Ch. 80, \u00a780-6",
+  "quote": "No person shall slaughter, kill or dress any cattle, poultry or small animals in the Town of Boonton. No person shall harbor roosters and/or cattle within the Town of Boonton. No person shall keep, harbor or maintain more than five dogs, cats, poultry, small animals without obtaining a kennel permit.",
+  "why": "It simultaneously bans roosters and cattle outright while allowing up to five other animals only with a kennel permit, an oddly mixed urban-livestock rule.",
+  "quote_verified": false
+ },
+ "slug": "town-of-boonton",
+ "town_chars": 4542641,
+ "town_chars_deduped": 982525,
+ "usage": {
+  "prompt_tokens": 330948,
+  "completion_tokens": 18523,
+  "total_tokens": 349471,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 17743
+  }
+ }
+}

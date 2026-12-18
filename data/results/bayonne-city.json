@@ -1,0 +1,30 @@
+{
+ "town": "Bayonne City",
+ "stance": {
+  "summary": "Bayonne regulates cannabis through Chapter 4 (\u00a7 4-30), Chapter 35 zoning, and Chapter 39, but the supplied code text does not state whether retail sale is banned or any cannabis transfer tax rate.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Barge surety bond",
+  "citation": "\u00a7 23-2.3",
+  "quote": "The owner of any barge which is to be docked in or on the banks of any waterway within the City for more than 10 consecutive days shall post a surety bond in the amount of $25,000 with the City Clerk, the bond being issued by an insurance company authorized to do business in the State of New Jersey.",
+  "why": "It imposes a $25,000 surety-bond requirement on barge owners docked in Bayonne waters for over ten days, an unusually specific maritime condition for a municipal code.",
+  "quote_verified": true
+ },
+ "slug": "bayonne-city",
+ "town_chars": 12566330,
+ "town_chars_deduped": 1400000,
+ "usage": {
+  "prompt_tokens": 447655,
+  "completion_tokens": 11293,
+  "total_tokens": 458948,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11083
+  }
+ }
+}

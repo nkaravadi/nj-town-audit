@@ -1,0 +1,70 @@
+{
+ "town": "Stow Creek Township",
+ "stance": {
+  "summary": "Stow Creek has no cannabis-specific ordinance, so nothing validly bans cannabis businesses (its 2017 catch-all is the kind of pre-2021 prohibition N.J.S.A. 24:6I-45(b) deems null and void), and no cannabis transfer tax is stated.",
+  "bans_retail": false,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Blanket \"no unlisted uses\" rule would bar cannabis without a valid prohibiting ordinance",
+   "town_citation": "Section 6.3 (Prohibited Uses)",
+   "town_quote": "All uses not expressly permitted in this Ordinance are prohibited, including but not limited to the following: A. Mobile homes or trailers intended for private occupancy, except as permitted under Section 6.7, below;",
+   "state_citation": "N.J.S.A. 24:6I-45(b)",
+   "state_quote": "any ordinance enacted by a municipality prior to the effective date of this section addressing the issue of prohibiting one or more types of cannabis-related activities within the jurisdiction of the municipality is null and void, and that entity may only prohibit the operation of one or more classes of cannabis establishment",
+   "explanation": "Stow Creek never adopted a cannabis ordinance; its only gatekeeping rule is this pre-2021 catch-all, which would exclude every cannabis use because none is expressly listed in the permitted-use sections. Under N.J.S.A. 24:6I-45(b) only a new ordinance enacted under the specific cannabis authority can prohibit cannabis establishments, so the catch-all cannot lawfully be used to deny a licensed cannabis business, and the State's default zoning (retail as a conditional use in commercial zones) controls.",
+   "_": "",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9461386203765869
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.5652267448604107,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.0063354382291436195,
+      "1": 0.05860711261630058,
+      "2": 0.29855284094810486,
+      "3": 0.6365046501159668
+     },
+     "confidence": 0.5652266191318631
+    }
+   },
+   "verifier": {
+    "verdict": "rejected",
+    "reason": "The municipal provision regulates mobile homes or trailers for private occupancy, not cannabis-related activities or cannabis establishments, so it neither conflicts with nor exceeds the cannabis-specific authority addressed by N.J.S.A. 24:6I-45(b)."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Right to Country Life Code",
+  "citation": "Exhibit J, Right to Country Life Code, Section 2",
+  "quote": "This document expresses the philosophy of Stow Creek Township residents. The residents of this Township have been raised here and have chosen to stay or have moved here because they enjoy the \u201crural life\u201d.",
+  "why": "It is an adopted ordinance that is pure civic philosophy, yet it is meant to be handed to every registered voter and building-permit applicant and weighed by the Township Committee when spending public money.",
+  "quote_verified": true
+ },
+ "slug": "stow-creek-township",
+ "town_chars": 305118,
+ "town_chars_deduped": 291976,
+ "usage": {
+  "prompt_tokens": 173300,
+  "completion_tokens": 16690,
+  "total_tokens": 189990,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 16206
+  }
+ }
+}

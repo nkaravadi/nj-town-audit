@@ -1,0 +1,69 @@
+{
+ "town": "Atlantic City",
+ "stance": {
+  "summary": "Atlantic City allows and locally regulates cannabis businesses, caps the number of dispensaries, and imposes cannabis transfer/user taxes rather than banning retail.",
+  "bans_retail": false,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Blanket public cannabis-smoking ban lacks a consumption-area exception",
+   "town_citation": "Ch. 221, Art. II, \u00a7 221-15",
+   "town_quote": "It shall be unlawful for any person to engage in the smoking of marijuana or cannabis items in or on any indoor public place or public place.",
+   "state_citation": "N.J.S.A. 2C:35-10a(c)",
+   "state_quote": "except that the smoking, vaping, or aerosolizing of a cannabis item shall be permitted in a cannabis consumption area as set forth in section 28 of P.L.2019, c.153 (C.24:6I-21)",
+   "explanation": "The town bans cannabis smoking in every indoor public place and public place, without expressly preserving the state's consumption-area exception. Because a consumption area requires local authorization anyway, the provision is ambiguous rather than a clear conflict, but read literally it could bar what state law would allow if the City endorsed a consumption area.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.4154205322265625
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.2956605106592178,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.12799924612045288,
+      "1": 0.49913573265075684,
+      "2": 0.32207024097442627,
+      "3": 0.05079476535320282
+     },
+     "confidence": 0.4483409821987152
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal ordinance bans cannabis smoking in all indoor public places without excepting a cannabis consumption area, whereas the state statute expressly permits smoking there, creating a direct conflict."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Beach chairs must face the ocean, stay put, and clear out by 7:00 p.m.",
+  "citation": "\u00a7 203-6",
+  "quote": "Such chairs shall be confined to one location, shall face the ocean and shall not be carried or moved from place to place and shall not be put in use or occupied after 7:00 p.m. of any day.",
+  "why": "It turns ordinary beach-chair use into a detail-regulated activity, dictating orientation, immobility, and a nightly cutoff.",
+  "quote_verified": true
+ },
+ "slug": "atlantic-city",
+ "town_chars": 2390354,
+ "town_chars_deduped": 1400000,
+ "usage": {
+  "prompt_tokens": 463926,
+  "completion_tokens": 13792,
+  "total_tokens": 477718,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 13409
+  }
+ }
+}

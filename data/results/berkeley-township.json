@@ -1,0 +1,30 @@
+{
+ "town": "Berkeley Township",
+ "stance": {
+  "summary": "The code as provided contains no cannabis-business prohibition ordinance - a medical marijuana treatment center/alternative treatment center appears only as a conditional use in the Land Development chapter - and the Township imposes no cannabis transfer tax (its only such levy is a 2% hotel/motel room occupancy tax under Chapter 33).",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Township-wide ban on selling kratom, with a grandfather clause for existing sellers",
+  "citation": "\u00a7 5-4",
+  "quote": "In view of the public health concerns associated with the use of kratom, the sale of kratom within the Township of Berkeley is hereby prohibited. This ban shall not apply to any establishments selling kratom prior to the adoption of this section. Violation of this section shall be subject to the penalties set forth in \u00a7 1-5.",
+  "why": "It outlaws an entire herbal product outright while exempting whoever was already selling it - an oddly specific use of municipal police power that sits alongside ordinary licensing ordinances.",
+  "quote_verified": true
+ },
+ "slug": "berkeley-township",
+ "town_chars": 8993912,
+ "town_chars_deduped": 1400000,
+ "usage": {
+  "prompt_tokens": 433578,
+  "completion_tokens": 2988,
+  "total_tokens": 436566,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2753
+  }
+ }
+}

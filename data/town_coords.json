@@ -1,0 +1,257 @@
+{
+ "source": "Geocoder representative points, retrieved 2026-12-12/13; schematic placement only",
+ "coords": {
+  "absecon-city": [
+   39.43277,
+   -74.50719
+  ],
+  "alexandria-township": [
+   40.57209,
+   -75.00936
+  ],
+  "allamuchy-township": [
+   40.92013,
+   -74.84065
+  ],
+  "allendale-borough": [
+   41.03111,
+   -74.13083
+  ],
+  "allenhurst-borough": [
+   40.23609,
+   -73.99978
+  ],
+  "allentown-borough": [
+   40.173,
+   -74.58828
+  ],
+  "alloway-township": [
+   39.56001,
+   -75.36193
+  ],
+  "alpha-borough": [
+   40.66905,
+   -75.15676
+  ],
+  "alpine-borough": [
+   40.94671,
+   -73.92678
+  ],
+  "andover-borough": [
+   40.98688,
+   -74.74246
+  ],
+  "andover-township": [
+   41.0187,
+   -74.76893
+  ],
+  "asbury-park-city": [
+   40.22621,
+   -74.03946
+  ],
+  "atlantic-city": [
+   39.3669,
+   -74.42731
+  ],
+  "atlantic-highlands-borough": [
+   40.46103,
+   -74.03387
+  ],
+  "audubon-park-borough": [
+   39.88996,
+   -75.07793
+  ],
+  "avalon-borough": [
+   39.11335,
+   -74.74193
+  ],
+  "avon-by-the-sea-borough": [
+   40.19215,
+   -74.01055
+  ],
+  "barnegat-light-borough": [
+   39.754,
+   -74.10648
+  ],
+  "barnegat-township": [
+   39.75867,
+   -74.24772
+  ],
+  "barrington-borough": [
+   39.87472,
+   -75.05138
+  ],
+  "bay-head-borough": [
+   40.07076,
+   -74.04708
+  ],
+  "bayonne-city": [
+   40.65433,
+   -74.1358
+  ],
+  "beach-haven-borough": [
+   39.59053,
+   -74.21823
+  ],
+  "beachwood-borough": [
+   39.93324,
+   -74.1973
+  ],
+  "bedminster-township": [
+   40.68278,
+   -74.64791
+  ],
+  "belleville-township": [
+   40.78732,
+   -74.1529
+  ],
+  "bellmawr-borough": [
+   39.86829,
+   -75.06851
+  ],
+  "belmar-borough": [
+   40.17599,
+   -74.07846
+  ],
+  "belvidere-town": [
+   40.82567,
+   -75.07897
+  ],
+  "bergenfield-borough": [
+   40.93485,
+   -73.9954
+  ],
+  "berkeley-township": [
+   39.90661,
+   -74.23505
+  ],
+  "berlin-borough": [
+   39.79642,
+   -74.93274
+  ],
+  "berlin-township": [
+   39.80809,
+   -74.94297
+  ],
+  "bernards-township": [
+   40.6984,
+   -74.54484
+  ],
+  "bernardsville-borough": [
+   40.71558,
+   -74.57464
+  ],
+  "bethlehem-township": [
+   40.67072,
+   -75.01464
+  ],
+  "beverly-city": [
+   40.0635,
+   -74.9212
+  ],
+  "blairstown-township": [
+   40.98731,
+   -74.95011
+  ],
+  "bloomfield-township": [
+   40.79203,
+   -74.19537
+  ],
+  "bloomingdale-borough": [
+   41.00822,
+   -74.33877
+  ],
+  "bloomsbury-borough": [
+   40.65695,
+   -75.08155
+  ],
+  "bogota-borough": [
+   40.87953,
+   -74.0302
+  ],
+  "boonton-township": [
+   40.91509,
+   -74.42767
+  ],
+  "bordentown-city": [
+   40.14602,
+   -74.71167
+  ],
+  "bordentown-township": [
+   40.13995,
+   -74.70384
+  ],
+  "bound-brook-borough": [
+   40.56418,
+   -74.52972
+  ],
+  "bradley-beach-borough": [
+   40.20497,
+   -74.01727
+  ],
+  "branchburg-township": [
+   40.56085,
+   -74.70021
+  ],
+  "butler-borough": [
+   40.997,
+   -74.33693
+  ],
+  "downe-township": [
+   39.29439,
+   -75.16427
+  ],
+  "edison-township": [
+   40.52691,
+   -74.3938
+  ],
+  "hackettstown-town": [
+   40.82374,
+   -74.83593
+  ],
+  "harvey-cedars-borough": [
+   39.70347,
+   -74.13551
+  ],
+  "lawrence-township-cumberland": [
+   39.34588,
+   -75.21209
+  ],
+  "lebanon-borough": [
+   40.64106,
+   -74.83715
+  ],
+  "lower-alloways-creek-township": [
+   39.50287,
+   -75.44543
+  ],
+  "millstone-borough": [
+   40.49616,
+   -74.58965
+  ],
+  "shrewsbury-township": [
+   40.31037,
+   -74.07245
+  ],
+  "stow-creek-township": [
+   39.45913,
+   -75.34919
+  ],
+  "tavistock-borough": [
+   39.87819,
+   -75.0416
+  ],
+  "town-of-boonton": [
+   40.90192,
+   -74.40742
+  ],
+  "west-wildwood-borough": [
+   38.99392,
+   -74.8177
+  ],
+  "winfield-township": [
+   40.63527,
+   -74.28841
+  ]
+ }
+}

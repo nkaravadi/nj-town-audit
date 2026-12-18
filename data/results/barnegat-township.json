@@ -1,0 +1,69 @@
+{
+ "town": "Barnegat Township",
+ "stance": {
+  "summary": "No valid post-2021 cannabis-business ordinance is shown; a pre-2021 marijuana/paraphernalia prohibition is void, leaving no enforceable retail ban or stated transfer tax.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Township-facility drug ban may reach lawful cannabis use",
+   "town_citation": "Ch. 34, \u00a7 34-4",
+   "town_quote": "Use restrictions. No glass, radios, or pets shall be permitted within an enclosed park areas and the use of drugs and tobacco are strictly prohibited in or about Township facilities.",
+   "state_citation": "N.J.S.A. 24:6I-52b(4)",
+   "state_quote": "and further provided that municipalities may not prohibit delivery, possession, or consumption of cannabis items by a person 21 years of age or older as permitted by section 46 of P.L.2021, c.16 (C.2C:35-10a)",
+   "explanation": "Section 34-4 bans \u201cuse of drugs\u201d at Township facilities without defining drugs or excluding lawful adult or medical cannabis. If applied to cannabis consumption or possession it would exceed the state rule that municipalities may not prohibit those acts; because it can also be read as a property-use and smoke-free rule aimed at illegal drugs, the issue is ambiguous.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.8818950653076172
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.428687684237957,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.05794530734419823,
+      "1": 0.5038167834281921,
+      "2": 0.3898429274559021,
+      "3": 0.04839501529932022
+     },
+     "confidence": 0.45542173460125923
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal ban on 'drugs' in or about Township facilities encompasses cannabis consumption or possession by adults 21 and older, which N.J.S.A. 24:6I-52b(4) expressly bars municipalities from prohibiting."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Changing clothes in the municipal toilet is outlawed",
+  "citation": "Ch. 43, \u00a7\u00a7 43-5, 43-6",
+  "quote": "No person or persons, partnership or corporation shall use or be permitted to use the public dock for the public hire or rental of rowboats. No person or persons shall be permitted to change their clothes in the township toilet facilities.",
+  "why": "At the same public dock where renting rowboats is banned, the code separately makes changing clothes in the township toilet a punishable offense.",
+  "quote_verified": false
+ },
+ "slug": "barnegat-township",
+ "town_chars": 3230882,
+ "town_chars_deduped": 1183772,
+ "usage": {
+  "prompt_tokens": 379246,
+  "completion_tokens": 20817,
+  "total_tokens": 400063,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 20133
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "town": "Bloomsbury Borough",
+ "stance": {
+  "summary": "Bloomsbury's code contains no cannabis ordinance at all, so the Borough neither bans nor affirmatively permits cannabis establishments and imposes no local cannabis transfer tax.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Rebuttable presumption that anyone lingering in a parked car at night is sleeping there",
+  "citation": "Ch. 172, \u00a7 172-9",
+  "quote": "There shall exist a rebuttable presumption that any person occupying a parked vehicle in excess of 15 minutes between the hours of 9:00 p.m. and 6:00 a.m. does so for the purpose of sleeping therein.",
+  "why": "It converts a mundane parking rule into an evidentiary presumption of intent, effectively shifting the burden to anyone sitting in a parked car at night.",
+  "quote_verified": true
+ },
+ "slug": "bloomsbury-borough",
+ "town_chars": 13697943,
+ "town_chars_deduped": 576478,
+ "usage": {
+  "prompt_tokens": 235871,
+  "completion_tokens": 7727,
+  "total_tokens": 243598,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7544
+  }
+ }
+}

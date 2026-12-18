@@ -1,0 +1,221 @@
+{
+ "town": "Harvey Cedars Borough",
+ "stance": {
+  "summary": "Harvey Cedars' code contains a 2018 blanket marijuana prohibition, including retail establishments, but no valid post-2021 cannabis ordinance and no cannabis transfer tax; the old ban conflicts with State law.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "conflict",
+   "title": "Pre-2021 cannabis ban never re-enacted",
+   "town_citation": "3-20.2B",
+   "town_quote": "Marijuana cultivation facilities, marijuana product manufacturing facilities, marijuana testing facilities, marijuana retailers, and marijuana establishments are prohibited in the Borough of Harvey Cedars, notwithstanding any non-preemptive state or federal law to the contrary.",
+   "state_citation": "N.J.S.A. 24:6I-45(b)",
+   "state_quote": "any ordinance enacted by a municipality prior to the effective date of this section addressing the issue of prohibiting one or more types of cannabis-related activities within the jurisdiction of the municipality is null and void",
+   "explanation": "Section 3-20 was adopted in 2018, before the 2021 Cannabis Act, and it is the code's only cannabis-business prohibition. Under N.J.S.A. 24:6I-45(b), such a pre-2021 prohibition is null and void unless re-enacted, and the supplied code shows no post-2021 re-enactment.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.995370090007782
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.335445448756218,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.01280386745929718,
+      "1": 0.09544728696346283,
+      "2": 0.4352482855319977,
+      "3": 0.4565005302429199
+     },
+     "confidence": 0.3354455381631851
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision purports to override state law with a 'notwithstanding' clause and prohibits cannabis establishments despite the state provision voiding prior prohibition ordinances, exceeding the delegated authority since municipalities are creatures of the State and cannot supersede it."
+   }
+  },
+  {
+   "kind": "conflict",
+   "title": "Bans lawful purchase and acquisition",
+   "town_citation": "3-20.2A",
+   "town_quote": "The sale, resale, purchase, acquisition, distribution, dispensation, and cultivation of marijuana and marijuana paraphernalia are prohibited in the Borough of Harvey Cedars, notwithstanding any non-preemptive federal or state law to the contrary.",
+   "state_citation": "N.J.S.A. 2C:35-10(a)",
+   "state_quote": "Notwithstanding any other provision of law, the following acts are not unlawful and shall not be an offense or a basis for seizure or forfeiture of assets under N.J.S.2C:64-1 et seq. or other applicable law for persons 21 years of age or older",
+   "explanation": "The ordinance bans every purchase or acquisition of marijuana and paraphernalia, without limiting itself to unlicensed sources or amounts above the statutory limit. State law expressly deems purchasing and possessing up to one ounce, or the equivalent, lawful for adults 21 and older, so the municipal ban would penalize conduct the State has legalized.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9925056099891663
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.609679192304611,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.0033991581294685602,
+      "1": 0.05448552966117859,
+      "2": 0.2711522579193115,
+      "3": 0.6709630489349365
+     },
+     "confidence": 0.6096792083699256
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The borough's blanket prohibition conflicts with the state provision making specified marijuana-related acts lawful for adults 21 and over, since a municipality cannot override state law with a local ban."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Distribution ban may reach protected delivery",
+   "town_citation": "3-20.2A",
+   "town_quote": "The sale, resale, purchase, acquisition, distribution, dispensation, and cultivation of marijuana and marijuana paraphernalia are prohibited in the Borough of Harvey Cedars, notwithstanding any non-preemptive federal or state law to the contrary.",
+   "state_citation": "N.J.S.A. 24:6I-45(b)",
+   "state_quote": "A municipality may prohibit the operation of any one or more classes of cannabis establishment, or cannabis distributors or cannabis delivery services, but not the delivery of cannabis items and related supplies by a delivery service, within the jurisdiction of the municipality through the enactment of an ordinance",
+   "explanation": "The ordinance's ban on 'distribution' and 'dispensation' could be read to reach a licensed delivery service bringing cannabis items to a Harvey Cedars consumer. State law lets the town prohibit delivery-service operations, but expressly not delivery itself, so the broad language is ambiguous and vulnerable as applied.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9178257584571838
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.0076764971017838,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.01636013202369213,
+      "1": 0.14499424397945404,
+      "2": 0.6532545685768127,
+      "3": 0.18539103865623474
+     },
+     "confidence": 0.636894453316927
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal ban on distribution and dispensation of marijuana reaches the delivery of cannabis items by delivery services, which N.J.S.A. 24:6I-45(b) expressly forbids a municipality from prohibiting, and its ban on purchase and acquisition exceeds the authority to regulate cannabis establishment operations."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "General retail hours may regulate delivery-service hours",
+   "town_citation": "3-12.3",
+   "town_quote": "Any retail and/or service establishment may not open for business before 5:00 a.m., nor remain open for business past midnight. No customers may remain on the premises after said establishment is closed.",
+   "state_citation": "N.J.S.A. 24:6I-45(a)(1)",
+   "state_quote": "governing the number of cannabis establishments, distributors, or delivery services, as well as the location, manner, and times of operation of establishments and distributors, but the time of operation of delivery services shall be subject only to regulation by the commission",
+   "explanation": "Section 3-12.3 imposes a midnight-to-5 a.m. closing on every retail or service establishment. If applied to a licensed cannabis delivery service, it would regulate delivery hours, which the State reserves solely to the Cannabis Regulatory Commission; because the ordinance is general, this is a tension rather than a direct cannabis conflict.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.8375475406646729
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.7913920432329178,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.03317966312170029,
+      "1": 0.24249666929244995,
+      "2": 0.6240758299827576,
+      "3": 0.10024790465831757
+     },
+     "confidence": 0.5908960998058319
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal curfew regulates hours of operation for any retail or service establishment, so as applied to cannabis delivery services it conflicts with the state's express reservation of delivery-service time regulation to the commission."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Medical-use exemption is narrower than State medical protections",
+   "town_citation": "3-20.3",
+   "town_quote": "The prohibitions imposed pursuant to this section do not apply to the \u201cmedical use of marijuana\u201d by qualifying patients pursuant to the New Jersey Compassionate Use Medical Marijuana Act, N.J.S.A. 24:61-1 et seq., and regulations promulgated thereunder.",
+   "state_citation": "N.J.S.A. 24:6I-20(j)",
+   "state_quote": "In no case may a municipality restrict transfers or deliveries of medical cannabis within that municipality by adoption of municipal ordinance or any other measure, and any restriction to the contrary shall be deemed void and unenforceable.",
+   "explanation": "The town's medical carve-out covers only patients' 'medical use' and cites the superseded Compassionate Use Act, not a medical cannabis dispensary or delivery handler. State law expressly forbids municipal restrictions on medical cannabis transfers or deliveries, so the surrounding distribution and dispensation ban is in tension as applied to medical delivery.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9854969382286072
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.9754489809274673,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.016539359465241432,
+      "1": 0.16798414289951324,
+      "2": 0.6389645934104919,
+      "3": 0.17651188373565674
+     },
+     "confidence": 0.6224252544343472
+    }
+   },
+   "verifier": {
+    "verdict": "rejected",
+    "reason": "The municipal provision only exempts medical marijuana use from local prohibitions and does not restrict transfers or deliveries, so it is consistent with and does not exceed N.J.S.A. 24:6I-20(j)."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Tricycle ban with federal-employee carve-out",
+  "citation": "3-2.9",
+  "quote": "It shall be unlawful for any person, other than those persons in the employ of the Government of the United States of America, to operate a bicycle having more than two wheels on the public streets running northeast and southwest with the territorial limits of the Borough of Harvey Cedars.",
+  "why": "It singles out multi-wheel bicycles on streets running northeast-southwest and exempts only federal employees, which is a strangely specific and unorthodox use of the police power.",
+  "quote_verified": true
+ },
+ "slug": "harvey-cedars-borough",
+ "town_chars": 1061123,
+ "town_chars_deduped": 1013616,
+ "usage": {
+  "prompt_tokens": 326870,
+  "completion_tokens": 19114,
+  "total_tokens": 345984,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 17669
+  }
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "town": "Alexandria Township",
+ "stance": {
+  "summary": "Alexandria Township prohibits all cannabis establishments, distributors, and delivery services from operating in town, except deliveries into town by an outside-based delivery service, and states no cannabis transfer tax.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Delivery carve-out may be narrower than state delivery protection",
+   "town_citation": "\u00a7 75-1",
+   "town_quote": "all cannabis establishments, cannabis distributors or cannabis delivery services as said terms are defined in Section 3 of the Act and within this article are hereby prohibited from operating anywhere in the Township of Alexandria, except for the delivery of cannabis items and related supplies within the Township by a delivery service located outside of the Township.",
+   "state_citation": "N.J.S.A. 24:6I-44(k)",
+   "state_quote": "in no case may a municipality restrict the transportation or deliveries of cannabis items to consumers within that municipality by adoption of a municipal ordinance or any other measure, and any restriction to the contrary shall be deemed void and unenforceable.",
+   "explanation": "The Township's carve-out is limited to deliveries by an outside-located delivery service. If read as the only permitted delivery route, it would restrict deliveries to consumers by a retailer's own certified handler or another licensed arrangement, which state law bars; it should be construed not to limit lawful deliveries.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9546083807945251
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.071844533085823,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.011456500738859177,
+      "1": 0.12075760960578918,
+      "2": 0.6522705554962158,
+      "3": 0.21551527082920074
+     },
+     "confidence": 0.6408141180872917
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal ordinance prohibits cannabis delivery services from operating in the township and allows deliveries only by out-of-town services, thereby restricting deliveries of cannabis items to consumers within the municipality contrary to N.J.S.A. 24:6I-44(k)."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Criminal-style penalty for cannabis-business violations",
+   "town_citation": "\u00a7 75-3",
+   "town_quote": "Any person who violates the provisions of this article shall, upon conviction, be subject to a fine of $1,000, imprisonment for a term not exceeding 90 days and/or a period of community service not exceeding 90 days.",
+   "state_citation": "N.J.S.A. 24:6I-45(a)(2)",
+   "state_quote": "establishing civil penalties for violation of an ordinance or regulation governing the number of cannabis establishments, distributors, or delivery services that may operate in such municipality, or their location, manner, or the times of operations.",
+   "explanation": "The cannabis-business prohibition is enforced by a criminal-style penalty that includes imprisonment, while the state's municipal-authority provision speaks of civil penalties for cannabis-business ordinances. The Township may invoke general municipal penalty authority, but the mismatch creates a preemption risk.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9118965864181519
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.06409128010273,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.012572062201797962,
+      "1": 0.13090236485004425,
+      "2": 0.6363878846168518,
+      "3": 0.22013771533966064
+     },
+     "confidence": 0.6238157954066992
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision authorizes criminal penalties, including imprisonment for up to 90 days and community service, while N.J.S.A. 24:6I-45(a)(2) grants municipalities authority only to establish civil penalties for cannabis-related ordinance violations, so the municipal provision exceeds the authority granted."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "General odor nuisance could reach lawful cannabis use",
+   "town_citation": "\u00a7 133-2",
+   "town_quote": "Cause or permit to be emitted any vile, offensive, obnoxious or nauseating odor or any odor that may be vile, offensive, obnoxious or nauseating to any of the residents of the Township of Alexandria.",
+   "state_citation": "N.J.S.A. 24:6I-52(b)(4); N.J.S.A. 2C:35-10a",
+   "state_quote": "further provided that municipalities may not prohibit delivery, possession, or consumption of cannabis items by a person 21 years of age or older as permitted by section 46 of P.L.2021, c.16 (C.2C:35-10a)",
+   "explanation": "The odor provision is general, but it could be invoked against lawful private cannabis smoking or cultivation based solely on smell. Because state law bars municipalities from prohibiting adult possession or consumption, enforcement should be confined to unreasonable nuisances and not lawful use.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.827435314655304
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.0326137244701385,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.013032696209847927,
+      "1": 0.12936000525951385,
+      "2": 0.6695682406425476,
+      "3": 0.18803907930850983
+     },
+     "confidence": 0.6565355230122805
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The broad odor ordinance can be enforced against cannabis smoke and thus effectively prohibit lawful consumption by adults 21+, which the state provision expressly bars municipalities from prohibiting."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Archaic gambling-device ban reaching pinball machines",
+  "citation": "\u00a7 133-2",
+  "quote": "Possess, keep or maintain any faro table, roulette wheel, equipment or supplies for lottery and numbers game or other games of chance, or any pinball machine destined for gambling or other gambling device whatever.",
+  "why": "It is an archaic gambling-device ban that can criminalize an ordinary pinball machine if officials deem it destined for gambling, long after New Jersey has comprehensively regulated gambling.",
+  "quote_verified": true
+ },
+ "slug": "alexandria-township",
+ "town_chars": 4480132,
+ "town_chars_deduped": 710325,
+ "usage": {
+  "prompt_tokens": 263521,
+  "completion_tokens": 15884,
+  "total_tokens": 279405,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 15053
+  }
+ }
+}

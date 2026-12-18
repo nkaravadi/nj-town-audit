@@ -1,0 +1,30 @@
+{
+ "town": "Hackettstown Town",
+ "stance": {
+  "summary": "No readable cannabis ordinance appears in the provided municipal extract, so Hackettstown's stance on cannabis businesses and any transfer tax cannot be determined.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Bell tower purchase appropriation",
+  "citation": "Ordinance 2026-10 (as listed on the Ordinances page)",
+  "quote": "Ordinance 2026-10-Ordinance Appropriating the Total Sum of $33,000.00 for Purchase of a Bell Tower at Moore St. Firehouse by the Town of Hacketts\n 2025 Ordinances",
+  "why": "It is the most unusual readable ordinance item in the extract, appropriating funds for a firehouse bell tower rather than a regulatory measure.",
+  "quote_verified": false
+ },
+ "slug": "hackettstown-town",
+ "town_chars": 106082,
+ "town_chars_deduped": 93435,
+ "usage": {
+  "prompt_tokens": 194582,
+  "completion_tokens": 5959,
+  "total_tokens": 200541,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5784
+  }
+ }
+}

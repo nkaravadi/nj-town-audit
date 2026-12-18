@@ -1,0 +1,30 @@
+{
+ "town": "Beachwood Borough",
+ "stance": {
+  "summary": "The code text contains no cannabis-specific ordinance, so Beachwood neither bans nor regulates cannabis establishments and imposes no local cannabis transfer tax.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Borough-wide ban on drone flight below 400 feet",
+  "citation": "\u00a7 3-25.2",
+  "quote": "Except as otherwise provided in subsection 3-25.3, drones are prohibited from flying in any airspace below 400 feet within the Borough of Beachwood. Except as otherwise provided in subsection 3-25.3, unmanned aircraft are prohibited from flying in any airspace below 400 feet within the Borough of Beachwood in:",
+  "why": "It purports to bar drones and unmanned aircraft from the airspace below 400 feet over essentially the entire Borough, a sweeping local claim over airspace that the FAA regulates, backed by a $1,000 fine and up to 90 days in jail.",
+  "quote_verified": false
+ },
+ "slug": "beachwood-borough",
+ "town_chars": 1044273,
+ "town_chars_deduped": 916039,
+ "usage": {
+  "prompt_tokens": 318276,
+  "completion_tokens": 11622,
+  "total_tokens": 329898,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11408
+  }
+ }
+}

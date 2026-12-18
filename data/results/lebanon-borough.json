@@ -1,0 +1,69 @@
+{
+ "town": "Lebanon Borough",
+ "stance": {
+  "summary": "Lebanon Borough prohibits all classes of cannabis establishments, distributors, and delivery services from operating, while allowing deliveries into the Borough by licensed outside delivery services, and it states no cannabis transfer tax.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Delivery carve-out tied to outside location",
+   "town_citation": "Ordinance 2021-03, \u00a73",
+   "town_quote": "all classes of cannabis establishments, cannabis distributors or cannabis delivery services as said terms are defined in section 3 of the Act are hereby prohibited from operating anywhere in the Borough of Lebanon, except for the delivery of cannabis items and related supplies within the Borough by a licensed delivery service located outside of the Borough.",
+   "state_citation": "N.J.S.A. 24:6I-45(b)",
+   "state_quote": "A municipality may prohibit the operation of any one or more classes of cannabis establishment, or cannabis distributors or cannabis delivery services, but not the delivery of cannabis items and related supplies by a delivery service, within the jurisdiction of the municipality through the enactment of an ordinance",
+   "explanation": "The Borough bans delivery-service operations but preserves deliveries only when the delivery service is located outside town. State law lets a municipality ban delivery-service operations while protecting delivery of cannabis items, and it does not expressly condition that protection on where the delivery service is located, so the outside-location limitation is arguably narrower than the State protection even if the Borough may bar an in-town delivery service from operating.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.7598756551742554
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.8460138365626335,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.03517885506153107,
+      "1": 0.20761901140213013,
+      "2": 0.6332115530967712,
+      "3": 0.12399057298898697
+     },
+     "confidence": 0.5980327054858208
+    }
+   },
+   "verifier": {
+    "verdict": "rejected",
+    "reason": "The ordinance prohibits delivery services, which the statute expressly allows, while preserving delivery of cannabis items by licensed delivery services, so it does not exceed the municipality's authority."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Photographing records in restricted municipal offices is prosecutable",
+  "citation": "Ordinance 2025-02, \u00a75",
+  "quote": "Any person who trespasses in any restricted area of the Municipal offices, or records or photographs records within such areas in violation of this Chapter, shall be subject to prosecution under N.J.S.A. 2C:18-3 and this Chapter. Upon conviction, the Court in its discretion, shall impose appropriate penalties under the aforesaid Statute and Lebanon Borough Ordinance #2010-4.",
+  "why": "It is unusual for a municipal ordinance to criminalize photographing records in restricted office areas by folding that conduct into a trespass prosecution.",
+  "quote_verified": true
+ },
+ "slug": "lebanon-borough",
+ "town_chars": 1719618,
+ "town_chars_deduped": 1400000,
+ "usage": {
+  "prompt_tokens": 397261,
+  "completion_tokens": 10805,
+  "total_tokens": 408066,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10340
+  }
+ }
+}

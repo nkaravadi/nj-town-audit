@@ -1,0 +1,69 @@
+{
+ "town": "Audubon Park Borough",
+ "stance": {
+  "summary": "Audubon Park has not enacted any cannabis business prohibition or licensing ordinance in the code provided; its only cannabis measure regulates public consumption, and no cannabis transfer tax is stated.",
+  "bans_retail": false,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Public-place cannabis consumption ordinance",
+   "town_citation": "Ordinance 2021-06, amending Ordinance 2018-04",
+   "town_quote": "ORDINANCE OF THE BOROUGH OF AUDUBON PARK, COUNTY OF CAMDEN AND STATE OF NEW JERSEY AMENDING ORDINANCE NO. 2018-04, ENTITLED \u201cAN ORDINANCE REGULATING THE CONSUMPTION OF ALCOHOLIC BEVERAGES AND MARIJUANA AND/OR CANNABIS IN PUBLIC PLACES\u201d",
+   "state_citation": "N.J.S.A. 24:6I-52(b)(4); see N.J.S.A. 2C:35-10a(c)",
+   "state_quote": "and further provided that municipalities may not prohibit delivery, possession, or consumption of cannabis items by a person 21 years of age or older as permitted by section 46 of P.L.2021, c.16 (C.2C:35-10a)",
+   "explanation": "Audubon Park's only cannabis-related provision amends its 2018 public-consumption ordinance to cover marijuana and/or cannabis in public places. State law already bars smoking, vaping, or aerosolizing cannabis in public, but it also limits municipal power to prohibit possession, delivery, or consumption by adults 21 and older as permitted by law. Because the ordinance text is not included, it is unclear whether it merely regulates smoking or bans lawful non-smoking consumption as well.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.2177964746952057
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.3760376572608948,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.14117808640003204,
+      "1": 0.410888671875,
+      "2": 0.3786507844924927,
+      "3": 0.06928247213363647
+     },
+     "confidence": 0.34160618484020233
+    }
+   },
+   "verifier": {
+    "verdict": "unclear",
+    "reason": "The municipal excerpt is only an ordinance title and contains no operative provision that can be compared with the state's limit on municipal authority."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Animals ordinance banning livestock and fowl",
+  "citation": "Ordinance 2019-03",
+  "quote": "ORDINANCE OF THE BOROUGH OF AUDUBON PARK, COUNTY OF CAMDEN AND STATE OF NEW JERSEY PROHIBITING THE RAISING AND/OR KEEPING OF CERTAIN LIVESTOCK AND FOWL WITHIN THE BOROUGH, TO BE ENTITLED \u201cANIMALS\u201d",
+  "why": "It bars livestock and fowl outright, yet the borough later adopted a backyard-chicken pilot program and a 2025 ordinance permitting backyard chickens.",
+  "quote_verified": true
+ },
+ "slug": "audubon-park-borough",
+ "town_chars": 25896,
+ "town_chars_deduped": 21136,
+ "usage": {
+  "prompt_tokens": 121964,
+  "completion_tokens": 9558,
+  "total_tokens": 131522,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9038
+  }
+ }
+}

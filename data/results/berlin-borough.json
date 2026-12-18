@@ -1,0 +1,69 @@
+{
+ "town": "Berlin Borough",
+ "stance": {
+  "summary": "Berlin Borough prohibits all medical and recreational cannabis establishments, cannabis distributors, and cannabis delivery-service operations, except delivery of cannabis items and related supplies by a delivery service, and states no local cannabis tax rate.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Medical cannabis may be caught by the blanket ban despite delivery protection",
+   "town_citation": "Ch. 345, \u00a7 345-1",
+   "town_quote": "all medical and recreational cannabis establishments, cannabis distributors or cannabis delivery services are hereby prohibited from operating anywhere in the Borough of Berlin, except for the delivery of cannabis items and related supplies by a delivery service.",
+   "state_citation": "N.J.S.A. 24:6I-20(j)",
+   "state_quote": "In no case may a municipality restrict transfers or deliveries of medical cannabis within that municipality by adoption of municipal ordinance or any other measure, and any restriction to the contrary shall be deemed void and unenforceable.",
+   "explanation": "Berlin's exception is limited to \"cannabis items,\" a term the State defines to exclude medical cannabis. Because the ordinance also prohibits \"all medical\" cannabis establishments and delivery services, it is ambiguous whether medical cannabis deliveries are banned, which would be unenforceable under \u00a7 24:6I-20(j).",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9273056387901306
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.974172443151474,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.020310718566179276,
+      "1": 0.16896063089370728,
+      "2": 0.6269739270210266,
+      "3": 0.18375465273857117
+     },
+     "confidence": 0.606663279235363
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal prohibition on cannabis delivery services operating in the borough restricts medical cannabis deliveries that N.J.S.A. 24:6I-20(j) expressly declares cannot be restricted by municipal ordinance, so it conflicts with and exceeds the authority granted by the state provision."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Mandatory municipal ID card for people with past convictions",
+  "citation": "Ch. 136, \u00a7 136-4",
+  "quote": "every such person so registered shall carry with him at all times such card of identification; any failure so to do, or any failure to present the same when so requested by a police officer, shall be deemed to be a violation of this chapter.",
+  "why": "It requires people with specified past convictions who enter or live in the Borough to register with police and carry a Borough-issued identification card at all times.",
+  "quote_verified": true
+ },
+ "slug": "berlin-borough",
+ "town_chars": 3857485,
+ "town_chars_deduped": 1177101,
+ "usage": {
+  "prompt_tokens": 367943,
+  "completion_tokens": 10853,
+  "total_tokens": 378796,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10450
+  }
+ }
+}

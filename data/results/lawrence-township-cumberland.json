@@ -1,0 +1,69 @@
+{
+ "town": "Lawrence Township Cumberland",
+ "stance": {
+  "summary": "The code has no cannabis-specific provisions: it neither expressly permits nor specifically bans cannabis businesses, though its general unpermitted-use bar could restrict them, and it states no cannabis tax rate.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "General unpermitted-use bar could reach protected medical cannabis delivery",
+   "town_citation": "\u00a7110.A",
+   "town_quote": "No building shall be erected and no existing building shall be moved, altered, enlarged, or rebuilt, nor shall any land be designed, used or intended to be used for any purpose other than as permitted within the zoning districts so described by this Ordinance,",
+   "state_citation": "N.J.S.A. 24:6I-20.j",
+   "state_quote": "In no case may a municipality restrict transfers or deliveries of medical cannabis within that municipality by adoption of municipal ordinance or any other measure, and any restriction to the contrary shall be deemed void and unenforceable.",
+   "explanation": "The code bars any use not expressly permitted in the zoning districts, and no medical cannabis delivery use is listed. State law instead forbids municipal restrictions on medical cannabis deliveries by ordinance or any other measure; because the bar is general and not expressly aimed at cannabis, this is a tension rather than a settled conflict.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.8650814294815063
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.0893034040927887,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.022622350603342056,
+      "1": 0.15768671035766602,
+      "2": 0.5274562239646912,
+      "3": 0.29223474860191345
+     },
+     "confidence": 0.5048338398337364
+    }
+   },
+   "verifier": {
+    "verdict": "unclear",
+    "reason": "The municipal provision is a general zoning-use restriction that does not expressly address medical cannabis, so conflict depends on whether it is applied to restrict medical cannabis transfers or deliveries."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Swimming club for Ben Franklin",
+  "citation": "\u00a7405.B",
+  "quote": "B. Permitted Uses. In the Residential 2B zone, no lot shall be used and no structure shall be 1. Single family detached dwelling. 2. Residential cluster option. 3. Public parks and recreation. 4. Conservation. 5. Swimming club for Ben Franklin. 6. Municipal use.",
+  "why": "A zoning ordinance expressly lists a 'Swimming club for Ben Franklin' as a permitted use, an oddly specific and unexplained entry.",
+  "quote_verified": false
+ },
+ "slug": "lawrence-township-cumberland",
+ "town_chars": 1493187,
+ "town_chars_deduped": 1373088,
+ "usage": {
+  "prompt_tokens": 359793,
+  "completion_tokens": 13932,
+  "total_tokens": 373725,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 13529
+  }
+ }
+}

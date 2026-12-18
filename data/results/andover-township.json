@@ -1,0 +1,107 @@
+{
+ "town": "Andover Township",
+ "stance": {
+  "summary": "Andover Township limits cannabis businesses through a local licensing scheme, authorizing five each of Classes 1-4 and unrestricted Class 5 retail only within the Route 206 redevelopment area, bars delivery-service premises, and imposes 2% (cultivator/manufacturer/retailer), 1% (wholesaler), plus 2% user taxes.",
+  "bans_retail": false,
+  "tax_rate": "2% transfer tax on cultivator, manufacturer, and retailer gross receipts; 1% on wholesaler gross receipts; plus 2% user tax on concurrent license holders"
+ },
+ "findings": [
+  {
+   "kind": "conflict",
+   "title": "Delivery into town conditioned on property-owner permission",
+   "town_citation": "\u00a741-11",
+   "town_quote": "Class 6 cannabis delivery services shall only be permitted to deliver cannabis and cannabis items to private property, and only with the express permission and authorization of the owner of the property.",
+   "state_citation": "N.J.S.A. 24:6I-44(k)",
+   "state_quote": "In no case may a municipality restrict the transportation or deliveries of cannabis items to consumers within that municipality by adoption of a municipal ordinance or any other measure, and any restriction to the contrary shall be deemed void and unenforceable.",
+   "explanation": "The ordinance conditions deliveries by a Class 6 service on the property owner's express permission and limits them to private property, which restricts delivery into Andover. State law leaves delivery regulation to the Cannabis Regulatory Commission and expressly declares municipal delivery restrictions void. A township may bar a delivery service from locating its premises in town, but it cannot condition delivery to consumers there.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9983701109886169
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.485454011708498,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.003210528288036585,
+      "1": 0.05959336832165718,
+      "2": 0.38572758436203003,
+      "3": 0.5514684915542603
+     },
+     "confidence": 0.48545409413054585
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The state provision bars municipalities from restricting cannabis deliveries to consumers, yet \u00a741-11 imposes delivery-location and property-owner-permission restrictions, so it conflicts with and exceeds the authority granted."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Local Class 5 license requirement lacks a medical-dispensary carve-out",
+   "town_citation": "\u00a741-5",
+   "town_quote": "Prior to commencing and engaging in any cannabis business activities and uses within the Township permitted by the Commission pursuant to a state-issued Class 1, 2, 3, 4, or 5 license validly issued in accordance with the Act, any person, business, and/or organization shall first apply for and secure from the Township a local annual cannabis license",
+   "state_citation": "N.J.S.A. 24:6I-45d(1)",
+   "state_quote": "the Commission shall not require municipal review, consent, or approval as a condition of issuing a Class 5 Cannabis Retailer license for such location. Any prior municipal approval authorizing the medical cannabis dispensary to lawfully operate on the premises shall be deemed to authorize the operation of a Class 5 Cannabis Retailer license at such location.",
+   "explanation": "The state bars municipal review or consent for a Class 5 license at a medical dispensary co-located in a municipality that permits medical cannabis sales, while the township requires every Class 5 applicant to obtain a local annual license first. That local condition may be unenforceable as applied to a protected medical dispensary. The record supplied does not show that Andover currently has such a dispensary, so the issue is a tension rather than a proven conflict.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.8948355317115784
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.938249185681343,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.014074358157813549,
+      "1": 0.14899271726608276,
+      "2": 0.7215423583984375,
+      "3": 0.1153905838727951
+     },
+     "confidence": 0.707467982545495
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision requires a local annual cannabis license before engaging in Class 5 retail activities, conflicting with the state provision that bars municipal review, consent, or approval as a condition of a Class 5 retailer license and deems prior municipal approval sufficient to authorize operation."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Chicken Advisory Board",
+  "citation": "\u00a720-40",
+  "quote": "A Chicken Advisory Board consisting of five members of the community shall be formed. The Chair will be appointed to a one-year term by the Mayor. The Chair will select the other four members, with approval of the governing body, who will also serve for one-year terms.",
+  "why": "It creates a five-member municipal board specifically for backyard-chicken policy and requires its chair to be picked by the Mayor and the other members approved by the governing body.",
+  "quote_verified": true
+ },
+ "slug": "andover-township",
+ "town_chars": 5043191,
+ "town_chars_deduped": 1152703,
+ "usage": {
+  "prompt_tokens": 359049,
+  "completion_tokens": 25102,
+  "total_tokens": 384151,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 24068
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "town": "Beverly City",
+ "stance": {
+  "summary": "No cannabis business prohibition is codified; the City taxes licensed cannabis sales at 2% for cultivators, 2% for manufacturers, and 1% for wholesalers.",
+  "bans_retail": false,
+  "tax_rate": "2% cultivator; 2% manufacturer; 1% wholesaler"
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Drone flight banned below 400 feet over most of the City",
+  "citation": "\u00a7 232-3",
+  "quote": "Except as otherwise provided in \u00a7 232-4, drones or unmanned aircraft are prohibited from flying in any airspace below 400 feet within the City of Beverly in: The airspace over any residential- or commercial-zoned area in the City of Beverly;",
+  "why": "It bars drones from nearly all lower airspace over the City's residential, commercial, roadway, and public properties, subject only to narrow exceptions.",
+  "quote_verified": false
+ },
+ "slug": "beverly-city",
+ "town_chars": 3622884,
+ "town_chars_deduped": 951696,
+ "usage": {
+  "prompt_tokens": 319772,
+  "completion_tokens": 15037,
+  "total_tokens": 334809,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14384
+  }
+ }
+}

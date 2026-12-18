@@ -1,0 +1,69 @@
+{
+ "town": "Barnegat Light Borough",
+ "stance": {
+  "summary": "The Borough prohibits all classes of cannabis establishments, distributors, and delivery services, while expressly preserving delivery of cannabis items and related supplies by a delivery service, and it states no cannabis transfer tax.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Zoning ban's broad 'purchase' and 'dispensing' language may reach protected delivery",
+   "town_citation": "Ch. 215, \u00a7 215-4",
+   "town_quote": "Without in any way limiting the foregoing restrictions, the use of any lands or buildings for the sale, purchase, dispensing or cultivation of marijuana shall be unlawful and strictly prohibited throughout the Borough of Barnegat Light.",
+   "state_citation": "N.J.S.A. 24:6I-45(b)",
+   "state_quote": "but not the delivery of cannabis items and related supplies by a delivery service, within the jurisdiction of the municipality through the enactment of an ordinance",
+   "explanation": "The next sentence preserves delivery, but this first sentence makes 'purchase' and 'dispensing' unlawful on any lands or buildings and could be read to reach a consumer purchase fulfilled by a licensed delivery service. State law reserves delivery regulation to the commission and bars local restrictions, so the borough should expressly exclude licensed delivery from this sentence.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.815300703048706
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.7117024660110474,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.04118060693144798,
+      "1": 0.3002062141895294,
+      "2": 0.564343273639679,
+      "3": 0.09426990151405334
+     },
+     "confidence": 0.5231626704335213
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal ban on marijuana sale and dispensing effectively prohibits delivery services within the borough, which the state provision expressly bars municipalities from prohibiting by ordinance."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "No dressing, undressing, changing clothes, or sleeping in vehicles",
+  "citation": "Ch. 131, \u00a7 131-2",
+  "quote": "It shall be unlawful to dress, undress, change clothing or sleep in any type of motor vehicle or other type of vehicle except in a house trailer lawfully parked in a trailer park.",
+  "why": "It is an oddly specific prohibition on ordinary behavior inside a vehicle, enforceable through the Borough's general penalty provisions.",
+  "quote_verified": true
+ },
+ "slug": "barnegat-light-borough",
+ "town_chars": 3329450,
+ "town_chars_deduped": 721820,
+ "usage": {
+  "prompt_tokens": 274356,
+  "completion_tokens": 16949,
+  "total_tokens": 291305,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 16342
+  }
+ }
+}

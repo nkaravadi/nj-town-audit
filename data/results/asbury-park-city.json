@@ -1,0 +1,30 @@
+{
+ "town": "Asbury Park City",
+ "stance": {
+  "summary": "The zoning code's unqualified 'Cannabis Operations Prohibited' article reads as a ban on cannabis businesses, and the supplied code states no municipal cannabis tax rate.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Horse-meat labeling ordinance",
+  "citation": "\u00a7 28-1.18",
+  "quote": "No person shall sell, offer or expose for sale, or distribute any horse flesh or horse flesh products unless every carcass, piece, parcel, or container thereof shall have conspicuously attached thereto a label or tag, not less than three (3) inches wide and four (4) inches long",
+  "why": "It imposes detailed horse-meat labeling rules in a Jersey Shore city where horse meat is about as far from ordinary commerce as one can imagine.",
+  "quote_verified": true
+ },
+ "slug": "asbury-park-city",
+ "town_chars": 7471249,
+ "town_chars_deduped": 1400000,
+ "usage": {
+  "prompt_tokens": 430356,
+  "completion_tokens": 16784,
+  "total_tokens": 447140,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 16335
+  }
+ }
+}

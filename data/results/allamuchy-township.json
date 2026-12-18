@@ -1,0 +1,107 @@
+{
+ "town": "Allamuchy Township",
+ "stance": {
+  "summary": "Allamuchy Township's code contains no cannabis-specific ordinance, so the Township neither bans nor affirmatively regulates cannabis businesses, imposes no local cannabis transfer tax, and the State's default rules govern.",
+  "bans_retail": false,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Overnight retail-closing rule overlaps state-controlled delivery hours",
+   "town_citation": "Ch. 106, \u00a7 106-2",
+   "town_quote": "No operator of a retail business in the Township of Allamuchy shall deliver or allow or sell goods or services of any nature whatsoever from such premises on weekdays between the hours of 12:00 midnight and 5:00 a.m.",
+   "state_citation": "N.J.S.A. 24:6I-45(a)(1)",
+   "state_quote": "governing the number of cannabis establishments, distributors, or delivery services, as well as the location, manner, and times of operation of establishments and distributors, but the time of operation of delivery services shall be subject only to regulation by the commission",
+   "explanation": "The Township's 1989 closing law bars selling or delivering goods from retail premises between midnight and 5 a.m. If applied to a licensed cannabis delivery service or to a dispensary's medical-cannabis deliveries, it would regulate delivery hours that the State commits exclusively to the Cannabis Regulatory Commission, and for medical cannabis says may not be restricted locally. The ordinance is general and does not mention cannabis, so a court would likely read it not to reach state-licensed deliveries, but the overlap is unresolved.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9185141921043396
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.6955861523747444,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.03209802508354187,
+      "1": 0.327847421169281,
+      "2": 0.5524250864982605,
+      "3": 0.0876295194029808
+     },
+     "confidence": 0.5203270092606544
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision restricts delivery hours, while the state statute reserves regulation of delivery services' times of operation exclusively to the commission, so it exceeds municipal authority."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Public-place drug-consumption ban may reach lawful cannabis use",
+   "town_citation": "Ch. 216, \u00a7 216-26",
+   "town_quote": "It shall be unlawful for any person to consume alcoholic beverages or controlled dangerous substances in any public place, or to carry open bottles or containers of any alcoholic beverage for consumption in any public place.",
+   "state_citation": "N.J.S.A. 2C:35-10a(c)",
+   "state_quote": "Taking delivery of or consuming a lawfully possessed cannabis item, provided that nothing in this section shall permit a person to smoke, vape, or aerosolize any cannabis item in a public place.",
+   "explanation": "The Township ordinance predates legalization and bans consuming controlled dangerous substances in public, which could be read to cover cannabis. State law now makes adult possession and non-smoked consumption lawful and only prohibits public smoking, vaping, or aerosolizing, so the ordinance would conflict if applied to lawful edible or medical use; its silence about cannabis leaves that application ambiguous.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.8681890964508057
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.6819042041897774,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.033120524138212204,
+      "1": 0.3259966969490051,
+      "2": 0.5667407512664795,
+      "3": 0.07414200156927109
+     },
+     "confidence": 0.5336202532052994
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal ban on consuming controlled dangerous substances in public reaches lawful cannabis consumption that the state provision permits, and the state only excludes public smoking, vaping, or aerosolizing, so the municipal prohibition is broader and conflicts to that extent."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Mayor/State Police reserved bay in private tow lots",
+  "citation": "Ch. 280, \u00a7 280-6",
+  "quote": "At all storage areas, a separate storage space shall be maintained for the exclusive use of the office of the Mayor or the State Police. This space shall be clearly marked and adequately segregated from the other portions of the storage area.",
+  "why": "It requires every private towing operator's storage yard to set aside a marked, segregated space for the Mayor's office or the State Police, an oddly personal carve-out inside a regulated business.",
+  "quote_verified": true
+ },
+ "slug": "allamuchy-township",
+ "town_chars": 4976880,
+ "town_chars_deduped": 905883,
+ "usage": {
+  "prompt_tokens": 306386,
+  "completion_tokens": 20540,
+  "total_tokens": 326926,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 19587
+  }
+ }
+}

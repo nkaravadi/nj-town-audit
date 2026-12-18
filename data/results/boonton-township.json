@@ -1,0 +1,183 @@
+{
+ "town": "Boonton Township",
+ "stance": {
+  "summary": "Boonton Township bans every adult-use cannabis business class - cultivation, manufacturing, wholesale, distribution, retail and delivery-service premises - except preexisting state-licensed alternative treatment centers that hold local Class 1-4 licenses, forbids cannabis consumption areas and all public consumption, and taxes the ATC operations at the statutory maximum rates.",
+  "bans_retail": true,
+  "tax_rate": "Transfer tax 2% (cultivator), 2% (manufacturer), 1% (wholesaler), 2% (establishment-to-establishment); user tax 2% (cultivator), 2% (manufacturer), 1% (wholesaler), 2% (retailer); medical cannabis tax left to a contract with the facility - \u00a7 56-6"
+ },
+ "findings": [
+  {
+   "kind": "conflict",
+   "title": "Existing medical dispensary barred from any Class 5 retail license",
+   "town_citation": "Ch. 56, \u00a7 56-3 (same bar repeated in \u00a7 56-5)",
+   "town_quote": "Nothing herein shall authorize a preexisting alternative treatment center to operate at a location separate from a preexisting licensed location, and in no instance shall a preexisting alternative treatment center be permitted to concurrently operate as a Class 5 cannabis retailer or Class 6 cannabis delivery service within the Township.",
+   "state_citation": "N.J.S.A. 24:6I-45(d)(1)",
+   "state_quote": "Any prior municipal approval authorizing the medical cannabis dispensary to lawfully operate on the premises shall be deemed to authorize the operation of a Class 5 Cannabis Retailer license at such location.",
+   "explanation": "The Township lets a preexisting medical dispensary hold local Class 1-4 licenses but flatly forbids it from also holding a Class 5 retail license. The state law says that where the municipality permits medical cannabis sales, prior municipal approval of the dispensary is deemed to authorize a co-located Class 5 license and the Commission may not condition it on municipal consent; a companion provision says municipalities shall not prohibit retail sales by a dispensary with a qualifying operating history. The Township's 'in no instance' prohibition reaches exactly the conduct the State has deemed authorized.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9980893731117249
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.7784096989780664,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.001919333590194583,
+      "1": 0.016415247693657875,
+      "2": 0.18300162255764008,
+      "3": 0.7986637353897095
+     },
+     "confidence": 0.7784098812844604
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal bar on a preexisting alternative treatment center concurrently operating as a Class 5 retailer conflicts with N.J.S.A. 24:6I-45(d)(1), which deems prior municipal approval for the medical dispensary premises to authorize Class 5 retail operation at that location."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Township dictates where delivery to consumers may physically occur",
+   "town_citation": "Ch. 56, \u00a7 56-9",
+   "town_quote": "The actual delivery of cannabis and cannabis items by any Class 6 cannabis delivery services to a consumer occurring within the Township shall be prohibited from taking place in any public place",
+   "state_citation": "N.J.S.A. 24:6I-44(k)",
+   "state_quote": "As set forth in section 33 of P.L.2021, c.16 (C.24:6I-46), in no case may a municipality restrict the transportation or deliveries of cannabis items to consumers within that municipality by adoption of a municipal ordinance or any other measure, and any restriction to the contrary shall be deemed void and unenforceable.",
+   "explanation": "Boonton does not ban delivery into town, but \u00a7 56-9 restricts where a delivery may be completed and allows handoffs at 'indoor public places' with the owner's permission, while state rules confine deliveries to a consumer's residence. Although the Township frames it as a public-safety condition, the delivery process is reserved to the Cannabis Regulatory Commission, so the restriction approaches preemption even if it stops short of a ban.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9636934995651245
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.707550086081028,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.03488551825284958,
+      "1": 0.32296308875083923,
+      "2": 0.5418671369552612,
+      "3": 0.10028424113988876
+     },
+     "confidence": 0.5069816336035728
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "N.J.S.A. 24:6I-44(k) expressly bars municipalities from restricting deliveries of cannabis items to consumers and deems any contrary restriction void, so \u00a7 56-9's prohibition on deliveries in public places conflicts with and exceeds that authority."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Public-place consumption ban extends to edible consumption",
+   "town_citation": "Ch. 49, \u00a7 49-2C (penalty at \u00a7 49-2E)",
+   "town_quote": "The consumption of cannabis and/or cannabis items through smoking, vaping, or aerosolizing or any other means (i.e., edible consumption), by persons of the legal age to consume cannabis and/or cannabis items pursuant to the New Jersey Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act, P.L. 2021, c. 16, N.J.S.A. 24:6I-31 et seq, is hereby prohibited",
+   "state_citation": "N.J.S.A. 24:6I-52(a)(4); see N.J.S.A. 2C:35-10a(c)",
+   "state_quote": "municipalities may not prohibit delivery, possession, or consumption of cannabis items by a person 21 years of age or older as permitted by section 46 of P.L.2021, c.16 (C.2C:35-10a)",
+   "explanation": "N.J.S.A. 2C:35-10a makes adult consumption lawful and only bars smoking, vaping or aerosolizing in a public place; the State then told municipalities they may not prohibit what that section permits. Boonton instead bans consumption in all public places and indoor public places by smoking, vaping, aerosolizing 'or any other means (i.e., edible consumption)', backed by a $200 civil penalty. The smoking/vaping prohibition is consistent with the Smoke-Free Air Act, but the edible-consumption prohibition appears to exceed municipal authority.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9957882761955261
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.9620156958699226,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.008822057396173477,
+      "1": 0.13362911343574524,
+      "2": 0.7442600727081299,
+      "3": 0.11328881233930588
+     },
+     "confidence": 0.7354379594326019
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision prohibits cannabis consumption by adults of legal age, which the state statute expressly bars municipalities from prohibiting."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Medical cannabis tax amounts left to a private contract despite the statutory cap",
+   "town_citation": "Ch. 56, \u00a7 56-6",
+   "town_quote": "distribution and/or the dispensing of medical cannabis items. Such user and transfer taxation amounts shall be governed by a contractual agreement with the licensed medical cannabis facility.",
+   "state_citation": "N.J.S.A. 24:6I-10(i)",
+   "state_quote": "The rate of a transfer tax established pursuant to this subsection shall be at the discretion of the municipality, except that in no case shall the rate exceed two percent of the purchase price of the medical cannabis.",
+   "explanation": "The ordinance takes a concurrent ATC licensee's medical cannabis activity out of its tax schedule and leaves the user and transfer tax amounts to a negotiated agreement with the facility, without stating any ceiling. State law caps a municipal transfer tax on medical cannabis at 2% of the purchase price, so any contractual rate above that cap would be unenforceable, and the Township cannot by contract enlarge a statutory maximum. The provision also leaves ATC licensees exposed to a rate that is not fixed by ordinance.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9654860496520996
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.066709652543068,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.007396197412163019,
+      "1": 0.08210010826587677,
+      "2": 0.7469015121459961,
+      "3": 0.16360217332839966
+     },
+     "confidence": 0.7395053235813975
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision makes transfer-tax amounts subject to a contract with the licensed facility, conflicting with the state provision that places the rate within municipal discretion and caps it at two percent."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Aircraft curfew over the Township",
+  "citation": "Ch. 44 (Aircraft), definition of 'Operation of an aircraft so as to constitute a public nuisance'",
+  "quote": "Operation of an aircraft or aircraft engine in or over the Township of Boonton on Sundays or religious holidays, except between the hours of 1:00 p.m. and 6:00 p.m., prevailing time, or sunset, whichever is earlier.",
+  "why": "A New Jersey township has written its own quiet-hours curfew and 700-foot altitude floor for aircraft overflights, enforceable through the general penalty section, which is the kind of airspace regulation reserved to the federal government.",
+  "quote_verified": true
+ },
+ "slug": "boonton-township",
+ "town_chars": 4615218,
+ "town_chars_deduped": 931401,
+ "usage": {
+  "prompt_tokens": 315544,
+  "completion_tokens": 31852,
+  "total_tokens": 347396,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 30387
+  }
+ }
+}

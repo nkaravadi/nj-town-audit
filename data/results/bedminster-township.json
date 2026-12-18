@@ -1,0 +1,30 @@
+{
+ "town": "Bedminster Township",
+ "stance": {
+  "summary": "Bedminster Township's code contains no cannabis-business prohibition or cannabis transfer tax; its only cannabis rules bar smoking, vaping, or aerosolizing cannabis and medical marijuana in public places, so licensed establishments remain governed by the State's default rules.",
+  "bans_retail": false,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Total entry ban on the Pluckemin Encampment Site",
+  "citation": "\u00a7 3-14.2",
+  "quote": "No person, individual, firm, corporation or other entity shall be permitted to tread, enter through, over, upon, under, in, across the Pluckemin Encampment Site. The Township, its employees, agents or other permittees shall be exempt from this section.",
+  "why": "It closes an entire encampment site to all entry, exempts only the Township and its permittees, and backs the ban with fines up to $1,250 and up to 90 days in jail.",
+  "quote_verified": true
+ },
+ "slug": "bedminster-township",
+ "town_chars": 948964,
+ "town_chars_deduped": 829345,
+ "usage": {
+  "prompt_tokens": 299334,
+  "completion_tokens": 22683,
+  "total_tokens": 322017,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 22144
+  }
+ }
+}

@@ -1,0 +1,38 @@
+<svg class="banner" viewBox="0 0 1200 470" role="img" aria-label="A town hall book saying one year faces the New Jersey capitol book saying four years, with Stamper the section-sign referee stamping texts conflict" xmlns="http://www.w3.org/2000/svg">
+<circle cx="105" cy="70" r="38" fill="#ffc531" stroke="#17203a" stroke-width="5"/>
+<g fill="#fff" stroke="#17203a" stroke-width="4"><ellipse cx="300" cy="62" rx="62" ry="22"/><ellipse cx="900" cy="52" rx="72" ry="24"/></g>
+<rect x="20" y="420" width="1160" height="18" rx="9" fill="#00a99a" stroke="#17203a" stroke-width="4"/>
+<!-- town hall -->
+<g stroke="#17203a" stroke-width="5" stroke-linejoin="round">
+<path d="M70 190 L220 105 L370 190 Z" fill="#ff5d47"/><rect x="92" y="190" width="256" height="232" fill="#fff3d6"/>
+<rect x="196" y="58" width="48" height="62" fill="#fff"/><path d="M188 62 L220 28 L252 62 Z" fill="#5b4bdb"/>
+<circle cx="220" cy="90" r="15" fill="#ffc531"/>
+<g fill="#bdeaff"><rect x="118" y="230" width="42" height="62" rx="18"/><rect x="282" y="230" width="42" height="62" rx="18"/></g>
+<rect x="192" y="316" width="56" height="106" rx="24" fill="#5b4bdb"/></g>
+<text x="220" y="182" text-anchor="middle" font-family="system-ui,sans-serif" font-size="25" font-weight="900" fill="#17203a">TOWN HALL</text>
+<!-- capitol -->
+<g stroke="#17203a" stroke-width="5" stroke-linejoin="round">
+<rect x="830" y="205" width="300" height="217" fill="#fff"/>
+<path d="M815 210 L980 150 L1145 210 Z" fill="#00a99a"/>
+<path d="M905 158 a75 82 0 0 1 150 0 Z" fill="#ffc531"/><rect x="968" y="52" width="24" height="42" fill="#fff"/><circle cx="980" cy="42" r="13" fill="#ff5d47"/>
+<g fill="#d9e6ff"><rect x="862" y="238" width="26" height="150"/><rect x="922" y="238" width="26" height="150"/><rect x="1012" y="238" width="26" height="150"/><rect x="1072" y="238" width="26" height="150"/></g>
+<rect x="958" y="320" width="46" height="102" rx="20" fill="#17203a"/></g>
+<text x="980" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="25" font-weight="900" fill="#17203a">NEW JERSEY</text>
+<!-- books -->
+<g class="bob"><g transform="rotate(-7 400 330)" stroke="#17203a" stroke-width="5"><rect x="322" y="262" width="156" height="142" rx="14" fill="#ff5d47"/><rect x="340" y="278" width="122" height="110" rx="8" fill="#fff"/></g>
+<text x="400" y="326" text-anchor="middle" font-family="system-ui,sans-serif" font-size="44" font-weight="950" fill="#17203a">1</text>
+<text x="400" y="362" text-anchor="middle" font-family="system-ui,sans-serif" font-size="24" font-weight="900" fill="#17203a">YEAR</text></g>
+<g class="bob2"><g transform="rotate(7 800 330)" stroke="#17203a" stroke-width="5"><rect x="722" y="262" width="156" height="142" rx="14" fill="#00a99a"/><rect x="740" y="278" width="122" height="110" rx="8" fill="#fff"/></g>
+<text x="800" y="326" text-anchor="middle" font-family="system-ui,sans-serif" font-size="44" font-weight="950" fill="#17203a">4</text>
+<text x="800" y="362" text-anchor="middle" font-family="system-ui,sans-serif" font-size="24" font-weight="900" fill="#17203a">YEARS</text></g>
+<!-- referee -->
+<g><path class="page" d="M545 392 q55 -28 110 0 v30 q-55 -24 -110 0 Z" fill="#fff" stroke="#17203a" stroke-width="4"/>
+<text x="600" y="360" text-anchor="middle" font-family="Georgia,serif" font-size="300" font-weight="700" fill="#5b4bdb" stroke="#17203a" stroke-width="3">§</text>
+<circle cx="568" cy="160" r="22" fill="#fff" stroke="#17203a" stroke-width="5"/><circle cx="620" cy="160" r="22" fill="#fff" stroke="#17203a" stroke-width="5"/>
+<circle cx="562" cy="164" r="7" fill="#17203a"/><circle cx="626" cy="164" r="7" fill="#17203a"/>
+<path d="M570 218 q24 18 50 0" fill="none" stroke="#17203a" stroke-width="7" stroke-linecap="round"/>
+<path d="M640 240 q58 2 74 -38" fill="none" stroke="#17203a" stroke-width="12" stroke-linecap="round"/>
+<g transform="rotate(14 726 176)"><rect x="714" y="138" width="24" height="46" rx="9" fill="#ffc531" stroke="#17203a" stroke-width="5"/><rect x="686" y="182" width="82" height="24" rx="7" fill="#ff5d47" stroke="#17203a" stroke-width="5"/></g></g>
+<g class="thump"><g transform="rotate(-7 600 96)"><rect x="425" y="62" width="350" height="68" rx="14" fill="#fff" stroke="#ff5d47" stroke-width="7"/>
+<text x="600" y="108" text-anchor="middle" font-family="system-ui,sans-serif" font-size="31" font-weight="950" letter-spacing="1" fill="#ff5d47">TEXTS CONFLICT!</text></g></g>
+</svg>

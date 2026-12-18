@@ -1,0 +1,107 @@
+{
+ "town": "Allentown Borough",
+ "stance": {
+  "summary": "Allentown bans every class of cannabis establishment and medical cannabis business in all zones, allows only delivery by a delivery service, and states no municipal cannabis transfer tax.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "conflict",
+   "title": "Public cannabis consumption ban exceeds State authority",
+   "town_citation": "\u00a7 31-2",
+   "town_quote": "It shall be unlawful for any person to consume a cannabis item available for lawful consumption pursuant to the New Jersey Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act in any public place as defined in said Act",
+   "state_citation": "N.J.S.A. 24:6I-52b(4)",
+   "state_quote": "further provided that municipalities may not prohibit delivery, possession, or consumption of cannabis items by a person 21 years of age or older as permitted by section 46 of P.L.2021, c.16 (C.2C:35-10a);",
+   "explanation": "State law makes adult possession and consumption lawful and only bars smoking, vaping, or aerosolizing in public. The Borough's ordinance bans all public consumption, including lawful non-smoked consumption. That exceeds the municipal authority the State expressly withheld.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9959568381309509
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.2154903635382652,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.006007667630910873,
+      "1": 0.10039447993040085,
+      "2": 0.5656975507736206,
+      "3": 0.3279002606868744
+     },
+     "confidence": 0.559689924120903
+    }
+   },
+   "verifier": {
+    "verdict": "rejected",
+    "reason": "The municipal provision bars public consumption, which is not conduct permitted by section 46, so it does not prohibit the consumption the state provision protects."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "All-zones medical dispensary ban",
+   "town_citation": "\u00a7 31-1; \u00a7 28-10.8l21",
+   "town_quote": "the operation of Cannabis Cultivators, Cannabis Distributers, Cannabis Manufacturers, Cannabis Wholesalers, Cannabis Retailers, Medical Cannabis Alternative Treatment Centers, Medical Cannabis Cultivators, Medical Cannabis Dispensaries, and Medical Cannabis Manufacturers are prohibited uses in all zones within the Borough of Allentown.",
+   "state_citation": "N.J.S.A. 24:6I-45d(2)",
+   "state_quote": "a municipality shall not prohibit the retail sale of cannabis items by any medical cannabis dispensary issued a permit pursuant to the Jake Honig Compassionate Use Medical Cannabis Act",
+   "explanation": "The ordinance bans medical cannabis dispensaries everywhere. State law says a municipality may not prohibit retail sales by a qualifying medical dispensary that has been open and lawfully operating for the statutory period. The record supplied does not show whether such a dispensary exists, so the issue is unresolved.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9152793884277344
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.447949204593897,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.006896767299622297,
+      "1": 0.055171821266412735,
+      "2": 0.42101678252220154,
+      "3": 0.5169146060943604
+     },
+     "confidence": 0.4479492730461061
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision prohibits medical cannabis dispensaries in all zones, while the state provision expressly bars municipalities from prohibiting retail sales by permitted medical cannabis dispensaries."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Sex-offender residency buffer",
+  "citation": "\u00a7 3-31a",
+  "quote": "who has been convicted of any crime against a minor as listed in N.J.S.A. 2C:7-1, et seq., Registration and Notification of Release of Certain Offenders, shall be permitted to reside or live within (1) a 2,500 foot radius of any school, or daycare center",
+  "why": "It geographically excludes many registrants from living almost anywhere in the small Borough, enforced with a 60-day relocation requirement and fines.",
+  "quote_verified": true
+ },
+ "slug": "allentown-borough",
+ "town_chars": 8763615,
+ "town_chars_deduped": 1396936,
+ "usage": {
+  "prompt_tokens": 409273,
+  "completion_tokens": 20465,
+  "total_tokens": 429738,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 19571
+  }
+ }
+}

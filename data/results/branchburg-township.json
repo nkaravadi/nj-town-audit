@@ -1,0 +1,69 @@
+{
+ "town": "Branchburg Township",
+ "stance": {
+  "summary": "No cannabis business ordinance appears in Branchburg's code, so its stance on cannabis establishments is unstated rather than an express ban or allowance, and no cannabis transfer tax is stated.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Park Ban on 'Drugs or Narcotics' Can Reach Lawful Cannabis",
+   "town_citation": "\u00a7 3-5.6",
+   "town_quote": "No alcoholic beverages, drugs or narcotics are to be consumed, dispensed or brought into any public parks, recreation areas and open space. Persons possessing or consuming alcohol, illegal drugs or narcotics shall not be permitted within public parks, recreation areas and open space.",
+   "state_citation": "N.J.S.A. 24:6I-52(b)(4)",
+   "state_quote": "further provided that municipalities may not prohibit delivery, possession, or consumption of cannabis items by a person 21 years of age or older as permitted by section 46 of P.L.2021, c.16 (C.2C:35-10a)",
+   "explanation": "The park rule bars bringing, possessing, or consuming 'drugs or narcotics,' which can be read to include lawful adult-use or medical cannabis. State law instead forbids municipalities from prohibiting possession or consumption of cannabis items by adults 21 and older, while still allowing public smoking bans, so the local rule is ambiguous and potentially preempted as applied.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9649914503097534
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.8143462166190147,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.01640646904706955,
+      "1": 0.23507435619831085,
+      "2": 0.6662857532501221,
+      "3": 0.08223345130681992
+     },
+     "confidence": 0.6498792544007301
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision's blanket ban on drugs/narcotics in parks would prohibit possession or consumption of cannabis items by adults 21 and older, which the state provision expressly forbids municipalities from prohibiting."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Swimming Near Dwellings",
+  "citation": "\u00a7 3-2.17",
+  "quote": "No person shall swim or bathe in any of the waters of or bounding the township, within 200 yards of any dwelling house at any time.",
+  "why": "It flatly bans swimming or bathing in any township waters within 200 yards of a dwelling, a surprisingly broad restriction unrelated to water quality or safety standards.",
+  "quote_verified": true
+ },
+ "slug": "branchburg-township",
+ "town_chars": 798443,
+ "town_chars_deduped": 670552,
+ "usage": {
+  "prompt_tokens": 272568,
+  "completion_tokens": 10169,
+  "total_tokens": 282737,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9761
+  }
+ }
+}

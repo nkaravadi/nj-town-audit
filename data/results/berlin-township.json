@@ -1,0 +1,69 @@
+{
+ "town": "Berlin Township",
+ "stance": {
+  "summary": "Berlin Township bans all medical and recreational cannabis establishments, distributors and delivery services from operating, except delivery of cannabis items by a delivery service, and states no municipal cannabis tax.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "General criminal penalty may attach to cannabis ordinance violations",
+   "town_citation": "\u00a7 60-1",
+   "town_quote": "The Municipal Judge before whom any violator of any ordinance or any section or part thereof is convicted shall have the power to impose any fine or term of imprisonment or term of community service, or combination thereof, not exceeding the maximum fixed by Subsection A or B above, as appropriate.",
+   "state_citation": "N.J.S.A. 24:6I-45(a)(2)",
+   "state_quote": "establishing civil penalties for violation of an ordinance or regulation governing the number of cannabis establishments, distributors, or delivery services that may operate in such municipality, or their location, manner, or the times of operations.",
+   "explanation": "Chapter 128 sets no penalty of its own, so the Township's general ordinance penalty provision could supply imprisonment for a cannabis-business violation. State cannabis law instead authorizes municipalities to establish civil penalties for violating local cannabis limits, making the potential criminal exposure arguably inconsistent, although \u00a7 60-1 is not cannabis-specific.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9439038038253784
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.056924156844616,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.011417394503951073,
+      "1": 0.11879799515008926,
+      "2": 0.6712279319763184,
+      "3": 0.19855676591396332
+     },
+     "confidence": 0.6598104499280453
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "Section 60-1 authorizes imprisonment and community service for any ordinance violation, exceeding the state provision's limited grant of authority to establish civil penalties for cannabis-related ordinances."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Paid fortune-telling prohibited",
+  "citation": "\u00a7 235-3(26)",
+  "quote": "Pretend to use or have any skill in physiognomy, palmistry or like crafty science, or pretend to tell destinies or fortunes for pay or other reward.",
+  "why": "It makes paid fortune-telling and palmistry an enforceable offense under the Township's peace and good order chapter.",
+  "quote_verified": true
+ },
+ "slug": "berlin-township",
+ "town_chars": 8324650,
+ "town_chars_deduped": 909177,
+ "usage": {
+  "prompt_tokens": 313094,
+  "completion_tokens": 16451,
+  "total_tokens": 329545,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 15597
+  }
+ }
+}

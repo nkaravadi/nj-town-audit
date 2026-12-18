@@ -1,0 +1,30 @@
+{
+ "town": "Barrington Borough",
+ "stance": {
+  "summary": "The provided Barrington Borough code contains no cannabis-specific ordinance, so it states no ban, allowance, numerical limit, or cannabis transfer tax.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "One pet pig per residence",
+  "citation": "Code of the Borough of Barrington, Ch. 48, Animals, \u00a7 48-3(D) (Ordinance No. 984)",
+  "quote": "An exception to the prohibition against swine shall be that keeping of a\ndomesticated pig as a pet is permitted subject to the following requirements:",
+  "why": "It is a highly specific pet-pig exception to the Borough's swine prohibition, requiring the pig to be licensed and immunized like a dog and limiting each residence to one.",
+  "quote_verified": true
+ },
+ "slug": "barrington-borough",
+ "town_chars": 229448,
+ "town_chars_deduped": 149830,
+ "usage": {
+  "prompt_tokens": 148290,
+  "completion_tokens": 4333,
+  "total_tokens": 152623,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4155
+  }
+ }
+}

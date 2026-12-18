@@ -1,0 +1,30 @@
+{
+ "town": "Shrewsbury Township",
+ "stance": {
+  "summary": "The Shrewsbury Township code contains no cannabis ordinance of any kind, so the town neither bans, allows, nor limits cannabis businesses and levies no cannabis transfer tax, meaning by default the N.J.S.A. 24:6I-45 failure-to-prohibit rules would permit cannabis establishments in industrial zones and make retail a conditional use in commercial zones.",
+  "bans_retail": null,
+  "tax_rate": null
+ },
+ "findings": [],
+ "weirdest": {
+  "title": "Town-wide ban on backyard fire pits, fireplaces, and open burning",
+  "citation": "Ordinance 2019-01, Section 2 - Regulation Established",
+  "quote": "It shall be prohibited for any person, cooperative, condominium, corporation, Limited Liability Company to make use of outdoor fuel burning equipment, open fires, stacks or chimneys, fire bowls, fire pits and outdoor fireplaces, chiminea fire pits, outdoor smokers or other outdoor equipment that emits smoke from said equipment in the Township of Shrewsbury.",
+  "why": "It outlaws virtually every outdoor combustion device and the burning of leaves, grass, or other organic matter Township-wide, leaving only standard gas and charcoal grills for cooking as the sole lawful exception, enforced with fines up to $2,000 and 90 days' imprisonment.",
+  "quote_verified": true
+ },
+ "slug": "shrewsbury-township",
+ "town_chars": 804727,
+ "town_chars_deduped": 634054,
+ "usage": {
+  "prompt_tokens": 268928,
+  "completion_tokens": 2332,
+  "total_tokens": 271260,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2052
+  }
+ }
+}

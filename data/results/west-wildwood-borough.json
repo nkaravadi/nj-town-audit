@@ -1,0 +1,69 @@
+{
+ "town": "West Wildwood Borough",
+ "stance": {
+  "summary": "West Wildwood prohibits the operation of all classes of cannabis businesses by Ordinance 591(2021), and the provided code imposes no cannabis transfer tax.",
+  "bans_retail": true,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Blanket ban on 'all classes' of cannabis businesses may sweep in delivery service",
+   "town_citation": "Ordinances Index, 2021 Ordinances \u2013 Ordinance 591(2021)",
+   "town_quote": "ORDINANCE 590(2021) \u2013 FINAL ADOPTION \u2013 CAP ORD.\nORDINANCE 591(2021) \u2013 FINAL ADOPTIO \u2013 Prohibiting op. all classes of Cannabis Businesses\nORDINANCE 592 (2021) \u2013 FINAL ADOPTION \u2013 BOND ORDINANCE providing for various capital improvements approp. $1,861,000 \u2013 issuance $1,822,850",
+   "state_citation": "N.J.S.A. 24:6I-45(b)",
+   "state_quote": "A municipality may prohibit the operation of any one or more classes of cannabis establishment, or cannabis distributors or cannabis delivery services, but not the delivery of cannabis items and related supplies by a delivery service, within the jurisdiction of the municipality through the enactment of an ordinance",
+   "explanation": "The Borough's only cannabis provision is an ordinance indexed as prohibiting operation of all classes of cannabis businesses. New Jersey law lets a town ban classes, but it cannot restrict delivery of cannabis items by a licensed delivery service within the town, so the ordinance cannot lawfully be read to bar deliveries. Because the ordinance text itself is not in the provided code, whether it reaches delivery is ambiguous.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.1257805973291397
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.8853927999734879,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.05714068189263344,
+      "1": 0.13726592063903809,
+      "2": 0.6686531901359558,
+      "3": 0.13694016635417938
+     },
+     "confidence": 0.6115125492215157
+    }
+   },
+   "verifier": {
+    "verdict": "unclear",
+    "error": "Savant stream returned no content"
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Borough grants itself a recurring one-year extension on its own bulkhead mandates",
+  "citation": "West Wildwood Ord. 603(2022), \u00a7 11-4.10.F",
+  "quote": "If the Borough of West Wildwood is not already in compliance with any of the mandates referenced in Ordinance #603(2022), according to the deadline(s) herein, a recurring 1-year extension shall be imposed until all public lands of the Borough of West Wildwood subject to this Ordinance meet the requirements herein.",
+  "why": "The same ordinance that orders private bayfront owners to raise bulkheads to 8.50 feet NAVD88 by 2030 or 2040 lets the Borough itself roll its own deadline forward a year at a time until it complies.",
+  "quote_verified": false
+ },
+ "slug": "west-wildwood-borough",
+ "town_chars": 180327,
+ "town_chars_deduped": 168105,
+ "usage": {
+  "prompt_tokens": 147056,
+  "completion_tokens": 11118,
+  "total_tokens": 158174,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10593
+  }
+ }
+}

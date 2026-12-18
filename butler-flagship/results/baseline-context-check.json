@@ -1,0 +1,12 @@
+{
+ "prompt_sha256": "6010ec593b831cbd8218906a8044c2b4ed4a3aa94fee546dff8d705f3aa0926a",
+ "present_in_baseline_prompt": {
+  "cfo_town_20-4": false,
+  "cfo_state_140.10": false,
+  "cfo_town_20-5": false,
+  "cfo_state_140.8": false,
+  "low_speed_town": true,
+  "control_68-8_town": false
+ },
+ "note": "Rebuilt in memory, same frozen builder; normalized substring check."
+}

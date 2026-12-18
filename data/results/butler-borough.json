@@ -1,0 +1,185 @@
+{
+ "town": "Butler Borough",
+ "stance": {
+  "summary": "Butler Borough permits only cannabis retail establishments and medical cannabis dispensaries, as conditional uses in the HC Zone, caps local cannabis licenses at three, and prohibits all other classes including delivery services.",
+  "bans_retail": false,
+  "tax_rate": null
+ },
+ "findings": [
+  {
+   "kind": "tension",
+   "title": "Delivery services barred as uses within the Borough",
+   "town_citation": "\u00a7 143-128C",
+   "town_quote": "Except as otherwise provided in Articles XVII and XX of this Chapter, the operation of all classes of cannabis establishments as defined by P.L.2021, c. 16, including but not limited to, cannabis retailers, cultivators, manufactures, distributors, wholesalers, testing facilities, or delivery services, are expressly prohibited uses within the jurisdictional boundaries of the Borough of Butler.",
+   "state_citation": "N.J.S.A. 24:6I-45(b)",
+   "state_quote": "A municipality may prohibit the operation of any one or more classes of cannabis establishment, or cannabis distributors or cannabis delivery services, but not the delivery of cannabis items and related supplies by a delivery service, within the jurisdiction of the municipality through the enactment of an ordinance",
+   "explanation": "Butler's zoning ordinance expressly bars delivery services as uses anywhere in the Borough. State law lets a town prohibit delivery-service operations located there, but preserves delivery of cannabis items into the town. The passages are reconcilable if the ban reaches only operations in Butler, so this is a tension about how the flat use ban is applied, not a confirmed conflict.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.971285343170166
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.9809257537126541,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.019805673509836197,
+      "1": 0.1659921109676361,
+      "2": 0.6276729702949524,
+      "3": 0.1865292340517044
+     },
+     "confidence": 0.6078673079609871
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal ordinance bans delivery services within the borough, while the state statute expressly preserves delivery of cannabis items and supplies by a delivery service, so it exceeds the authority granted."
+   },
+   "caveat": "Demoted conflict to tension 2026-12-13 after the adversarial re-check: the ordinance targets 'operation' of delivery services, which N.J.S.A. 24:6I-45(b) expressly lets a municipality prohibit, and does not expressly bar delivery into Butler by an outside service.",
+   "editorial_note": "Downgraded conflict->tension on human review 2026-12-13 following adversarial re-check (defeated on the passages alone): municipal ban targets operation, a power the state clause grants; no language reaching delivery into the Borough. Counterargument kept in data/adversarial_recheck.json and on the site."
+  },
+  {
+   "kind": "tension",
+   "title": "Delivery license ban may reach medical cannabis deliveries",
+   "town_citation": "\u00a7 68-8",
+   "town_quote": "The class of cannabis license permitted in the Borough shall be for a Cannabis Retail Establishments and Medical Cannabis Dispensaries. No license for any other class of Cannabis establishment, including cannabis cultivators, manufactures, distributors, wholesalers, testing facilities, or delivery services, shall be available.",
+   "state_citation": "N.J.S.A. 24:6I-20(j)",
+   "state_quote": "In no case may a municipality restrict transfers or deliveries of medical cannabis within that municipality by adoption of municipal ordinance or any other measure, and any restriction to the contrary shall be deemed void and unenforceable.",
+   "explanation": "Chapter 68 allows medical dispensaries but makes no local license available for delivery services. If that is read to prevent medical cannabis deliveries into town, it would contradict the State's express bar on municipal restrictions. Because the ordinance does not clearly say whether it reaches deliveries performed by an out-of-town or dispensary-based service, this is a tension rather than a certain conflict.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.7837487459182739
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.013205625116825,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.012433173134922981,
+      "1": 0.10260216146707535,
+      "2": 0.7442906498908997,
+      "3": 0.14067405462265015
+     },
+     "confidence": 0.7318574376404285
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision bars delivery-service licenses, while the state provision expressly forbids municipalities from restricting transfers or deliveries of medical cannabis, so the municipal measure conflicts with state law."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Under-21 presence ban may exclude permitted employees and accompanied minors",
+   "town_citation": "\u00a7 68-5A",
+   "town_quote": "Presence. No person under the legal age of twenty-one (21) for the purchase of cannabis products shall be allowed in any premises where cannabis products are sold.",
+   "state_citation": "N.J.S.A. 24:6I-35(a)(6)(b)",
+   "state_quote": "No cannabis establishment, distributor, or delivery service shall employ persons under 18 years of age nor shall any cannabis retailer allow persons under the legal age to purchase cannabis items, other than a person employed by the retailer, to enter or remain on the premises of a cannabis retailer unless accompanied by a parent or legal guardian",
+   "explanation": "State law allows 18-to-20-year-old employees, and accompanied minors, to be on retail cannabis premises. Butler's blanket no-under-21 rule could be read to exclude them. It may instead be intended only as a patron restriction, so the issue is ambiguous.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.915058434009552
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.7923081889748573,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.02400366961956024,
+      "1": 0.25457218289375305,
+      "2": 0.6265363693237305,
+      "3": 0.09488775581121445
+     },
+     "confidence": 0.602532722055912
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision bans all persons under 21 from cannabis premises, while the state provision allows underage persons to enter or remain if accompanied by a parent or legal guardian, so the municipal rule conflicts with and is stricter than state law."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Municipal cannabis tax imposed by cross-reference without a stated rate",
+   "town_citation": "\u00a7 68-10",
+   "town_quote": "All Licensees under this Chapter shall be subject to quarterly remission of municipal taxes as required set forth in Article II of Chapter 210 and shall be compliant with the requirements",
+   "state_citation": "N.J.S.A. 24:6I-10(i)",
+   "state_quote": "The rate of a transfer tax established pursuant to this subsection shall be at the discretion of the municipality, except that in no case shall the rate exceed two percent of the purchase price of the medical cannabis.",
+   "explanation": "Butler imposes quarterly municipal taxes on all cannabis licensees by referring to another chapter, but no rate appears in the provided text. For medical dispensaries, any local transfer tax is capped at two percent of the purchase price. Without the referenced Chapter 210 rate, compliance cannot be verified; the provision is a tension, not a proven over-cap conflict.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.058985546231269836
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.6881766580045223,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.0755552351474762,
+      "1": 0.2204572558403015,
+      "2": 0.6442431807518005,
+      "3": 0.059744346886873245
+     },
+     "confidence": 0.5686879269778728
+    }
+   },
+   "verifier": {
+    "verdict": "rejected",
+    "reason": "The municipal provision only requires quarterly remission of municipal taxes and compliance with Chapter 210, without setting a transfer-tax rate that conflicts with or exceeds the state's two-percent cap."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Barking measured by the minute",
+  "citation": "\u00a7 160-8G(1)",
+  "quote": "(1) Vocalizing (howling, yelping, barking, squawking etc.) for five (5) minutes without interruption, defined as an average of four or more vocalizations per minute in that period; or,",
+  "why": "It turns a barking-dog complaint into a precise vocalizations-per-minute formula, complete with a list that includes squawking.",
+  "quote_verified": true
+ },
+ "slug": "butler-borough",
+ "town_chars": 1897642,
+ "town_chars_deduped": 1400000,
+ "usage": {
+  "prompt_tokens": 402828,
+  "completion_tokens": 15867,
+  "total_tokens": 418695,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14792
+  }
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "town": "Bloomingdale Borough",
+ "stance": {
+  "summary": "Bloomingdale limits cannabis businesses to one locally licensed Class 5 retailer and one Class 3 wholesaler, imposes 2% retail and 1% wholesale transfer/user taxes, and expressly does not restrict state-licensed delivery.",
+  "bans_retail": false,
+  "tax_rate": "2% retail; 1% wholesale (transfer and user taxes)"
+ },
+ "findings": [
+  {
+   "kind": "conflict",
+   "title": "Borough bans lawful non-remunerated cannabis transfers",
+   "town_citation": "Ch. 4, \u00a7 4-18.3",
+   "town_quote": "Pursuant to N.J.S.A. 2C:35-10(a), the transfer of usable cannabis in any instance where the usable cannabis is not obtained directly from a licensed cannabis retailer and/or is transferred without remuneration or for promotional and/or business purposes is hereby strictly prohibited within the geographic boundaries of the Borough of Bloomingdale.",
+   "state_citation": "N.J.S.A. 2C:35-10a(b)",
+   "state_quote": "Transferring without remuneration: one ounce (28.35 grams) or less of usable cannabis; the equivalent of one ounce (28.35 grams) or less of usable cannabis as a cannabis product in solid, liquid, or concentrate form",
+   "explanation": "State law expressly lists limited non-remunerated transfers of cannabis among the acts that are not unlawful for adults. The Borough instead prohibits any transfer without remuneration, even where state conditions are met, and backs that prohibition with civil penalties.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9973510503768921
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.215730018913746,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.005148785188794136,
+      "1": 0.06886810809373856,
+      "2": 0.6310873031616211,
+      "3": 0.2948957681655884
+     },
+     "confidence": 0.6259385533630848
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision prohibits all transfers without remuneration, including the one-ounce-or-less transfer that the state provision allows, so it conflicts with and exceeds state law."
+   }
+  },
+  {
+   "kind": "tension",
+   "title": "Local license requirement reaches medical dispensary Class 5 retail",
+   "town_citation": "Ch. 4, \u00a7 4-18.1",
+   "town_quote": "Class 5 cannabis retail license or a Class 3 cannabis wholesaler license validly issued in accordance with the Act, any person, business, and/or organization shall first apply for and secure from the Borough a local annual cannabis license",
+   "state_citation": "N.J.S.A. 24:6I-45(d)(1)",
+   "state_quote": "irrespective of whether the municipality permits the retail sale of adult-use cannabis items, the Commission shall not require municipal review, consent, or approval as a condition of issuing a Class 5 Cannabis Retailer license for such location.",
+   "explanation": "Municipalities may generally impose a separate local licensing requirement (N.J.S.A. 24:6I-45(c)(2)). For a medical cannabis dispensary co-located Class 5 retailer, the Commission shall not require municipal review, consent, or approval as a condition of issuing the state license (24:6I-45(d)(1)), and Bloomingdale's local annual license has no medical-dispensary carve-out. Because the state clause limits the Commission while the ordinance imposes a separate local operating license, the passages can be read without a genuine conflict; this is a tension, not a confirmed conflict.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9870253205299377
+    },
+    "severity": {
+     "type": "score",
+     "score": 2.269555374979973,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.004087930545210838,
+      "1": 0.07192064821720123,
+      "2": 0.5743395090103149,
+      "3": 0.34965190291404724
+     },
+     "confidence": 0.5702515877783298
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision requires a local annual cannabis license as a prerequisite, which imposes municipal review, consent, or approval for a Class 5 cannabis retail license that the state provision says the Commission shall not require."
+   },
+   "caveat": "Demoted conflict to tension 2026-12-13 after the adversarial re-check: local licensing is otherwise authorized by N.J.S.A. 24:6I-45(c)(2), no medical dispensary is mentioned in the collected code, and the state excerpt limits what the Commission may require rather than barring a separate local license.",
+   "editorial_note": "Downgraded conflict->tension on human review 2026-12-13 following adversarial re-check (defeated on the passages alone): state clause limits the Commission; ordinance is a separate local operating license. Counterargument kept in data/adversarial_recheck.json and on the site."
+  },
+  {
+   "kind": "tension",
+   "title": "Park rules can penalize lawful cannabis consumption as being 'under the influence'",
+   "town_citation": "Ch. 8, \u00a7 8-5",
+   "town_quote": "No alcoholic beverages are allowed on the recreation fields or in the fieldhouses at any time unless by special written permission of the Mayor and Council, and no person at any time shall be under the influence of an alcoholic beverage, drug or narcotic.",
+   "state_citation": "N.J.S.A. 2C:35-10a(c)",
+   "state_quote": "Taking delivery of or consuming a lawfully possessed cannabis item, provided that nothing in this section shall permit a person to smoke, vape, or aerosolize any cannabis item in a public place.",
+   "explanation": "The state permits consuming lawfully possessed cannabis except for smoking or vaping in public places. The park ordinance's unqualified ban on being 'under the influence' of a 'drug or narcotic' could reach a lawful edible consumer, though the undefined terms make the conflict less than certain.",
+   "town_quote_verified": true,
+   "state_quote_verified": true,
+   "snap": {
+    "genuine_conflict": {
+     "type": "noul",
+     "noul": 0.9254142642021179
+    },
+    "severity": {
+     "type": "score",
+     "score": 1.4787865653634071,
+     "legend": {
+      "0": "trivial",
+      "1": "minor",
+      "2": "material",
+      "3": "serious"
+     },
+     "probabilities": {
+      "0": 0.05005865544080734,
+      "1": 0.47401905059814453,
+      "2": 0.42299914360046387,
+      "3": 0.05292307585477829
+     },
+     "confidence": 0.4210960492491722
+    }
+   },
+   "verifier": {
+    "verdict": "confirmed",
+    "reason": "The municipal provision exceeds the state provision by banning being under the influence of cannabis on recreation fields, while the state provision permits lawful possession and consumption of cannabis and restricts only smoking, vaping, or aerosolizing it in public places."
+   }
+  }
+ ],
+ "weirdest": {
+  "title": "Trailer parking contingent on using the host's toilet",
+  "citation": "Ch. 3, \u00a7 3-6.1",
+  "quote": "during the months of June, July and August visitors having trailers who are visiting any resident of the Borough may park the trailer on the land of the person whom they are visiting, provided, however, that they use the toilet facilities of the person whom they are visiting",
+  "why": "It is an unusually specific condition that lets summer trailer visitors park only if they use their host's toilet facilities.",
+  "quote_verified": true
+ },
+ "slug": "bloomingdale-borough",
+ "town_chars": 8833529,
+ "town_chars_deduped": 1400000,
+ "usage": {
+  "prompt_tokens": 422029,
+  "completion_tokens": 20983,
+  "total_tokens": 443012,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 19648
+  }
+ }
+}

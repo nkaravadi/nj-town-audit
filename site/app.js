@@ -116,7 +116,7 @@ $('#guessreal').onclick=()=>guess(true);$('#guessfake').onclick=()=>guess(false)
 // checked 63-town evidence, exact-quote check by code, then Snap scores
 // only the verified quotes. Examples cross titles on purpose.
 const EXAMPLES=["Can a town set its own parking fines and speed limits, or does New Jersey law limit them?","How much can a town charge for public records, and what must the clerk do when a request comes in?","How long is a municipal CFO's regular term, and when does tenure protect the CFO from removal?","What notice must a town give before changing its zoning rules, and must the rules be uniform?"];
-EXAMPLES.forEach(x=>{const b=document.createElement('button');b.type='button';b.textContent=x;b.onclick=()=>{$('#liveq').value=x;$('#livecode').focus()};$('#exq').append(b)});
+EXAMPLES.forEach(x=>{const b=document.createElement('button');b.type='button';b.textContent=x;b.onclick=()=>{$('#liveq').value=x;$('#livego').focus()};$('#exq').append(b)});
 // Ask the law, submit and poll: the question is saved on the server and
 // this page only checks on it, so a dropped connection, a locked phone or
 // a reload cannot lose it. Only the job id is kept on this device -- never
@@ -181,13 +181,12 @@ async function askPoll(){if(!askJob||askPolling)return;askPolling=true;let d=nul
  if(d.status=='queued'||d.status=='running'){$('#livego').disabled=true;askWaiting(d);askSchedule(5000);return}
  askFail(typeof d.error=='string'&&d.error.length<300?d.error:'We could not find that question any more. Please ask it again.')}
 async function askSubmit(){
- const q=$('#liveq').value.trim(),code=$('#livecode').value.trim(),out=$('#askout');
+ const q=$('#liveq').value.trim(),out=$('#askout');
  if(!q){out.innerHTML='<b>Type a question first.</b>';return}
- if(!code){out.innerHTML='<b>Enter your access code.</b>';return}
  $('#livego').disabled=true;clearTimeout(askTimer);
  out.innerHTML='<p role="status" style="font-weight:850"><b>Saving your question…</b></p>';
  let d=null;
- try{d=await askFetch('/api/live-ask',{question:q,code})}
+ try{d=await askFetch('/api/live-ask',{question:q})}
  catch(_){askStop();out.innerHTML='<b>Your question could not be sent.</b> Check your connection and try again.';return}
  if(!d||(d.error&&!(typeof d.error=='string'&&d.error.length<300))){askStop();out.innerHTML='<b>Live questions are not available right now.</b> Please try again later.';return}
  if(d.error){askStop();out.innerHTML='<b>'+esc(d.error)+'</b>';return}

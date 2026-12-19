@@ -700,13 +700,19 @@ export default { async fetch(req, env) {
     return json({ error: PLAIN.off }, 503);
   const body = await readBody(req);
   if (!body) return json({ error: PLAIN.unreadable }, 400);
-  const a = await auth(env, req, body.code);
-  if (a.error) {
-    await logUsage(env, { label: "unknown", kind: "live-ask", ok: false,
-                          reason: a.status === 429 ? "fail_cap" : a.status === 401 ? "invalid_code" : "queue_off" });
-    return json({ error: a.error }, a.status);
+  // Open to every reader (owner decision, 2026-12-19): with no code the
+  // question runs under the "public" label, still bounded by DAILY_CAP.
+  // A supplied code keeps the judge/tool labels and the brute-force guard.
+  let label = "public";
+  if (str(body.code).trim()) {
+    const a = await auth(env, req, body.code);
+    if (a.error) {
+      await logUsage(env, { label: "unknown", kind: "live-ask", ok: false,
+                            reason: a.status === 429 ? "fail_cap" : a.status === 401 ? "invalid_code" : "queue_off" });
+      return json({ error: a.error }, a.status);
+    }
+    label = a.label;
   }
-  const label = a.label;
   const question = str(body.question).trim().slice(0, 500);
   const town = str(body.town).trim().slice(0, 80);
   if (!question) { await logUsage(env, { label, kind: "live-ask", ok: false, reason: "no_question" });

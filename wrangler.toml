@@ -12,7 +12,7 @@ run_worker_first = ["/api/live-ask", "/api/live-ask-status", "/api/live-stats"]
 APP_KIND = "law"
 STATE_ASSET = "/state-law.txt"
 CORPUS_ASSET = "/corpus.json"
-DAILY_CAP = "1000"
+DAILY_CAP = "100"
 # Combined SHA-256 of both assets a live answer is read from, in prompt
 # order with a NUL between: site/state-law.txt (13,795,996 bytes, eleven
 # whole NJ statute titles plus the constitution; a public static asset,
